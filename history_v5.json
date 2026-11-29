@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:52:50Z",
+  "generated_at": "2026-11-29T01:19:16Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -1154,10 +1154,10 @@
       "away_id": "9971",
       "score": 1.0,
       "ref_exp": 6.8,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 2,
+      "actual_away_corners": 8,
+      "actual_corners": 10,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -1239,10 +1239,10 @@
       "away_id": "189",
       "score": 5.0,
       "ref_exp": 11.8,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 5,
+      "actual_away_corners": 0,
+      "actual_corners": 5,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
