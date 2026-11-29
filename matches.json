@@ -1,1405 +1,14 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-11-29T16:42:44.331289+00:00",
-  "updatedAtMMT": "29 Nov 2026, 11:12 PM",
+  "updatedAtUTC": "2026-11-29T18:44:57.508934+00:00",
+  "updatedAtMMT": "30 Nov 2026, 01:14 AM",
   "leagueCount": 28,
-  "matchCount": 43,
+  "matchCount": 34,
   "goldenCount": 3,
-  "valueCount": 20,
+  "valueCount": 15,
   "filteredLowDataCount": 1,
   "matches": [
-    {
-      "id": "401874769",
-      "leagueSlug": "ita.1",
-      "leagueCode": "SER",
-      "leagueName": "Serie A",
-      "leagueGroup": "top5",
-      "homeId": "104",
-      "awayId": "4007",
-      "home": "AS Roma",
-      "away": "Monza",
-      "kickoffUTC": "2026-11-29T17:00Z",
-      "kickoffMMT": "29 Nov, 11:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 8.0,
-        "l3_conceded": 2.33,
-        "l3_sot": 7.33,
-        "l3_total_shots": 20.0,
-        "l3_blocked": 5.33,
-        "recent_corners": [
-          4,
-          8,
-          12
-        ],
-        "recent_conceded": [
-          3,
-          3,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401915374",
-            "date": "26 Nov",
-            "leagueCode": "UCL",
-            "venue": "A",
-            "opponent": "PSG",
-            "cornersWon": 4,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401874967",
-            "date": "21 Nov",
-            "leagueCode": "SER",
-            "venue": "A",
-            "opponent": "Parma",
-            "cornersWon": 8,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401874803",
-            "date": "08 Nov",
-            "leagueCode": "SER",
-            "venue": "H",
-            "opponent": "Sassuolo",
-            "cornersWon": 12,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": true
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 4.0,
-        "l3_conceded": 4.67,
-        "l3_sot": 5.33,
-        "l3_total_shots": 13.67,
-        "l3_blocked": 4.33,
-        "recent_corners": [
-          3,
-          7,
-          2
-        ],
-        "recent_conceded": [
-          7,
-          2,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401875009",
-            "date": "24 Nov",
-            "leagueCode": "SER",
-            "venue": "H",
-            "opponent": "Fiorentina",
-            "cornersWon": 3,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401874800",
-            "date": "08 Nov",
-            "leagueCode": "SER",
-            "venue": "H",
-            "opponent": "Atalanta",
-            "cornersWon": 7,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401874798",
-            "date": "31 Oct",
-            "leagueCode": "SER",
-            "venue": "A",
-            "opponent": "Bologna",
-            "cornersWon": 2,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 4.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 8.0,
-          "away": 4.0,
-          "total": 12.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 12.66,
-          "away": 9.66,
-          "total": 22.32
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 2.33,
-          "away": 4.67,
-          "homePts": -0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 6.3,
-        "refExpAway": 3.2,
-        "refTotal": 9.5,
-        "dominance": {
-          "side": "HOME",
-          "team": "AS Roma",
-          "teamAvg": 8.0,
-          "oppConceded": 4.67,
-          "gap": 4.0,
-          "expTeam": 6.3,
-          "note": "AS Roma တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 8.0 လုံးအထိ အားသာနေပြီး ပြိုင်ဘက်ကလည်း ပျမ်းမျှ 4.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Home Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": true,
-        "spikeNote": "AS Roma ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 12.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 22.32 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "AS Roma (2.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
-    {
-      "id": "401874727",
-      "leagueSlug": "den.1",
-      "leagueCode": "DEN",
-      "leagueName": "Danish Superliga",
-      "leagueGroup": "global",
-      "homeId": "607",
-      "awayId": "7853",
-      "home": "Silkeborg IF",
-      "away": "AGF",
-      "kickoffUTC": "2026-11-29T17:00Z",
-      "kickoffMMT": "29 Nov, 11:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 2.33,
-        "l3_conceded": 4.0,
-        "l3_sot": 2.0,
-        "l3_total_shots": 8.67,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          1,
-          0,
-          6
-        ],
-        "recent_conceded": [
-          1,
-          1,
-          10
-        ],
-        "recent_matches": [
-          {
-            "id": "401874575",
-            "date": "22 Nov",
-            "leagueCode": "DEN",
-            "venue": "A",
-            "opponent": "AC Horsens",
-            "cornersWon": 1,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401874537",
-            "date": "07 Nov",
-            "leagueCode": "DEN",
-            "venue": "H",
-            "opponent": "Lyngby",
-            "cornersWon": 0,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401874571",
-            "date": "01 Nov",
-            "leagueCode": "DEN",
-            "venue": "A",
-            "opponent": "Odense",
-            "cornersWon": 6,
-            "cornersConceded": 10
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 2.67,
-        "l3_sot": 6.67,
-        "l3_total_shots": 16.67,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          5,
-          4,
-          5
-        ],
-        "recent_conceded": [
-          3,
-          2,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401915808",
-            "date": "27 Nov",
-            "leagueCode": "UECL",
-            "venue": "A",
-            "opponent": "SK Brann",
-            "cornersWon": 5,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401874492",
-            "date": "21 Nov",
-            "leagueCode": "DEN",
-            "venue": "H",
-            "opponent": "Lyngby",
-            "cornersWon": 4,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401874570",
-            "date": "08 Nov",
-            "leagueCode": "DEN",
-            "venue": "H",
-            "opponent": "AC Horsens",
-            "cornersWon": 5,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 2.0,
-        "maxScore": 7.0,
-        "tier": "NO_BET",
-        "verdict": "NO BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 0.0,
-          "max": 3.0,
-          "home": 2.33,
-          "away": 4.67,
-          "total": 7.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.0,
-          "away": 10.34,
-          "total": 16.34
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 4.0,
-          "away": 2.67,
-          "homePts": 0.5,
-          "awayPts": -0.5
-        },
-        "refExpHome": 2.5,
-        "refExpAway": 4.3,
-        "refTotal": 6.8,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 2.0/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 7.0 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
-          "SOT+Blocked စုစုပေါင်း 16.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "AGF (2.67) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
-    {
-      "id": "401882795",
-      "leagueSlug": "esp.1",
-      "leagueCode": "LAL",
-      "leagueName": "La Liga",
-      "leagueGroup": "top5",
-      "homeId": "85",
-      "awayId": "102",
-      "home": "Celta Vigo",
-      "away": "Villarreal",
-      "kickoffUTC": "2026-11-29T17:30Z",
-      "kickoffMMT": "30 Nov, 12:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.33,
-        "l3_conceded": 5.0,
-        "l3_sot": 5.67,
-        "l3_total_shots": 15.33,
-        "l3_blocked": 4.33,
-        "recent_corners": [
-          6,
-          3,
-          4
-        ],
-        "recent_conceded": [
-          5,
-          8,
-          2
-        ],
-        "recent_matches": [
-          {
-            "id": "401915519",
-            "date": "27 Nov",
-            "leagueCode": "UEL",
-            "venue": "H",
-            "opponent": "Bournemouth",
-            "cornersWon": 6,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401882798",
-            "date": "22 Nov",
-            "leagueCode": "LAL",
-            "venue": "A",
-            "opponent": "Real Madrid",
-            "cornersWon": 3,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401928487",
-            "date": "14 Nov",
-            "leagueCode": "CDR",
-            "venue": "A",
-            "opponent": "Salamanca UDS",
-            "cornersWon": 4,
-            "cornersConceded": 2
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 3.0,
-        "l3_conceded": 9.0,
-        "l3_sot": 4.67,
-        "l3_total_shots": 11.0,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          0,
-          0,
-          9
-        ],
-        "recent_conceded": [
-          13,
-          10,
-          4
-        ],
-        "recent_matches": [
-          {
-            "id": "401915293",
-            "date": "26 Nov",
-            "leagueCode": "UCL",
-            "venue": "A",
-            "opponent": "Slavia Prague",
-            "cornersWon": 0,
-            "cornersConceded": 13
-          },
-          {
-            "id": "401882804",
-            "date": "22 Nov",
-            "leagueCode": "LAL",
-            "venue": "A",
-            "opponent": "Barcelona",
-            "cornersWon": 0,
-            "cornersConceded": 10
-          },
-          {
-            "id": "401882807",
-            "date": "09 Nov",
-            "leagueCode": "LAL",
-            "venue": "H",
-            "opponent": "Getafe",
-            "cornersWon": 9,
-            "cornersConceded": 4
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 3.5,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 0.0,
-          "max": 3.0,
-          "home": 4.33,
-          "away": 3.0,
-          "total": 7.33
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 10.0,
-          "away": 8.34,
-          "total": 18.34
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 5.0,
-          "away": 9.0,
-          "homePts": 0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 6.7,
-        "refExpAway": 4.0,
-        "refTotal": 10.7,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Villarreal ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 3.5/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 7.33 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
-          "SOT+Blocked စုစုပေါင်း 18.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.0 / 9.0, +1.5)"
-        ]
-      }
-    },
-    {
-      "id": "401878927",
-      "leagueSlug": "bel.1",
-      "leagueCode": "BEL",
-      "leagueName": "Belgian Pro League",
-      "leagueGroup": "global",
-      "homeId": "559",
-      "awayId": "570",
-      "home": "Standard Liege",
-      "away": "Club Brugge",
-      "kickoffUTC": "2026-11-29T17:30Z",
-      "kickoffMMT": "30 Nov, 12:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.67,
-        "l3_conceded": 4.33,
-        "l3_sot": 6.0,
-        "l3_total_shots": 16.67,
-        "l3_blocked": 3.0,
-        "recent_corners": [
-          4,
-          3,
-          10
-        ],
-        "recent_conceded": [
-          4,
-          5,
-          4
-        ],
-        "recent_matches": [
-          {
-            "id": "401878934",
-            "date": "23 Nov",
-            "leagueCode": "BEL",
-            "venue": "A",
-            "opponent": "Lommel SK",
-            "cornersWon": 4,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401878951",
-            "date": "07 Nov",
-            "leagueCode": "BEL",
-            "venue": "H",
-            "opponent": "Waasland-Beveren",
-            "cornersWon": 3,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401878953",
-            "date": "31 Oct",
-            "leagueCode": "BEL",
-            "venue": "H",
-            "opponent": "KV Kortrijk",
-            "cornersWon": 10,
-            "cornersConceded": 4
-          }
-        ],
-        "has_spike": true
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 8.0,
-        "l3_conceded": 3.33,
-        "l3_sot": 7.33,
-        "l3_total_shots": 19.67,
-        "l3_blocked": 6.0,
-        "recent_corners": [
-          8,
-          7,
-          9
-        ],
-        "recent_conceded": [
-          4,
-          5,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401915292",
-            "date": "26 Nov",
-            "leagueCode": "UCL",
-            "venue": "H",
-            "opponent": "Liverpool",
-            "cornersWon": 8,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401878935",
-            "date": "22 Nov",
-            "leagueCode": "BEL",
-            "venue": "A",
-            "opponent": "KV Mechelen",
-            "cornersWon": 7,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401878946",
-            "date": "08 Nov",
-            "leagueCode": "BEL",
-            "venue": "H",
-            "opponent": "Anderlecht",
-            "cornersWon": 9,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 5.0,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 5.67,
-          "away": 8.0,
-          "total": 13.67
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 9.0,
-          "away": 13.33,
-          "total": 22.33
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 4.33,
-          "away": 3.33,
-          "homePts": 0.5,
-          "awayPts": -0.5
-        },
-        "refExpHome": 4.5,
-        "refExpAway": 6.2,
-        "refTotal": 10.7,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Standard Liege ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 13.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 22.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "Club Brugge (3.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
-    {
-      "id": "401883105",
-      "leagueSlug": "esp.2",
-      "leagueCode": "LL2",
-      "leagueName": "La Liga 2",
-      "leagueGroup": "global",
-      "homeId": "3842",
-      "awayId": "8447",
-      "home": "Cádiz",
-      "away": "Córdoba",
-      "kickoffUTC": "2026-11-29T17:30Z",
-      "kickoffMMT": "30 Nov, 12:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 3.67,
-        "l3_conceded": 5.0,
-        "l3_sot": 4.67,
-        "l3_total_shots": 11.0,
-        "l3_blocked": 2.33,
-        "recent_corners": [
-          1,
-          2,
-          8
-        ],
-        "recent_conceded": [
-          7,
-          4,
-          4
-        ],
-        "recent_matches": [
-          {
-            "id": "401883108",
-            "date": "21 Nov",
-            "leagueCode": "LL2",
-            "venue": "A",
-            "opponent": "Real Sociedad II",
-            "cornersWon": 1,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401883117",
-            "date": "16 Nov",
-            "leagueCode": "LL2",
-            "venue": "A",
-            "opponent": "Eibar",
-            "cornersWon": 2,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401883121",
-            "date": "07 Nov",
-            "leagueCode": "LL2",
-            "venue": "H",
-            "opponent": "Real Oviedo",
-            "cornersWon": 8,
-            "cornersConceded": 4
-          }
-        ],
-        "has_spike": true
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 7.0,
-        "l3_conceded": 5.67,
-        "l3_sot": 6.33,
-        "l3_total_shots": 14.33,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          7,
-          3,
-          11
-        ],
-        "recent_conceded": [
-          4,
-          8,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401882300",
-            "date": "22 Nov",
-            "leagueCode": "LL2",
-            "venue": "H",
-            "opponent": "Real Oviedo",
-            "cornersWon": 7,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401883135",
-            "date": "15 Nov",
-            "leagueCode": "LL2",
-            "venue": "A",
-            "opponent": "Mallorca",
-            "cornersWon": 3,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401883143",
-            "date": "08 Nov",
-            "leagueCode": "LL2",
-            "venue": "H",
-            "opponent": "Ceuta",
-            "cornersWon": 11,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 5.5,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 3.67,
-          "away": 7.0,
-          "total": 10.67
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 7.0,
-          "away": 10.33,
-          "total": 17.33
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 5.0,
-          "away": 5.67,
-          "homePts": 0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 4.7,
-        "refExpAway": 6.0,
-        "refTotal": 10.7,
-        "dominance": {
-          "side": "AWAY",
-          "team": "Córdoba",
-          "teamAvg": 7.0,
-          "oppConceded": 5.0,
-          "gap": 3.3,
-          "expTeam": 6.0,
-          "note": "Córdoba တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 7.0 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 5.0 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": true,
-        "spikeNote": "Cádiz နှင့် Córdoba ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 5.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 10.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 17.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.0 / 5.67, +1.5)"
-        ]
-      }
-    },
-    {
-      "id": "401885390",
-      "leagueSlug": "por.1",
-      "leagueCode": "POR",
-      "leagueName": "Primeira Liga",
-      "leagueGroup": "global",
-      "homeId": "3699",
-      "awayId": "12216",
-      "home": "Gil Vicente",
-      "away": "Estoril",
-      "kickoffUTC": "2026-11-29T18:00Z",
-      "kickoffMMT": "30 Nov, 12:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 4.0,
-        "l3_sot": 2.33,
-        "l3_total_shots": 13.33,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          9,
-          2,
-          3
-        ],
-        "recent_conceded": [
-          1,
-          3,
-          8
-        ],
-        "recent_matches": [
-          {
-            "id": "401885396",
-            "date": "08 Nov",
-            "leagueCode": "POR",
-            "venue": "A",
-            "opponent": "Santa Clara",
-            "cornersWon": 9,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401885407",
-            "date": "03 Nov",
-            "leagueCode": "POR",
-            "venue": "H",
-            "opponent": "Vitória ",
-            "cornersWon": 2,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401885417",
-            "date": "25 Oct",
-            "leagueCode": "POR",
-            "venue": "H",
-            "opponent": "FC Porto",
-            "cornersWon": 3,
-            "cornersConceded": 8
-          }
-        ],
-        "has_spike": true
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 3.67,
-        "l3_conceded": 4.67,
-        "l3_sot": 5.33,
-        "l3_total_shots": 16.0,
-        "l3_blocked": 2.67,
-        "recent_corners": [
-          0,
-          6,
-          5
-        ],
-        "recent_conceded": [
-          8,
-          3,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401885404",
-            "date": "01 Nov",
-            "leagueCode": "POR",
-            "venue": "A",
-            "opponent": "FC Porto",
-            "cornersWon": 0,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401885418",
-            "date": "25 Oct",
-            "leagueCode": "POR",
-            "venue": "H",
-            "opponent": "Moreirense",
-            "cornersWon": 6,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401885429",
-            "date": "11 Oct",
-            "leagueCode": "POR",
-            "venue": "A",
-            "opponent": "Académico",
-            "cornersWon": 5,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 3.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 4.67,
-          "away": 3.67,
-          "total": 8.34
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.33,
-          "away": 8.0,
-          "total": 14.33
-        },
-        "l3": {
-          "pts": 1.0,
-          "max": 2.0,
-          "home": 4.0,
-          "away": 4.67,
-          "homePts": 0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 4.7,
-        "refExpAway": 3.8,
-        "refTotal": 8.5,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Gil Vicente ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 3.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 8.34 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 14.33 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (4.0 / 4.67, +1)"
-        ]
-      }
-    },
-    {
-      "id": "401878925",
-      "leagueSlug": "bel.1",
-      "leagueCode": "BEL",
-      "leagueName": "Belgian Pro League",
-      "leagueGroup": "global",
-      "homeId": "5807",
-      "awayId": "3611",
-      "home": "Union St.-Gilloise",
-      "away": "KAA Gent",
-      "kickoffUTC": "2026-11-29T18:15Z",
-      "kickoffMMT": "30 Nov, 12:45 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 8.33,
-        "l3_conceded": 2.0,
-        "l3_sot": 6.67,
-        "l3_total_shots": 24.0,
-        "l3_blocked": 6.0,
-        "recent_corners": [
-          9,
-          6,
-          10
-        ],
-        "recent_conceded": [
-          0,
-          3,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401915508",
-            "date": "27 Nov",
-            "leagueCode": "UEL",
-            "venue": "H",
-            "opponent": "Lech Poznan",
-            "cornersWon": 9,
-            "cornersConceded": 0
-          },
-          {
-            "id": "401878936",
-            "date": "22 Nov",
-            "leagueCode": "BEL",
-            "venue": "A",
-            "opponent": "KV Kortrijk",
-            "cornersWon": 6,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401878943",
-            "date": "09 Nov",
-            "leagueCode": "BEL",
-            "venue": "H",
-            "opponent": "Genk",
-            "cornersWon": 10,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 5.67,
-        "l3_conceded": 7.0,
-        "l3_sot": 4.0,
-        "l3_total_shots": 13.0,
-        "l3_blocked": 2.67,
-        "recent_corners": [
-          3,
-          10,
-          4
-        ],
-        "recent_conceded": [
-          10,
-          10,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401915804",
-            "date": "27 Nov",
-            "leagueCode": "UECL",
-            "venue": "H",
-            "opponent": "Red Star",
-            "cornersWon": 3,
-            "cornersConceded": 10
-          },
-          {
-            "id": "401878942",
-            "date": "22 Nov",
-            "leagueCode": "BEL",
-            "venue": "A",
-            "opponent": "Waasland-Beveren",
-            "cornersWon": 10,
-            "cornersConceded": 10
-          },
-          {
-            "id": "401878945",
-            "date": "08 Nov",
-            "leagueCode": "BEL",
-            "venue": "H",
-            "opponent": "KV Kortrijk",
-            "cornersWon": 4,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 5.5,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 8.33,
-          "away": 5.67,
-          "total": 14.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 12.67,
-          "away": 6.67,
-          "total": 19.34
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 2.0,
-          "away": 7.0,
-          "homePts": -0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 7.7,
-        "refExpAway": 3.8,
-        "refTotal": 11.5,
-        "dominance": {
-          "side": "HOME",
-          "team": "Union St.-Gilloise",
-          "teamAvg": 8.33,
-          "oppConceded": 7.0,
-          "gap": 2.7,
-          "expTeam": 7.7,
-          "note": "Union St.-Gilloise တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 8.33 လုံးအထိ အားသာနေပြီး ပြိုင်ဘက်ကလည်း ပျမ်းမျှ 7.0 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Home Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": true,
-        "spikeNote": "KAA Gent ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 5.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 14.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 19.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (2.0 / 7.0, +0.5)"
-        ]
-      }
-    },
-    {
-      "id": "401884727",
-      "leagueSlug": "ger.1",
-      "leagueCode": "BUN",
-      "leagueName": "Bundesliga",
-      "leagueGroup": "top5",
-      "homeId": "124",
-      "awayId": "131",
-      "home": "Borussia Dortmund",
-      "away": "Bayer Leverkusen",
-      "kickoffUTC": "2026-11-29T18:30Z",
-      "kickoffMMT": "30 Nov, 01:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 6.0,
-        "l3_conceded": 7.0,
-        "l3_sot": 5.0,
-        "l3_total_shots": 15.67,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          5,
-          7,
-          6
-        ],
-        "recent_conceded": [
-          8,
-          7,
-          6
-        ],
-        "recent_matches": [
-          {
-            "id": "401915295",
-            "date": "25 Nov",
-            "leagueCode": "UCL",
-            "venue": "A",
-            "opponent": "Arsenal",
-            "cornersWon": 5,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401884731",
-            "date": "21 Nov",
-            "leagueCode": "BUN",
-            "venue": "A",
-            "opponent": "Gladbach",
-            "cornersWon": 7,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401884745",
-            "date": "07 Nov",
-            "leagueCode": "BUN",
-            "venue": "H",
-            "opponent": "Elversberg",
-            "cornersWon": 6,
-            "cornersConceded": 6
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.67,
-        "l3_conceded": 3.67,
-        "l3_sot": 6.67,
-        "l3_total_shots": 14.33,
-        "l3_blocked": 1.67,
-        "recent_corners": [
-          6,
-          8,
-          6
-        ],
-        "recent_conceded": [
-          6,
-          3,
-          2
-        ],
-        "recent_matches": [
-          {
-            "id": "401915517",
-            "date": "27 Nov",
-            "leagueCode": "UEL",
-            "venue": "A",
-            "opponent": "Dinamo Zagreb",
-            "cornersWon": 6,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401884735",
-            "date": "21 Nov",
-            "leagueCode": "BUN",
-            "venue": "H",
-            "opponent": "Paderborn",
-            "cornersWon": 8,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401884738",
-            "date": "08 Nov",
-            "leagueCode": "BUN",
-            "venue": "A",
-            "opponent": "Cologne",
-            "cornersWon": 6,
-            "cornersConceded": 2
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 5.5,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 6.0,
-          "away": 6.67,
-          "total": 12.67
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 8.67,
-          "away": 8.34,
-          "total": 17.01
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 7.0,
-          "away": 3.67,
-          "homePts": 1.0,
-          "awayPts": -0.5
-        },
-        "refExpHome": 4.8,
-        "refExpAway": 6.8,
-        "refTotal": 11.6,
-        "dominance": {
-          "side": "AWAY",
-          "team": "Bayer Leverkusen",
-          "teamAvg": 6.67,
-          "oppConceded": 7.0,
-          "gap": 0.7,
-          "expTeam": 6.8,
-          "note": "Bayer Leverkusen တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 6.67 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 7.0 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 5.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 12.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 17.01 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (7.0 / 3.67, +0.5)"
-        ]
-      }
-    },
-    {
-      "id": "401899529",
-      "leagueSlug": "ita.2",
-      "leagueCode": "SRB",
-      "leagueName": "Serie B",
-      "leagueGroup": "global",
-      "homeId": "3345",
-      "awayId": "3956",
-      "home": "Arezzo",
-      "away": "Pisa",
-      "kickoffUTC": "2026-11-29T18:30Z",
-      "kickoffMMT": "30 Nov, 01:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.33,
-        "l3_conceded": 5.0,
-        "l3_sot": 3.67,
-        "l3_total_shots": 13.33,
-        "l3_blocked": 4.33,
-        "recent_corners": [
-          5,
-          3,
-          8
-        ],
-        "recent_conceded": [
-          3,
-          6,
-          6
-        ],
-        "recent_matches": [
-          {
-            "id": "401899534",
-            "date": "26 Nov",
-            "leagueCode": "SRB",
-            "venue": "A",
-            "opponent": "Mantova",
-            "cornersWon": 5,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401899549",
-            "date": "22 Nov",
-            "leagueCode": "SRB",
-            "venue": "H",
-            "opponent": "Padova",
-            "cornersWon": 3,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401899555",
-            "date": "07 Nov",
-            "leagueCode": "SRB",
-            "venue": "A",
-            "opponent": "Juve Stabia",
-            "cornersWon": 8,
-            "cornersConceded": 6
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 7.0,
-        "l3_conceded": 3.33,
-        "l3_sot": 5.0,
-        "l3_total_shots": 15.67,
-        "l3_blocked": 5.0,
-        "recent_corners": [
-          2,
-          11,
-          8
-        ],
-        "recent_conceded": [
-          1,
-          5,
-          4
-        ],
-        "recent_matches": [
-          {
-            "id": "401899531",
-            "date": "26 Nov",
-            "leagueCode": "SRB",
-            "venue": "H",
-            "opponent": "Modena",
-            "cornersWon": 2,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401899544",
-            "date": "22 Nov",
-            "leagueCode": "SRB",
-            "venue": "A",
-            "opponent": "Empoli",
-            "cornersWon": 11,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401899551",
-            "date": "07 Nov",
-            "leagueCode": "SRB",
-            "venue": "H",
-            "opponent": "Sudtirol",
-            "cornersWon": 8,
-            "cornersConceded": 4
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 5.0,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 5.33,
-          "away": 7.0,
-          "total": 12.33
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 8.0,
-          "away": 10.0,
-          "total": 18.0
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 5.0,
-          "away": 3.33,
-          "homePts": 0.5,
-          "awayPts": -0.5
-        },
-        "refExpHome": 4.3,
-        "refExpAway": 6.0,
-        "refTotal": 10.3,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Pisa ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 12.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 18.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "Pisa (3.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
     {
       "id": "401875533",
       "leagueSlug": "ned.1",
@@ -1862,6 +471,157 @@
       }
     },
     {
+      "id": "401876389",
+      "leagueSlug": "fra.1",
+      "leagueCode": "LG1",
+      "leagueName": "Ligue 1",
+      "leagueGroup": "top5",
+      "homeId": "167",
+      "awayId": "174",
+      "home": "Lyon",
+      "away": "AS Monaco",
+      "kickoffUTC": "2026-11-29T19:45Z",
+      "kickoffMMT": "30 Nov, 02:15 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 8.0,
+        "l3_conceded": 4.67,
+        "l3_sot": 5.0,
+        "l3_total_shots": 13.67,
+        "l3_blocked": 3.67,
+        "recent_corners": [
+          9,
+          7,
+          8
+        ],
+        "recent_conceded": [
+          6,
+          7,
+          1
+        ],
+        "recent_matches": [
+          {
+            "id": "401915501",
+            "date": "27 Nov",
+            "leagueCode": "UEL",
+            "venue": "H",
+            "opponent": "Lillestrom",
+            "cornersWon": 9,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401876402",
+            "date": "22 Nov",
+            "leagueCode": "LG1",
+            "venue": "A",
+            "opponent": "Lille",
+            "cornersWon": 7,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401876410",
+            "date": "08 Nov",
+            "leagueCode": "LG1",
+            "venue": "A",
+            "opponent": "Brest",
+            "cornersWon": 8,
+            "cornersConceded": 1
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 5.67,
+        "l3_conceded": 4.0,
+        "l3_sot": 4.33,
+        "l3_total_shots": 12.0,
+        "l3_blocked": 2.0,
+        "recent_corners": [
+          7,
+          3,
+          7
+        ],
+        "recent_conceded": [
+          4,
+          0,
+          8
+        ],
+        "recent_matches": [
+          {
+            "id": "401915811",
+            "date": "27 Nov",
+            "leagueCode": "UECL",
+            "venue": "A",
+            "opponent": "Hearts",
+            "cornersWon": 7,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401876399",
+            "date": "22 Nov",
+            "leagueCode": "LG1",
+            "venue": "H",
+            "opponent": "Auxerre",
+            "cornersWon": 3,
+            "cornersConceded": 0
+          },
+          {
+            "id": "401876408",
+            "date": "08 Nov",
+            "leagueCode": "LG1",
+            "venue": "A",
+            "opponent": "Le Mans",
+            "cornersWon": 7,
+            "cornersConceded": 8
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 5.0,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 3.0,
+          "max": 3.0,
+          "home": 8.0,
+          "away": 5.67,
+          "total": 13.67
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 8.67,
+          "away": 6.33,
+          "total": 15.0
+        },
+        "l3": {
+          "pts": 1.0,
+          "max": 2.0,
+          "home": 4.67,
+          "away": 4.0,
+          "homePts": 0.5,
+          "awayPts": 0.5
+        },
+        "refExpHome": 6.0,
+        "refExpAway": 5.2,
+        "refTotal": 11.2,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 13.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 15.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (4.67 / 4.0, +1)"
+        ]
+      }
+    },
+    {
       "id": "401874994",
       "leagueSlug": "ita.1",
       "leagueCode": "SER",
@@ -2017,157 +777,6 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 9.66 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
           "SOT+Blocked စုစုပေါင်း 18.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "Como (2.67) နှင့် Juventus (3.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (-1)"
-        ]
-      }
-    },
-    {
-      "id": "401876389",
-      "leagueSlug": "fra.1",
-      "leagueCode": "LG1",
-      "leagueName": "Ligue 1",
-      "leagueGroup": "top5",
-      "homeId": "167",
-      "awayId": "174",
-      "home": "Lyon",
-      "away": "AS Monaco",
-      "kickoffUTC": "2026-11-29T19:45Z",
-      "kickoffMMT": "30 Nov, 02:15 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 8.0,
-        "l3_conceded": 4.67,
-        "l3_sot": 5.0,
-        "l3_total_shots": 13.67,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          9,
-          7,
-          8
-        ],
-        "recent_conceded": [
-          6,
-          7,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401915501",
-            "date": "27 Nov",
-            "leagueCode": "UEL",
-            "venue": "H",
-            "opponent": "Lillestrom",
-            "cornersWon": 9,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401876402",
-            "date": "22 Nov",
-            "leagueCode": "LG1",
-            "venue": "A",
-            "opponent": "Lille",
-            "cornersWon": 7,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401876410",
-            "date": "08 Nov",
-            "leagueCode": "LG1",
-            "venue": "A",
-            "opponent": "Brest",
-            "cornersWon": 8,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 5.67,
-        "l3_conceded": 4.0,
-        "l3_sot": 4.33,
-        "l3_total_shots": 12.0,
-        "l3_blocked": 2.0,
-        "recent_corners": [
-          7,
-          3,
-          7
-        ],
-        "recent_conceded": [
-          4,
-          0,
-          8
-        ],
-        "recent_matches": [
-          {
-            "id": "401915811",
-            "date": "27 Nov",
-            "leagueCode": "UECL",
-            "venue": "A",
-            "opponent": "Hearts",
-            "cornersWon": 7,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401876399",
-            "date": "22 Nov",
-            "leagueCode": "LG1",
-            "venue": "H",
-            "opponent": "Auxerre",
-            "cornersWon": 3,
-            "cornersConceded": 0
-          },
-          {
-            "id": "401876408",
-            "date": "08 Nov",
-            "leagueCode": "LG1",
-            "venue": "A",
-            "opponent": "Le Mans",
-            "cornersWon": 7,
-            "cornersConceded": 8
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 5.0,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 8.0,
-          "away": 5.67,
-          "total": 13.67
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 8.67,
-          "away": 6.33,
-          "total": 15.0
-        },
-        "l3": {
-          "pts": 1.0,
-          "max": 2.0,
-          "home": 4.67,
-          "away": 4.0,
-          "homePts": 0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 6.0,
-        "refExpAway": 5.2,
-        "refTotal": 11.2,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 13.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 15.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (4.67 / 4.0, +1)"
         ]
       }
     },
@@ -6477,22 +5086,31 @@
       "kickoffMMT": "16 Dec, 02:30 AM",
       "homeStats": {
         "sample_size": 3,
-        "l3_corners": 8.0,
-        "l3_conceded": 4.0,
-        "l3_sot": 4.67,
-        "l3_total_shots": 15.0,
-        "l3_blocked": 6.0,
+        "l3_corners": 6.67,
+        "l3_conceded": 5.0,
+        "l3_sot": 5.0,
+        "l3_total_shots": 16.0,
+        "l3_blocked": 6.67,
         "recent_corners": [
+          3,
           9,
-          8,
-          7
+          8
         ],
         "recent_conceded": [
-          3,
           6,
-          3
+          3,
+          6
         ],
         "recent_matches": [
+          {
+            "id": "401878753",
+            "date": "29 Nov",
+            "leagueCode": "EPL",
+            "venue": "A",
+            "opponent": "Arsenal",
+            "cornersWon": 3,
+            "cornersConceded": 6
+          },
           {
             "id": "401915379",
             "date": "25 Nov",
@@ -6510,15 +5128,6 @@
             "opponent": "Fulham",
             "cornersWon": 8,
             "cornersConceded": 6
-          },
-          {
-            "id": "401878757",
-            "date": "08 Nov",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Nottm Forest",
-            "cornersWon": 7,
-            "cornersConceded": 3
           }
         ],
         "has_spike": false
@@ -6580,37 +5189,37 @@
         "l1": {
           "pts": 3.0,
           "max": 3.0,
-          "home": 8.0,
+          "home": 6.67,
           "away": 5.67,
-          "total": 13.67
+          "total": 12.34
         },
         "l2": {
           "pts": 2.0,
           "max": 2.0,
           "mode": "exact",
-          "home": 10.67,
+          "home": 11.67,
           "away": 7.34,
-          "total": 18.01
+          "total": 19.01
         },
         "l3": {
           "pts": 1.0,
           "max": 2.0,
-          "home": 4.0,
+          "home": 5.0,
           "away": 4.0,
           "homePts": 0.5,
           "awayPts": 0.5
         },
-        "refExpHome": 6.0,
-        "refExpAway": 4.8,
-        "refTotal": 10.8,
+        "refExpHome": 5.3,
+        "refExpAway": 5.3,
+        "refTotal": 10.6,
         "dominance": null,
         "hasSpike": false,
         "spikeNote": null,
         "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.0/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
         "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 13.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 18.01 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (4.0 / 4.0, +1)"
+          "L3 ထောင့်ကန်ဘောပေါင်း 12.34 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 19.01 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (5.0 / 4.0, +1)"
         ]
       }
     }
