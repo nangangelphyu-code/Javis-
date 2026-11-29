@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:13:24Z",
+  "generated_at": "2026-11-29T07:20:52Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -1198,6 +1198,306 @@
             "opp": "Kid'minster",
             "cr": 4,
             "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401933719",
+      "league": "USA MLS",
+      "league_slug": "usa.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:00:00Z",
+      "home_team": "New England Revolution",
+      "away_team": "Philadelphia Union",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.33,
+        "away_l3_corners": 6.67,
+        "home_l3_chaos": 6.34,
+        "away_l3_chaos": 12.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.33,
+        "away_l3_conceded": 2.0,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Philadelphia",
+            "cr": 0,
+            "con": 5
+          },
+          {
+            "date": "22 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "Philadelphia",
+            "cr": 5,
+            "con": 9
+          },
+          {
+            "date": "08 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Orlando",
+            "cr": 8,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "New England",
+            "cr": 5,
+            "con": 0
+          },
+          {
+            "date": "22 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "New England",
+            "cr": 9,
+            "con": 5
+          },
+          {
+            "date": "08 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "Toronto",
+            "cr": 6,
+            "con": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "401933716",
+      "league": "USA MLS",
+      "league_slug": "usa.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T01:00:00Z",
+      "home_team": "FC Dallas",
+      "away_team": "Portland Timbers",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.33,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 14.33,
+        "away_l3_chaos": 7.34,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.33,
+        "away_l3_conceded": 6.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Portland",
+            "cr": 6,
+            "con": 4
+          },
+          {
+            "date": "22 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "Portland",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "08 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "Colorado",
+            "cr": 6,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "Dallas",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "22 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Dallas",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "08 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Austin",
+            "cr": 5,
+            "con": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "401933735",
+      "league": "USA MLS",
+      "league_slug": "usa.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T01:00:00Z",
+      "home_team": "St. Louis CITY SC",
+      "away_team": "LAFC",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.33,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 7.33,
+        "away_l3_chaos": 12.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.67,
+        "away_l3_conceded": 6.0,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "LAFC",
+            "cr": 9,
+            "con": 3
+          },
+          {
+            "date": "24 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "LAFC",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "08 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Houston",
+            "cr": 3,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "St. Louis",
+            "cr": 3,
+            "con": 9
+          },
+          {
+            "date": "24 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "St. Louis",
+            "cr": 2,
+            "con": 7
+          },
+          {
+            "date": "08 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Seattle",
+            "cr": 12,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401933715",
+      "league": "USA MLS",
+      "league_slug": "usa.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T03:00:00Z",
+      "home_team": "San Jose Earthquakes",
+      "away_team": "Houston Dynamo FC",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.67,
+        "away_l3_corners": 6.67,
+        "home_l3_chaos": 7.33,
+        "away_l3_chaos": 9.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.33,
+        "away_l3_conceded": 4.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Houston",
+            "cr": 2,
+            "con": 6
+          },
+          {
+            "date": "25 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "Houston",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "08 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Minnesota",
+            "cr": 2,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "San Jose",
+            "cr": 6,
+            "con": 2
+          },
+          {
+            "date": "25 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "San Jose",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "08 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "St. Louis",
+            "cr": 9,
+            "con": 3
           }
         ]
       }
