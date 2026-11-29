@@ -1,20 +1,20 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "29 Nov 2026, 05:09 AM",
+  "updatedAtMMT": "29 Nov 2026, 07:26 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 190,
-    "pendingCount": 18,
+    "totalGraded": 192,
+    "pendingCount": 16,
     "picksSummary": {
-      "hits": 44,
-      "misses": 30,
-      "total": 74,
-      "hitRate": 59.5
+      "hits": 45,
+      "misses": 31,
+      "total": 76,
+      "hitRate": 59.2
     },
     "allSummary": {
-      "hits": 108,
-      "misses": 82,
-      "total": 190,
+      "hits": 109,
+      "misses": 83,
+      "total": 192,
       "hitRate": 56.8
     },
     "byTier": {
@@ -25,10 +25,10 @@
         "hitRate": 60.0
       },
       "VALUE": {
-        "hits": 35,
-        "misses": 24,
-        "total": 59,
-        "hitRate": 59.3
+        "hits": 36,
+        "misses": 25,
+        "total": 61,
+        "hitRate": 59.0
       },
       "RISKY": {
         "hits": 44,
@@ -44,10 +44,10 @@
       }
     },
     "exactMode": {
-      "hits": 44,
-      "misses": 30,
-      "total": 74,
-      "hitRate": 59.5
+      "hits": 45,
+      "misses": 31,
+      "total": 76,
+      "hitRate": 59.2
     },
     "fallbackMode": {
       "hits": 0,
@@ -70,6 +70,14 @@
         "hits": 2,
         "misses": 0,
         "total": 2,
+        "hitRate": 100.0
+      },
+      {
+        "code": "POR",
+        "name": "Primeira Liga",
+        "hits": 1,
+        "misses": 0,
+        "total": 1,
         "hitRate": 100.0
       },
       {
@@ -97,14 +105,6 @@
         "hitRate": 75.0
       },
       {
-        "code": "MLS",
-        "name": "USA MLS",
-        "hits": 3,
-        "misses": 1,
-        "total": 4,
-        "hitRate": 75.0
-      },
-      {
         "code": "CHP",
         "name": "Championship",
         "hits": 7,
@@ -119,6 +119,14 @@
         "misses": 1,
         "total": 3,
         "hitRate": 66.7
+      },
+      {
+        "code": "MLS",
+        "name": "USA MLS",
+        "hits": 3,
+        "misses": 2,
+        "total": 5,
+        "hitRate": 60.0
       },
       {
         "code": "SRB",
@@ -655,12 +663,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 5,
+      "actualAwayCorners": 0,
+      "actualTotal": 5,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "29 Nov, 07:26 AM"
     },
     {
       "id": "401885385",
@@ -682,12 +691,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 8,
+      "actualAwayCorners": 3,
+      "actualTotal": 11,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "29 Nov, 07:26 AM"
     },
     {
       "id": "401882789",
