@@ -1,10 +1,10 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "29 Nov 2026, 07:26 AM",
+  "updatedAtMMT": "29 Nov 2026, 09:21 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 192,
-    "pendingCount": 16,
+    "totalGraded": 195,
+    "pendingCount": 13,
     "picksSummary": {
       "hits": 45,
       "misses": 31,
@@ -12,10 +12,10 @@
       "hitRate": 59.2
     },
     "allSummary": {
-      "hits": 109,
+      "hits": 112,
       "misses": 83,
-      "total": 192,
-      "hitRate": 56.8
+      "total": 195,
+      "hitRate": 57.4
     },
     "byTier": {
       "GOLDEN": {
@@ -31,16 +31,16 @@
         "hitRate": 59.0
       },
       "RISKY": {
-        "hits": 44,
+        "hits": 46,
         "misses": 33,
-        "total": 77,
-        "hitRate": 57.1
+        "total": 79,
+        "hitRate": 58.2
       },
       "NO_BET": {
-        "hits": 20,
+        "hits": 21,
         "misses": 19,
-        "total": 39,
-        "hitRate": 51.3
+        "total": 40,
+        "hitRate": 52.5
       }
     },
     "exactMode": {
@@ -582,12 +582,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 3,
+      "actualTotal": 10,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "29 Nov, 09:21 AM"
     },
     {
       "id": "401933722",
@@ -609,12 +610,13 @@
       "targetLine": 9.5,
       "dominanceSide": "AWAY",
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 4,
+      "actualAwayCorners": 9,
+      "actualTotal": 13,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "29 Nov, 09:21 AM"
     },
     {
       "id": "401912709",
@@ -636,12 +638,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 2,
+      "actualAwayCorners": 8,
+      "actualTotal": 10,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "29 Nov, 09:21 AM"
     },
     {
       "id": "401933723",
