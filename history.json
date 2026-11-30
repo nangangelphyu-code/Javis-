@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "30 Nov 2026, 07:32 AM",
+  "updatedAtMMT": "30 Nov 2026, 09:26 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 262,
-    "pendingCount": 21,
+    "totalGraded": 263,
+    "pendingCount": 20,
     "picksSummary": {
-      "hits": 64,
+      "hits": 65,
       "misses": 44,
-      "total": 108,
-      "hitRate": 59.3
+      "total": 109,
+      "hitRate": 59.6
     },
     "allSummary": {
-      "hits": 145,
+      "hits": 146,
       "misses": 117,
-      "total": 262,
-      "hitRate": 55.3
+      "total": 263,
+      "hitRate": 55.5
     },
     "byTier": {
       "GOLDEN": {
@@ -25,10 +25,10 @@
         "hitRate": 57.1
       },
       "VALUE": {
-        "hits": 52,
+        "hits": 53,
         "misses": 35,
-        "total": 87,
-        "hitRate": 59.8
+        "total": 88,
+        "hitRate": 60.2
       },
       "RISKY": {
         "hits": 53,
@@ -44,10 +44,10 @@
       }
     },
     "exactMode": {
-      "hits": 64,
+      "hits": 65,
       "misses": 44,
-      "total": 108,
-      "hitRate": 59.3
+      "total": 109,
+      "hitRate": 59.6
     },
     "fallbackMode": {
       "hits": 0,
@@ -59,9 +59,9 @@
       {
         "code": "ARG",
         "name": "Argentina Liga",
-        "hits": 2,
+        "hits": 3,
         "misses": 0,
-        "total": 2,
+        "total": 3,
         "hitRate": 100.0
       },
       {
@@ -787,12 +787,13 @@
       "targetLine": 9.5,
       "dominanceSide": "HOME",
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 5,
+      "actualTotal": 12,
+      "grade": "HIT",
+      "isExtraTime": true,
+      "gradedAtMMT": "30 Nov, 09:26 AM"
     },
     {
       "id": "401841328",
