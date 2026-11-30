@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:10:56Z",
+  "generated_at": "2026-11-30T05:22:56Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -828,6 +828,81 @@
       }
     },
     {
+      "id": "401879221",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-01T20:00:00Z",
+      "home_team": "Coventry City",
+      "away_team": "Ipswich Town",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.0,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 8.0,
+        "away_l3_chaos": 8.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 7.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Leeds",
+            "cr": 3,
+            "con": 9
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "C Palace",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "07 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Everton",
+            "cr": 2,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Aston Villa",
+            "cr": 4,
+            "con": 7
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Spurs",
+            "cr": 6,
+            "con": 8
+          },
+          {
+            "date": "08 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Bournemouth",
+            "cr": 2,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
       "id": "401880707",
       "league": "England League One",
       "league_slug": "eng.3",
@@ -903,6 +978,456 @@
       }
     },
     {
+      "id": "401878326",
+      "league": "Scottish Premiership",
+      "league_slug": "sco.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T19:45:00Z",
+      "home_team": "Dundee",
+      "away_team": "Celtic",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.33,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 4.33,
+        "away_l3_chaos": 11.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.67,
+        "away_l3_conceded": 3.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Aberdeen",
+            "cr": 6,
+            "con": 7
+          },
+          {
+            "date": "25 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Hibernian",
+            "cr": 3,
+            "con": 5
+          },
+          {
+            "date": "22 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Hearts",
+            "cr": 1,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Hearts",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "27 Nov",
+            "comp": "UEL",
+            "ha": "A",
+            "opp": "Torreense",
+            "cr": 7,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "St Mirren",
+            "cr": 4,
+            "con": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878325",
+      "league": "Scottish Premiership",
+      "league_slug": "sco.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T19:45:00Z",
+      "home_team": "Falkirk",
+      "away_team": "Motherwell",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.0,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 7.67,
+        "away_l3_chaos": 7.34,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.67,
+        "away_l3_conceded": 9.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Rangers",
+            "cr": 1,
+            "con": 13
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "St Johnstone",
+            "cr": 3,
+            "con": 6
+          },
+          {
+            "date": "08 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Hearts",
+            "cr": 5,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Hibernian",
+            "cr": 5,
+            "con": 2
+          },
+          {
+            "date": "22 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Rangers",
+            "cr": 4,
+            "con": 13
+          },
+          {
+            "date": "07 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Dundee Utd",
+            "cr": 7,
+            "con": 13
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878324",
+      "league": "Scottish Premiership",
+      "league_slug": "sco.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T19:45:00Z",
+      "home_team": "Heart of Midlothian",
+      "away_team": "Aberdeen",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 14.0,
+        "away_l3_chaos": 9.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 7.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Celtic",
+            "cr": 3,
+            "con": 4
+          },
+          {
+            "date": "27 Nov",
+            "comp": "UECL",
+            "ha": "H",
+            "opp": "Monaco",
+            "cr": 4,
+            "con": 7
+          },
+          {
+            "date": "22 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Dundee",
+            "cr": 8,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Dundee",
+            "cr": 7,
+            "con": 6
+          },
+          {
+            "date": "25 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Rangers",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Kilmarnock",
+            "cr": 1,
+            "con": 14
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878323",
+      "league": "Scottish Premiership",
+      "league_slug": "sco.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T19:45:00Z",
+      "home_team": "Kilmarnock",
+      "away_team": "Hibernian",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 7.67,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 7.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.67,
+        "away_l3_conceded": 4.33,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "St Mirren",
+            "cr": 6,
+            "con": 2
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Aberdeen",
+            "cr": 14,
+            "con": 1
+          },
+          {
+            "date": "08 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Celtic",
+            "cr": 3,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Motherwell",
+            "cr": 2,
+            "con": 5
+          },
+          {
+            "date": "25 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Dundee",
+            "cr": 5,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Dundee Utd",
+            "cr": 4,
+            "con": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878322",
+      "league": "Scottish Premiership",
+      "league_slug": "sco.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T19:45:00Z",
+      "home_team": "Rangers",
+      "away_team": "Dundee United",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 9.67,
+        "away_l3_corners": 10.33,
+        "home_l3_chaos": 17.67,
+        "away_l3_chaos": 13.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.67,
+        "away_l3_conceded": 7.0,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Falkirk",
+            "cr": 13,
+            "con": 1
+          },
+          {
+            "date": "25 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Aberdeen",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "22 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Motherwell",
+            "cr": 13,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "St Johnstone",
+            "cr": 13,
+            "con": 10
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Hibernian",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "07 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Motherwell",
+            "cr": 13,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878321",
+      "league": "Scottish Premiership",
+      "league_slug": "sco.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T19:45:00Z",
+      "home_team": "St Johnstone",
+      "away_team": "St Mirren",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.67,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 11.0,
+        "away_l3_chaos": 8.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.0,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Dundee Utd",
+            "cr": 10,
+            "con": 13
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Falkirk",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "07 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Dundee",
+            "cr": 4,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Kilmarnock",
+            "cr": 2,
+            "con": 6
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Celtic",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "08 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Rangers",
+            "cr": 7,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
       "id": "401933719",
       "league": "USA MLS",
       "league_slug": "usa.1",
@@ -973,6 +1498,756 @@
             "opp": "Toronto",
             "cr": 6,
             "con": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "401841338",
+      "league": "Brazil Serie A",
+      "league_slug": "bra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:30:00Z",
+      "home_team": "Athletico-PR",
+      "away_team": "São Paulo",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.0,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 8.0,
+        "away_l3_chaos": 6.34,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 5.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Mirassol",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "23 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Remo",
+            "cr": 4,
+            "con": 4
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Flamengo",
+            "cr": 4,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "27 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Remo",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "24 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Botafogo",
+            "cr": 3,
+            "con": 6
+          },
+          {
+            "date": "20 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Fluminense",
+            "cr": 8,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401841339",
+      "league": "Brazil Serie A",
+      "league_slug": "bra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:30:00Z",
+      "home_team": "Bahia",
+      "away_team": "Atlético-MG",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 9.0,
+        "home_l3_chaos": 7.67,
+        "away_l3_chaos": 8.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.67,
+        "away_l3_conceded": 2.67,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Botafogo",
+            "cr": 3,
+            "con": 7
+          },
+          {
+            "date": "22 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Coritiba",
+            "cr": 8,
+            "con": 9
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Grêmio",
+            "cr": 4,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Vasco",
+            "cr": 10,
+            "con": 4
+          },
+          {
+            "date": "26 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Corinthians",
+            "cr": 14,
+            "con": 0
+          },
+          {
+            "date": "15 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Mirassol",
+            "cr": 3,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401841340",
+      "league": "Brazil Serie A",
+      "league_slug": "bra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:30:00Z",
+      "home_team": "Cruzeiro",
+      "away_team": "Internacional",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.33,
+        "away_l3_corners": 8.67,
+        "home_l3_chaos": 8.67,
+        "away_l3_chaos": 10.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.0,
+        "away_l3_conceded": 8.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Fluminense",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "22 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Chapecoense",
+            "cr": 7,
+            "con": 4
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Palmeiras",
+            "cr": 7,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Bragantino",
+            "cr": 7,
+            "con": 9
+          },
+          {
+            "date": "24 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Vitória",
+            "cr": 11,
+            "con": 5
+          },
+          {
+            "date": "20 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Vasco",
+            "cr": 8,
+            "con": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "401841341",
+      "league": "Brazil Serie A",
+      "league_slug": "bra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:30:00Z",
+      "home_team": "Flamengo",
+      "away_team": "Chapecoense",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.67,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 10.33,
+        "away_l3_chaos": 7.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.67,
+        "away_l3_conceded": 7.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Coritiba",
+            "cr": 5,
+            "con": 2
+          },
+          {
+            "date": "22 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Palmeiras",
+            "cr": 10,
+            "con": 2
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Athletico-PR",
+            "cr": 5,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "25 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Palmeiras",
+            "cr": 5,
+            "con": 10
+          },
+          {
+            "date": "22 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Cruzeiro",
+            "cr": 4,
+            "con": 7
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Remo",
+            "cr": 5,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401841347",
+      "league": "Brazil Serie A",
+      "league_slug": "bra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:30:00Z",
+      "home_team": "Grêmio",
+      "away_team": "Mirassol",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.67,
+        "away_l3_corners": 2.67,
+        "home_l3_chaos": 8.33,
+        "away_l3_chaos": 4.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 5.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Corinthians",
+            "cr": 2,
+            "con": 4
+          },
+          {
+            "date": "24 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Santos",
+            "cr": 2,
+            "con": 9
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Bahia",
+            "cr": 7,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Athletico-PR",
+            "cr": 3,
+            "con": 4
+          },
+          {
+            "date": "23 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Fluminense",
+            "cr": 1,
+            "con": 8
+          },
+          {
+            "date": "15 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Atlético-MG",
+            "cr": 4,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401841343",
+      "league": "Brazil Serie A",
+      "league_slug": "bra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:30:00Z",
+      "home_team": "Palmeiras",
+      "away_team": "Coritiba",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.33,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 8.33,
+        "away_l3_chaos": 8.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.33,
+        "away_l3_conceded": 5.33,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "25 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Chapecoense",
+            "cr": 10,
+            "con": 5
+          },
+          {
+            "date": "22 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Flamengo",
+            "cr": 2,
+            "con": 10
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Cruzeiro",
+            "cr": 1,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Flamengo",
+            "cr": 2,
+            "con": 5
+          },
+          {
+            "date": "22 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Bahia",
+            "cr": 9,
+            "con": 8
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Santos",
+            "cr": 5,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401841344",
+      "league": "Brazil Serie A",
+      "league_slug": "bra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:30:00Z",
+      "home_team": "Red Bull Bragantino",
+      "away_team": "Fluminense",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 7.33,
+        "away_l3_corners": 6.0,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 10.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.0,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Internacional",
+            "cr": 9,
+            "con": 7
+          },
+          {
+            "date": "23 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Vasco",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "20 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Vitória",
+            "cr": 8,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Cruzeiro",
+            "cr": 4,
+            "con": 5
+          },
+          {
+            "date": "23 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Mirassol",
+            "cr": 8,
+            "con": 1
+          },
+          {
+            "date": "20 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "São Paulo",
+            "cr": 6,
+            "con": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "401841345",
+      "league": "Brazil Serie A",
+      "league_slug": "bra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:30:00Z",
+      "home_team": "Remo",
+      "away_team": "Corinthians",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.67,
+        "away_l3_corners": 2.0,
+        "home_l3_chaos": 6.66,
+        "away_l3_chaos": 7.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.33,
+        "away_l3_conceded": 6.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "27 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "São Paulo",
+            "cr": 3,
+            "con": 4
+          },
+          {
+            "date": "23 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Athletico-PR",
+            "cr": 4,
+            "con": 4
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Chapecoense",
+            "cr": 4,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Grêmio",
+            "cr": 4,
+            "con": 2
+          },
+          {
+            "date": "26 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Atlético-MG",
+            "cr": 0,
+            "con": 14
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Botafogo",
+            "cr": 2,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401841346",
+      "league": "Brazil Serie A",
+      "league_slug": "bra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:30:00Z",
+      "home_team": "Santos",
+      "away_team": "Botafogo",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.0,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 10.67,
+        "away_l3_chaos": 8.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 2.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Vitória",
+            "cr": 6,
+            "con": 5
+          },
+          {
+            "date": "24 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Grêmio",
+            "cr": 9,
+            "con": 2
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Coritiba",
+            "cr": 3,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Bahia",
+            "cr": 7,
+            "con": 3
+          },
+          {
+            "date": "24 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "São Paulo",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "19 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Corinthians",
+            "cr": 2,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401841342",
+      "league": "Brazil Serie A",
+      "league_slug": "bra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T00:30:00Z",
+      "home_team": "Vasco da Gama",
+      "away_team": "Vitória",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.67,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 4.34,
+        "away_l3_chaos": 9.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.67,
+        "away_l3_conceded": 8.33,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Atlético-MG",
+            "cr": 4,
+            "con": 10
+          },
+          {
+            "date": "23 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Bragantino",
+            "cr": 4,
+            "con": 5
+          },
+          {
+            "date": "20 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Internacional",
+            "cr": 12,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Santos",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "24 Nov",
+            "comp": "BRA",
+            "ha": "A",
+            "opp": "Internacional",
+            "cr": 5,
+            "con": 11
+          },
+          {
+            "date": "20 Nov",
+            "comp": "BRA",
+            "ha": "H",
+            "opp": "Bragantino",
+            "cr": 7,
+            "con": 8
           }
         ]
       }
