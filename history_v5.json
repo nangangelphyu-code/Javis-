@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:26:12Z",
+  "generated_at": "2026-11-30T03:10:56Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -1579,11 +1579,11 @@
       "away_id": "9",
       "score": 5.5,
       "ref_exp": 11.0,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
-      "extra_time": false,
+      "actual_home_corners": 7,
+      "actual_away_corners": 5,
+      "actual_corners": 12,
+      "status": "WIN",
+      "extra_time": true,
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
