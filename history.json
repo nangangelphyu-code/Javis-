@@ -1,53 +1,53 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "30 Nov 2026, 05:13 AM",
+  "updatedAtMMT": "30 Nov 2026, 07:32 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 257,
-    "pendingCount": 26,
+    "totalGraded": 262,
+    "pendingCount": 21,
     "picksSummary": {
-      "hits": 61,
+      "hits": 64,
       "misses": 44,
-      "total": 105,
-      "hitRate": 58.1
+      "total": 108,
+      "hitRate": 59.3
     },
     "allSummary": {
-      "hits": 142,
-      "misses": 115,
-      "total": 257,
+      "hits": 145,
+      "misses": 117,
+      "total": 262,
       "hitRate": 55.3
     },
     "byTier": {
       "GOLDEN": {
-        "hits": 11,
+        "hits": 12,
         "misses": 9,
-        "total": 20,
-        "hitRate": 55.0
+        "total": 21,
+        "hitRate": 57.1
       },
       "VALUE": {
-        "hits": 50,
+        "hits": 52,
         "misses": 35,
-        "total": 85,
-        "hitRate": 58.8
+        "total": 87,
+        "hitRate": 59.8
       },
       "RISKY": {
         "hits": 53,
-        "misses": 47,
-        "total": 100,
-        "hitRate": 53.0
+        "misses": 48,
+        "total": 101,
+        "hitRate": 52.5
       },
       "NO_BET": {
         "hits": 28,
-        "misses": 24,
-        "total": 52,
-        "hitRate": 53.8
+        "misses": 25,
+        "total": 53,
+        "hitRate": 52.8
       }
     },
     "exactMode": {
-      "hits": 61,
+      "hits": 64,
       "misses": 44,
-      "total": 105,
-      "hitRate": 58.1
+      "total": 108,
+      "hitRate": 59.3
     },
     "fallbackMode": {
       "hits": 0,
@@ -59,9 +59,9 @@
       {
         "code": "ARG",
         "name": "Argentina Liga",
-        "hits": 1,
+        "hits": 2,
         "misses": 0,
-        "total": 1,
+        "total": 2,
         "hitRate": 100.0
       },
       {
@@ -161,6 +161,14 @@
         "hitRate": 50.0
       },
       {
+        "code": "BRA",
+        "name": "Brazil Serie A",
+        "hits": 3,
+        "misses": 3,
+        "total": 6,
+        "hitRate": 50.0
+      },
+      {
         "code": "BEL",
         "name": "Belgian Pro League",
         "hits": 3,
@@ -199,14 +207,6 @@
         "misses": 2,
         "total": 3,
         "hitRate": 33.3
-      },
-      {
-        "code": "BRA",
-        "name": "Brazil Serie A",
-        "hits": 1,
-        "misses": 3,
-        "total": 4,
-        "hitRate": 25.0
       },
       {
         "code": "EPL",
@@ -814,12 +814,13 @@
       "targetLine": 9.5,
       "dominanceSide": "HOME",
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 10,
+      "actualAwayCorners": 4,
+      "actualTotal": 14,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "30 Nov, 07:32 AM"
     },
     {
       "id": "401841334",
@@ -841,12 +842,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 4,
+      "actualAwayCorners": 2,
+      "actualTotal": 6,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "30 Nov, 07:32 AM"
     },
     {
       "id": "401841331",
@@ -868,12 +870,13 @@
       "targetLine": 9.5,
       "dominanceSide": "HOME",
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 9,
+      "actualTotal": 16,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "30 Nov, 07:32 AM"
     },
     {
       "id": "401841330",
@@ -895,12 +898,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 3,
+      "actualAwayCorners": 4,
+      "actualTotal": 7,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "30 Nov, 07:32 AM"
     },
     {
       "id": "401885387",
@@ -978,12 +982,13 @@
       "targetLine": 9.5,
       "dominanceSide": "HOME",
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 8,
+      "actualAwayCorners": 4,
+      "actualTotal": 12,
+      "grade": "HIT",
+      "isExtraTime": true,
+      "gradedAtMMT": "30 Nov, 07:32 AM"
     },
     {
       "id": "401936353",
