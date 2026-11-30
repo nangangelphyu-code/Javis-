@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "30 Nov 2026, 11:28 PM",
+  "updatedAtMMT": "01 Dec 2026, 01:30 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 265,
-    "pendingCount": 47,
+    "totalGraded": 266,
+    "pendingCount": 46,
     "picksSummary": {
-      "hits": 66,
+      "hits": 67,
       "misses": 44,
-      "total": 110,
-      "hitRate": 60.0
+      "total": 111,
+      "hitRate": 60.4
     },
     "allSummary": {
-      "hits": 147,
+      "hits": 148,
       "misses": 118,
-      "total": 265,
-      "hitRate": 55.5
+      "total": 266,
+      "hitRate": 55.6
     },
     "byTier": {
       "GOLDEN": {
@@ -25,10 +25,10 @@
         "hitRate": 57.1
       },
       "VALUE": {
-        "hits": 54,
+        "hits": 55,
         "misses": 35,
-        "total": 89,
-        "hitRate": 60.7
+        "total": 90,
+        "hitRate": 61.1
       },
       "RISKY": {
         "hits": 53,
@@ -44,10 +44,10 @@
       }
     },
     "exactMode": {
-      "hits": 66,
+      "hits": 67,
       "misses": 44,
-      "total": 110,
-      "hitRate": 60.0
+      "total": 111,
+      "hitRate": 60.4
     },
     "fallbackMode": {
       "hits": 0,
@@ -62,6 +62,14 @@
         "hits": 3,
         "misses": 0,
         "total": 3,
+        "hitRate": 100.0
+      },
+      {
+        "code": "TUR",
+        "name": "Turkish Super Lig",
+        "hits": 1,
+        "misses": 0,
+        "total": 1,
         "hitRate": 100.0
       },
       {
@@ -1489,12 +1497,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 10,
+      "actualAwayCorners": 5,
+      "actualTotal": 15,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "01 Dec, 01:30 AM"
     },
     {
       "id": "401932000",
