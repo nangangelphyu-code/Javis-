@@ -1,12 +1,12 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-11-30T23:04:43.421177+00:00",
-  "updatedAtMMT": "01 Dec 2026, 05:34 AM",
+  "updatedAtUTC": "2026-12-01T01:28:31.226636+00:00",
+  "updatedAtMMT": "01 Dec 2026, 07:58 AM",
   "leagueCount": 28,
-  "matchCount": 36,
+  "matchCount": 35,
   "goldenCount": 3,
-  "valueCount": 17,
+  "valueCount": 16,
   "filteredLowDataCount": 1,
   "matches": [
     {
@@ -4592,157 +4592,6 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 12.34 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
           "SOT+Blocked စုစုပေါင်း 13.34 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
           "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.67 / 8.33, +2)"
-        ]
-      }
-    },
-    {
-      "id": "401933716",
-      "leagueSlug": "usa.1",
-      "leagueCode": "MLS",
-      "leagueName": "USA MLS",
-      "leagueGroup": "high5",
-      "homeId": "185",
-      "awayId": "9723",
-      "home": "FC Dallas",
-      "away": "Portland Timbers",
-      "kickoffUTC": "2026-12-03T01:00Z",
-      "kickoffMMT": "03 Dec, 07:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 6.33,
-        "l3_conceded": 4.33,
-        "l3_sot": 8.0,
-        "l3_total_shots": 18.67,
-        "l3_blocked": 6.33,
-        "recent_corners": [
-          6,
-          7,
-          6
-        ],
-        "recent_conceded": [
-          4,
-          5,
-          4
-        ],
-        "recent_matches": [
-          {
-            "id": "401933721",
-            "date": "29 Nov",
-            "leagueCode": "MLS",
-            "venue": "A",
-            "opponent": "Portland",
-            "cornersWon": 6,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401933732",
-            "date": "22 Nov",
-            "leagueCode": "MLS",
-            "venue": "H",
-            "opponent": "Portland",
-            "cornersWon": 7,
-            "cornersConceded": 5
-          },
-          {
-            "id": "761943",
-            "date": "08 Nov",
-            "leagueCode": "MLS",
-            "venue": "H",
-            "opponent": "Colorado",
-            "cornersWon": 6,
-            "cornersConceded": 4
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 6.0,
-        "l3_sot": 4.67,
-        "l3_total_shots": 12.0,
-        "l3_blocked": 2.67,
-        "recent_corners": [
-          4,
-          5,
-          5
-        ],
-        "recent_conceded": [
-          6,
-          7,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401933721",
-            "date": "29 Nov",
-            "leagueCode": "MLS",
-            "venue": "H",
-            "opponent": "Dallas",
-            "cornersWon": 4,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401933732",
-            "date": "22 Nov",
-            "leagueCode": "MLS",
-            "venue": "A",
-            "opponent": "Dallas",
-            "cornersWon": 5,
-            "cornersConceded": 7
-          },
-          {
-            "id": "761942",
-            "date": "08 Nov",
-            "leagueCode": "MLS",
-            "venue": "A",
-            "opponent": "Austin",
-            "cornersWon": 5,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 5.5,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 6.33,
-          "away": 4.67,
-          "total": 11.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 14.33,
-          "away": 7.34,
-          "total": 21.67
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 4.33,
-          "away": 6.0,
-          "homePts": 0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 6.2,
-        "refExpAway": 4.5,
-        "refTotal": 10.7,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 5.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 11.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 21.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.33 / 6.0, +1.5)"
         ]
       }
     },
