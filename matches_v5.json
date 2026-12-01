@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:20:35Z",
+  "generated_at": "2026-12-01T01:52:40Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -2248,81 +2248,6 @@
             "opp": "Bragantino",
             "cr": 7,
             "con": 8
-          }
-        ]
-      }
-    },
-    {
-      "id": "401933716",
-      "league": "USA MLS",
-      "league_slug": "usa.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-03T01:00:00Z",
-      "home_team": "FC Dallas",
-      "away_team": "Portland Timbers",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 6.33,
-        "away_l3_corners": 4.67,
-        "home_l3_chaos": 14.33,
-        "away_l3_chaos": 7.34,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.33,
-        "away_l3_conceded": 6.0,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "MLS",
-            "ha": "A",
-            "opp": "Portland",
-            "cr": 6,
-            "con": 4
-          },
-          {
-            "date": "22 Nov",
-            "comp": "MLS",
-            "ha": "H",
-            "opp": "Portland",
-            "cr": 7,
-            "con": 5
-          },
-          {
-            "date": "08 Nov",
-            "comp": "MLS",
-            "ha": "H",
-            "opp": "Colorado",
-            "cr": 6,
-            "con": 4
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "MLS",
-            "ha": "H",
-            "opp": "Dallas",
-            "cr": 4,
-            "con": 6
-          },
-          {
-            "date": "22 Nov",
-            "comp": "MLS",
-            "ha": "A",
-            "opp": "Dallas",
-            "cr": 5,
-            "con": 7
-          },
-          {
-            "date": "08 Nov",
-            "comp": "MLS",
-            "ha": "A",
-            "opp": "Austin",
-            "cr": 5,
-            "con": 5
           }
         ]
       }
