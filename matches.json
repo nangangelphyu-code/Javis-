@@ -1,12 +1,12 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-02T21:54:39.645814+00:00",
-  "updatedAtMMT": "03 Dec 2026, 04:24 AM",
+  "updatedAtUTC": "2026-12-02T23:51:06.961077+00:00",
+  "updatedAtMMT": "03 Dec 2026, 06:21 AM",
   "leagueCount": 28,
   "matchCount": 44,
-  "goldenCount": 6,
-  "valueCount": 16,
+  "goldenCount": 5,
+  "valueCount": 17,
   "filteredLowDataCount": 1,
   "matches": [
     {
@@ -5396,22 +5396,31 @@
       "kickoffMMT": "09 Dec, 12:15 AM",
       "homeStats": {
         "sample_size": 3,
-        "l3_corners": 0.67,
-        "l3_conceded": 8.67,
-        "l3_sot": 3.0,
-        "l3_total_shots": 5.33,
-        "l3_blocked": 0.67,
+        "l3_corners": 3.33,
+        "l3_conceded": 6.33,
+        "l3_sot": 4.0,
+        "l3_total_shots": 8.0,
+        "l3_blocked": 2.67,
         "recent_corners": [
+          8,
           2,
-          0,
           0
         ],
         "recent_conceded": [
           3,
-          13,
-          10
+          3,
+          13
         ],
         "recent_matches": [
+          {
+            "id": "401936398",
+            "date": "03 Dec",
+            "leagueCode": "CDR",
+            "venue": "A",
+            "opponent": "Sestao",
+            "cornersWon": 8,
+            "cornersConceded": 3
+          },
           {
             "id": "401882795",
             "date": "30 Nov",
@@ -5429,18 +5438,9 @@
             "opponent": "Slavia Prague",
             "cornersWon": 0,
             "cornersConceded": 13
-          },
-          {
-            "id": "401882804",
-            "date": "22 Nov",
-            "leagueCode": "LAL",
-            "venue": "A",
-            "opponent": "Barcelona",
-            "cornersWon": 0,
-            "cornersConceded": 10
           }
         ],
-        "has_spike": false
+        "has_spike": true
       },
       "awayStats": {
         "sample_size": 3,
@@ -5491,45 +5491,45 @@
         "has_spike": false
       },
       "cn": {
-        "score": 3.0,
+        "score": 4.0,
         "maxScore": 7.0,
         "tier": "RISKY",
         "verdict": "RISKY",
         "targetLine": 9.5,
         "l1": {
-          "pts": 0.0,
+          "pts": 1.0,
           "max": 3.0,
-          "home": 0.67,
+          "home": 3.33,
           "away": 4.67,
-          "total": 5.34
+          "total": 8.0
         },
         "l2": {
           "pts": 1.0,
           "max": 2.0,
           "mode": "exact",
-          "home": 3.67,
+          "home": 6.67,
           "away": 6.67,
-          "total": 10.34
+          "total": 13.34
         },
         "l3": {
           "pts": 2.0,
           "max": 2.0,
-          "home": 8.67,
+          "home": 6.33,
           "away": 8.33,
           "homePts": 1.0,
           "awayPts": 1.0
         },
-        "refExpHome": 4.5,
-        "refExpAway": 6.7,
-        "refTotal": 11.2,
+        "refExpHome": 5.8,
+        "refExpAway": 5.5,
+        "refTotal": 11.3,
         "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 3.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "hasSpike": true,
+        "spikeNote": "Villarreal ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
         "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 5.34 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
-          "SOT+Blocked စုစုပေါင်း 10.34 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (8.67 / 8.33, +2)"
+          "L3 ထောင့်ကန်ဘောပေါင်း 8.0 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 13.34 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (6.33 / 8.33, +2)"
         ]
       }
     },
@@ -5849,22 +5849,31 @@
       "kickoffMMT": "09 Dec, 02:30 AM",
       "homeStats": {
         "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 3.67,
-        "l3_sot": 5.0,
-        "l3_total_shots": 14.67,
-        "l3_blocked": 3.33,
+        "l3_corners": 5.67,
+        "l3_conceded": 5.0,
+        "l3_sot": 4.0,
+        "l3_total_shots": 13.0,
+        "l3_blocked": 4.33,
         "recent_corners": [
+          9,
           7,
-          1,
-          7
+          1
         ],
         "recent_conceded": [
+          6,
           4,
-          5,
-          2
+          5
         ],
         "recent_matches": [
+          {
+            "id": "401878751",
+            "date": "03 Dec",
+            "leagueCode": "EPL",
+            "venue": "H",
+            "opponent": "Everton",
+            "cornersWon": 9,
+            "cornersConceded": 6
+          },
           {
             "id": "401878752",
             "date": "29 Nov",
@@ -5882,18 +5891,9 @@
             "opponent": "Galatasaray",
             "cornersWon": 1,
             "cornersConceded": 5
-          },
-          {
-            "id": "401878756",
-            "date": "21 Nov",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Sunderland",
-            "cornersWon": 7,
-            "cornersConceded": 2
           }
         ],
-        "has_spike": false
+        "has_spike": true
       },
       "awayStats": {
         "sample_size": 3,
@@ -5944,7 +5944,7 @@
         "has_spike": true
       },
       "cn": {
-        "score": 3.0,
+        "score": 4.0,
         "maxScore": 7.0,
         "tier": "RISKY",
         "verdict": "RISKY",
@@ -5952,9 +5952,9 @@
         "l1": {
           "pts": 2.0,
           "max": 3.0,
-          "home": 5.0,
+          "home": 5.67,
           "away": 6.0,
-          "total": 11.0
+          "total": 11.67
         },
         "l2": {
           "pts": 2.0,
@@ -5965,24 +5965,24 @@
           "total": 17.66
         },
         "l3": {
-          "pts": -1.0,
+          "pts": 0.0,
           "max": 2.0,
-          "home": 3.67,
+          "home": 5.0,
           "away": 3.0,
-          "homePts": -0.5,
+          "homePts": 0.5,
           "awayPts": -0.5
         },
-        "refExpHome": 4.0,
-        "refExpAway": 4.8,
-        "refTotal": 8.8,
+        "refExpHome": 4.3,
+        "refExpAway": 5.5,
+        "refTotal": 9.8,
         "dominance": null,
         "hasSpike": true,
-        "spikeNote": "Paris Saint-Germain ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 3.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "spikeNote": "Aston Villa နှင့် Paris Saint-Germain ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
         "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 11.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "L3 ထောင့်ကန်ဘောပေါင်း 11.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
           "SOT+Blocked စုစုပေါင်း 17.66 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "Aston Villa (3.67) နှင့် Paris Saint-Germain (3.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (-1)"
+          "Paris Saint-Germain (3.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
         ]
       }
     },
@@ -6000,22 +6000,31 @@
       "kickoffMMT": "09 Dec, 02:30 AM",
       "homeStats": {
         "sample_size": 3,
-        "l3_corners": 8.0,
-        "l3_conceded": 2.67,
-        "l3_sot": 11.67,
-        "l3_total_shots": 26.0,
-        "l3_blocked": 5.67,
+        "l3_corners": 6.33,
+        "l3_conceded": 5.0,
+        "l3_sot": 11.0,
+        "l3_total_shots": 20.33,
+        "l3_blocked": 2.67,
         "recent_corners": [
+          5,
           8,
-          6,
-          10
+          6
         ],
         "recent_conceded": [
+          7,
           4,
-          4,
-          0
+          4
         ],
         "recent_matches": [
+          {
+            "id": "401882700",
+            "date": "03 Dec",
+            "leagueCode": "LAL",
+            "venue": "H",
+            "opponent": "Atlético",
+            "cornersWon": 5,
+            "cornersConceded": 7
+          },
           {
             "id": "401882794",
             "date": "29 Nov",
@@ -6033,15 +6042,6 @@
             "opponent": "Sabah",
             "cornersWon": 6,
             "cornersConceded": 4
-          },
-          {
-            "id": "401882804",
-            "date": "22 Nov",
-            "leagueCode": "LAL",
-            "venue": "H",
-            "opponent": "Villarreal",
-            "cornersWon": 10,
-            "cornersConceded": 0
           }
         ],
         "has_spike": false
@@ -6101,39 +6101,39 @@
         "verdict": "VALUE BET",
         "targetLine": 9.5,
         "l1": {
-          "pts": 3.0,
+          "pts": 2.0,
           "max": 3.0,
-          "home": 8.0,
+          "home": 6.33,
           "away": 5.67,
-          "total": 13.67
+          "total": 12.0
         },
         "l2": {
           "pts": 2.0,
           "max": 2.0,
           "mode": "exact",
-          "home": 17.34,
+          "home": 13.67,
           "away": 10.33,
-          "total": 27.67
+          "total": 24.0
         },
         "l3": {
-          "pts": 0.0,
+          "pts": 1.0,
           "max": 2.0,
-          "home": 2.67,
+          "home": 5.0,
           "away": 4.67,
-          "homePts": -0.5,
+          "homePts": 0.5,
           "awayPts": 0.5
         },
-        "refExpHome": 6.3,
-        "refExpAway": 4.2,
-        "refTotal": 10.5,
+        "refExpHome": 5.5,
+        "refExpAway": 5.3,
+        "refTotal": 10.8,
         "dominance": null,
         "hasSpike": false,
         "spikeNote": null,
         "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
         "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 13.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 27.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "Barcelona (2.67) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
+          "L3 ထောင့်ကန်ဘောပေါင်း 12.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "SOT+Blocked စုစုပေါင်း 24.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (5.0 / 4.67, +1)"
         ]
       }
     },
@@ -6310,22 +6310,31 @@
       "kickoffMMT": "09 Dec, 02:30 AM",
       "homeStats": {
         "sample_size": 3,
-        "l3_corners": 4.0,
-        "l3_conceded": 7.67,
+        "l3_corners": 3.33,
+        "l3_conceded": 4.0,
         "l3_sot": 4.33,
-        "l3_total_shots": 14.0,
-        "l3_blocked": 3.67,
+        "l3_total_shots": 15.0,
+        "l3_blocked": 4.33,
         "recent_corners": [
+          3,
           5,
-          2,
-          5
+          2
         ],
         "recent_conceded": [
+          4,
           5,
-          3,
-          15
+          3
         ],
         "recent_matches": [
+          {
+            "id": "401879217",
+            "date": "03 Dec",
+            "leagueCode": "EPL",
+            "venue": "A",
+            "opponent": "Newcastle",
+            "cornersWon": 3,
+            "cornersConceded": 4
+          },
           {
             "id": "401879226",
             "date": "28 Nov",
@@ -6343,15 +6352,6 @@
             "opponent": "Sporting",
             "cornersWon": 2,
             "cornersConceded": 3
-          },
-          {
-            "id": "401878755",
-            "date": "22 Nov",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Liverpool",
-            "cornersWon": 5,
-            "cornersConceded": 15
           }
         ],
         "has_spike": false
@@ -6405,53 +6405,53 @@
         "has_spike": false
       },
       "cn": {
-        "score": 6.0,
+        "score": 5.5,
         "maxScore": 7.0,
-        "tier": "GOLDEN",
-        "verdict": "GOLDEN BET",
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
         "targetLine": 9.5,
         "l1": {
           "pts": 2.0,
           "max": 3.0,
-          "home": 4.0,
+          "home": 3.33,
           "away": 8.0,
-          "total": 12.0
+          "total": 11.33
         },
         "l2": {
           "pts": 2.0,
           "max": 2.0,
           "mode": "exact",
-          "home": 8.0,
+          "home": 8.66,
           "away": 11.0,
-          "total": 19.0
+          "total": 19.66
         },
         "l3": {
-          "pts": 2.0,
+          "pts": 1.5,
           "max": 2.0,
-          "home": 7.67,
+          "home": 4.0,
           "away": 6.33,
-          "homePts": 1.0,
+          "homePts": 0.5,
           "awayPts": 1.0
         },
-        "refExpHome": 5.2,
-        "refExpAway": 7.8,
-        "refTotal": 13.0,
+        "refExpHome": 4.8,
+        "refExpAway": 6.0,
+        "refTotal": 10.8,
         "dominance": {
           "side": "AWAY",
           "team": "RB Leipzig",
           "teamAvg": 8.0,
-          "oppConceded": 7.67,
-          "gap": 4.0,
-          "expTeam": 7.8,
-          "note": "RB Leipzig တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 8.0 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 7.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+          "oppConceded": 4.0,
+          "gap": 4.7,
+          "expTeam": 6.0,
+          "note": "RB Leipzig တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 8.0 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 4.0 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
         },
         "hasSpike": false,
         "spikeNote": null,
-        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.0/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
+        "summaryText": "စုစုပေါင်း 5.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
         "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 12.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 19.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.67 / 6.33, +2)"
+          "L3 ထောင့်ကန်ဘောပေါင်း 11.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "SOT+Blocked စုစုပေါင်း 19.66 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.0 / 6.33, +1.5)"
         ]
       }
     },
