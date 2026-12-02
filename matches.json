@@ -1,8 +1,8 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-02T12:08:13.177743+00:00",
-  "updatedAtMMT": "02 Dec 2026, 06:38 PM",
+  "updatedAtUTC": "2026-12-02T16:13:34.365447+00:00",
+  "updatedAtMMT": "02 Dec 2026, 10:43 PM",
   "leagueCount": 28,
   "matchCount": 60,
   "goldenCount": 7,
@@ -5836,6 +5836,157 @@
       }
     },
     {
+      "id": "401876378",
+      "leagueSlug": "fra.1",
+      "leagueCode": "LG1",
+      "leagueName": "Ligue 1",
+      "leagueGroup": "top5",
+      "homeId": "179",
+      "awayId": "160",
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "kickoffUTC": "2026-12-04T19:45Z",
+      "kickoffMMT": "05 Dec, 02:15 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.67,
+        "l3_conceded": 6.67,
+        "l3_sot": 4.67,
+        "l3_total_shots": 9.33,
+        "l3_blocked": 1.67,
+        "recent_corners": [
+          2,
+          5,
+          7
+        ],
+        "recent_conceded": [
+          10,
+          9,
+          1
+        ],
+        "recent_matches": [
+          {
+            "id": "401876386",
+            "date": "29 Nov",
+            "leagueCode": "LG1",
+            "venue": "H",
+            "opponent": "Rennes",
+            "cornersWon": 2,
+            "cornersConceded": 10
+          },
+          {
+            "id": "401876403",
+            "date": "22 Nov",
+            "leagueCode": "LG1",
+            "venue": "A",
+            "opponent": "Lens",
+            "cornersWon": 5,
+            "cornersConceded": 9
+          },
+          {
+            "id": "401876405",
+            "date": "07 Nov",
+            "leagueCode": "LG1",
+            "venue": "H",
+            "opponent": "Strasbourg",
+            "cornersWon": 7,
+            "cornersConceded": 1
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 6.0,
+        "l3_conceded": 3.0,
+        "l3_sot": 7.0,
+        "l3_total_shots": 18.33,
+        "l3_blocked": 2.33,
+        "recent_corners": [
+          10,
+          3,
+          5
+        ],
+        "recent_conceded": [
+          4,
+          4,
+          1
+        ],
+        "recent_matches": [
+          {
+            "id": "401876387",
+            "date": "29 Nov",
+            "leagueCode": "LG1",
+            "venue": "H",
+            "opponent": "Lorient",
+            "cornersWon": 10,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401915374",
+            "date": "26 Nov",
+            "leagueCode": "UCL",
+            "venue": "H",
+            "opponent": "AS Roma",
+            "cornersWon": 3,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401876398",
+            "date": "21 Nov",
+            "leagueCode": "LG1",
+            "venue": "A",
+            "opponent": "Nice",
+            "cornersWon": 5,
+            "cornersConceded": 1
+          }
+        ],
+        "has_spike": true
+      },
+      "cn": {
+        "score": 4.5,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 2.0,
+          "max": 3.0,
+          "home": 4.67,
+          "away": 6.0,
+          "total": 10.67
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 6.34,
+          "away": 9.33,
+          "total": 15.67
+        },
+        "l3": {
+          "pts": 0.5,
+          "max": 2.0,
+          "home": 6.67,
+          "away": 3.0,
+          "homePts": 1.0,
+          "awayPts": -0.5
+        },
+        "refExpHome": 3.8,
+        "refExpAway": 6.3,
+        "refTotal": 10.1,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "Paris Saint-Germain ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 10.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "SOT+Blocked စုစုပေါင်း 15.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (6.67 / 3.0, +0.5)"
+        ]
+      }
+    },
+    {
       "id": "401874984",
       "leagueSlug": "ita.1",
       "leagueCode": "SER",
@@ -5991,157 +6142,6 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 14.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
           "SOT+Blocked စုစုပေါင်း 23.01 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "Bologna (2.67) နှင့် AS Roma (3.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (-1)"
-        ]
-      }
-    },
-    {
-      "id": "401876378",
-      "leagueSlug": "fra.1",
-      "leagueCode": "LG1",
-      "leagueName": "Ligue 1",
-      "leagueGroup": "top5",
-      "homeId": "179",
-      "awayId": "160",
-      "home": "Toulouse",
-      "away": "Paris Saint-Germain",
-      "kickoffUTC": "2026-12-04T19:45Z",
-      "kickoffMMT": "05 Dec, 02:15 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 6.67,
-        "l3_sot": 4.67,
-        "l3_total_shots": 9.33,
-        "l3_blocked": 1.67,
-        "recent_corners": [
-          2,
-          5,
-          7
-        ],
-        "recent_conceded": [
-          10,
-          9,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401876386",
-            "date": "29 Nov",
-            "leagueCode": "LG1",
-            "venue": "H",
-            "opponent": "Rennes",
-            "cornersWon": 2,
-            "cornersConceded": 10
-          },
-          {
-            "id": "401876403",
-            "date": "22 Nov",
-            "leagueCode": "LG1",
-            "venue": "A",
-            "opponent": "Lens",
-            "cornersWon": 5,
-            "cornersConceded": 9
-          },
-          {
-            "id": "401876405",
-            "date": "07 Nov",
-            "leagueCode": "LG1",
-            "venue": "H",
-            "opponent": "Strasbourg",
-            "cornersWon": 7,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.0,
-        "l3_conceded": 3.0,
-        "l3_sot": 7.0,
-        "l3_total_shots": 18.33,
-        "l3_blocked": 2.33,
-        "recent_corners": [
-          10,
-          3,
-          5
-        ],
-        "recent_conceded": [
-          4,
-          4,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401876387",
-            "date": "29 Nov",
-            "leagueCode": "LG1",
-            "venue": "H",
-            "opponent": "Lorient",
-            "cornersWon": 10,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401915374",
-            "date": "26 Nov",
-            "leagueCode": "UCL",
-            "venue": "H",
-            "opponent": "AS Roma",
-            "cornersWon": 3,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401876398",
-            "date": "21 Nov",
-            "leagueCode": "LG1",
-            "venue": "A",
-            "opponent": "Nice",
-            "cornersWon": 5,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 4.5,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 4.67,
-          "away": 6.0,
-          "total": 10.67
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.34,
-          "away": 9.33,
-          "total": 15.67
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 6.67,
-          "away": 3.0,
-          "homePts": 1.0,
-          "awayPts": -0.5
-        },
-        "refExpHome": 3.8,
-        "refExpAway": 6.3,
-        "refTotal": 10.1,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Paris Saint-Germain ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 10.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 15.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (6.67 / 3.0, +0.5)"
         ]
       }
     },
