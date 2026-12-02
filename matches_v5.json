@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:14:11Z",
+  "generated_at": "2026-12-02T08:43:04Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -73,6 +73,306 @@
             "opp": "Celta Vigo",
             "cr": 8,
             "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879222",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "home_team": "Chelsea",
+      "away_team": "Crystal Palace",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 2.33,
+        "away_l3_corners": 4.33,
+        "home_l3_chaos": 6.33,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 1.67,
+        "away_l3_conceded": 5.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Nottm Forest",
+            "cr": 2,
+            "con": 1
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Leeds",
+            "cr": 3,
+            "con": 2
+          },
+          {
+            "date": "08 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Sunderland",
+            "cr": 2,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Hull",
+            "cr": 5,
+            "con": 5
+          },
+          {
+            "date": "27 Nov",
+            "comp": "UEL",
+            "ha": "H",
+            "opp": "Real Sociedad",
+            "cr": 2,
+            "con": 7
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Coventry",
+            "cr": 6,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879220",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "home_team": "Hull City",
+      "away_team": "Nottingham Forest",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.0,
+        "away_l3_corners": 2.67,
+        "home_l3_chaos": 6.33,
+        "away_l3_chaos": 8.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 5.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "C Palace",
+            "cr": 5,
+            "con": 5
+          },
+          {
+            "date": "22 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Brighton",
+            "cr": 3,
+            "con": 5
+          },
+          {
+            "date": "07 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Arsenal",
+            "cr": 4,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Chelsea",
+            "cr": 1,
+            "con": 2
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Bournemouth",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "08 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Man City",
+            "cr": 3,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879219",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "home_team": "Liverpool",
+      "away_team": "Sunderland",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 9.33,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 12.67,
+        "away_l3_chaos": 6.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.0,
+        "away_l3_conceded": 5.33,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Everton",
+            "cr": 9,
+            "con": 5
+          },
+          {
+            "date": "26 Nov",
+            "comp": "UCL",
+            "ha": "A",
+            "opp": "Club Brugge",
+            "cr": 4,
+            "con": 8
+          },
+          {
+            "date": "22 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Man Utd",
+            "cr": 15,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Spurs",
+            "cr": 1,
+            "con": 6
+          },
+          {
+            "date": "27 Nov",
+            "comp": "UEL",
+            "ha": "H",
+            "opp": "Jagiellonia ",
+            "cr": 8,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Aston Villa",
+            "cr": 2,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879218",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T19:30:00Z",
+      "home_team": "Manchester City",
+      "away_team": "Leeds United",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.67,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 11.67,
+        "away_l3_chaos": 10.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.0,
+        "away_l3_conceded": 3.33,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Arsenal",
+            "cr": 3,
+            "con": 6
+          },
+          {
+            "date": "25 Nov",
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "Napoli",
+            "cr": 9,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Fulham",
+            "cr": 8,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Coventry",
+            "cr": 9,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Chelsea",
+            "cr": 2,
+            "con": 3
+          },
+          {
+            "date": "07 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Spurs",
+            "cr": 6,
+            "con": 4
           }
         ]
       }
@@ -523,6 +823,306 @@
             "opp": "Rangers",
             "cr": 7,
             "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879223",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "home_team": "AFC Bournemouth",
+      "away_team": "Brighton & Hove Albion",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.33,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 9.33,
+        "away_l3_chaos": 14.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.33,
+        "away_l3_conceded": 2.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Fulham",
+            "cr": 2,
+            "con": 3
+          },
+          {
+            "date": "27 Nov",
+            "comp": "UEL",
+            "ha": "A",
+            "opp": "Celta Vigo",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Nottm Forest",
+            "cr": 6,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Newcastle",
+            "cr": 3,
+            "con": 5
+          },
+          {
+            "date": "27 Nov",
+            "comp": "UECL",
+            "ha": "H",
+            "opp": "Craiova",
+            "cr": 9,
+            "con": 0
+          },
+          {
+            "date": "22 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Hull",
+            "cr": 5,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878751",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "home_team": "Aston Villa",
+      "away_team": "Everton",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 3.33,
+        "home_l3_chaos": 8.33,
+        "away_l3_chaos": 7.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.67,
+        "away_l3_conceded": 5.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Ipswich",
+            "cr": 7,
+            "con": 4
+          },
+          {
+            "date": "25 Nov",
+            "comp": "UCL",
+            "ha": "A",
+            "opp": "Galatasaray",
+            "cr": 1,
+            "con": 5
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Sunderland",
+            "cr": 7,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Liverpool",
+            "cr": 5,
+            "con": 9
+          },
+          {
+            "date": "24 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Brentford",
+            "cr": 3,
+            "con": 6
+          },
+          {
+            "date": "07 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Coventry",
+            "cr": 2,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878750",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "home_team": "Brentford",
+      "away_team": "Arsenal",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 9.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.0,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Man Utd",
+            "cr": 5,
+            "con": 5
+          },
+          {
+            "date": "24 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Everton",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "08 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Brighton",
+            "cr": 3,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Man City",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "25 Nov",
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "Dortmund",
+            "cr": 8,
+            "con": 5
+          },
+          {
+            "date": "22 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Newcastle",
+            "cr": 3,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879217",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-02T20:15:00Z",
+      "home_team": "Newcastle United",
+      "away_team": "Manchester United",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 5.33,
+        "away_l3_chaos": 8.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.0,
+        "away_l3_conceded": 7.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Brighton",
+            "cr": 5,
+            "con": 3
+          },
+          {
+            "date": "22 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Arsenal",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "07 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Fulham",
+            "cr": 3,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Brentford",
+            "cr": 5,
+            "con": 5
+          },
+          {
+            "date": "26 Nov",
+            "comp": "UCL",
+            "ha": "A",
+            "opp": "Sporting",
+            "cr": 2,
+            "con": 3
+          },
+          {
+            "date": "22 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Liverpool",
+            "cr": 5,
+            "con": 15
           }
         ]
       }
