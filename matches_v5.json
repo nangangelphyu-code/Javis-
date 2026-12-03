@@ -1,7 +1,157 @@
 {
-  "generated_at": "2026-12-03T06:29:14Z",
+  "generated_at": "2026-12-03T10:50:04Z",
   "engine_version": "5.0-v42sync",
   "matches": [
+    {
+      "id": "401878749",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-03T20:00:00Z",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Fulham",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.0,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 6.67,
+        "away_l3_chaos": 5.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.33,
+        "away_l3_conceded": 4.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Sunderland",
+            "cr": 6,
+            "con": 1
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Ipswich",
+            "cr": 8,
+            "con": 6
+          },
+          {
+            "date": "07 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Leeds",
+            "cr": 4,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Bournemouth",
+            "cr": 3,
+            "con": 2
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Man City",
+            "cr": 6,
+            "con": 8
+          },
+          {
+            "date": "07 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Newcastle",
+            "cr": 3,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401931999",
+      "league": "Liga MX",
+      "league_slug": "mex.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-04T03:00:00Z",
+      "home_team": "Monterrey",
+      "away_team": "Guadalajara",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.0,
+        "away_l3_corners": 2.33,
+        "home_l3_chaos": 4.66,
+        "away_l3_chaos": 8.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.33,
+        "away_l3_conceded": 5.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "América",
+            "cr": 7,
+            "con": 4
+          },
+          {
+            "date": "26 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "América",
+            "cr": 3,
+            "con": 12
+          },
+          {
+            "date": "22 Nov",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "UNAM",
+            "cr": 2,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Pachuca",
+            "cr": 3,
+            "con": 6
+          },
+          {
+            "date": "27 Nov",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Pachuca",
+            "cr": 1,
+            "con": 6
+          },
+          {
+            "date": "23 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Cruz Azul",
+            "cr": 3,
+            "con": 5
+          }
+        ]
+      }
+    },
     {
       "id": "401888231",
       "league": "Turkish Super Lig",
@@ -1873,6 +2023,81 @@
             "opp": "Castellón",
             "cr": 1,
             "con": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "401937601",
+      "league": "USA MLS",
+      "league_slug": "usa.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-06T00:30:00Z",
+      "home_team": "New England Revolution",
+      "away_team": "Columbus Crew",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 2.67,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 5.34,
+        "away_l3_chaos": 8.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.33,
+        "away_l3_conceded": 5.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "03 Dec",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "Philadelphia",
+            "cr": 3,
+            "con": 5
+          },
+          {
+            "date": "29 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Philadelphia",
+            "cr": 0,
+            "con": 5
+          },
+          {
+            "date": "22 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "Philadelphia",
+            "cr": 5,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "MLS",
+            "ha": "H",
+            "opp": "Miami",
+            "cr": 8,
+            "con": 6
+          },
+          {
+            "date": "22 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Miami",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "08 Nov",
+            "comp": "MLS",
+            "ha": "A",
+            "opp": "Chicago",
+            "cr": 4,
+            "con": 6
           }
         ]
       }
