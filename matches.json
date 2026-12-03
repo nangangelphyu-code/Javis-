@@ -1,8 +1,8 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-03T17:56:41.552652+00:00",
-  "updatedAtMMT": "04 Dec 2026, 12:26 AM",
+  "updatedAtUTC": "2026-12-03T19:54:41.629765+00:00",
+  "updatedAtMMT": "04 Dec 2026, 02:24 AM",
   "leagueCount": 28,
   "matchCount": 77,
   "goldenCount": 5,
@@ -1385,157 +1385,6 @@
       }
     },
     {
-      "id": "401933818",
-      "leagueSlug": "eng.fa",
-      "leagueCode": "FAC",
-      "leagueName": "FA Cup",
-      "leagueGroup": "cups",
-      "homeId": "344",
-      "awayId": "390",
-      "home": "Wycombe Wanderers",
-      "away": "Milton Keynes Dons",
-      "kickoffUTC": "2026-12-04T19:45Z",
-      "kickoffMMT": "05 Dec, 02:15 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.0,
-        "l3_conceded": 6.33,
-        "l3_sot": 3.33,
-        "l3_total_shots": 10.33,
-        "l3_blocked": 2.67,
-        "recent_corners": [
-          4,
-          4,
-          4
-        ],
-        "recent_conceded": [
-          7,
-          6,
-          6
-        ],
-        "recent_matches": [
-          {
-            "id": "401880718",
-            "date": "02 Dec",
-            "leagueCode": "EFL1",
-            "venue": "A",
-            "opponent": "Barnsley",
-            "cornersWon": 4,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401880719",
-            "date": "28 Nov",
-            "leagueCode": "EFL1",
-            "venue": "H",
-            "opponent": "Bradford",
-            "cornersWon": 4,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401880823",
-            "date": "25 Nov",
-            "leagueCode": "EFL1",
-            "venue": "A",
-            "opponent": "Bromley",
-            "cornersWon": 4,
-            "cornersConceded": 6
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 5.67,
-        "l3_conceded": 6.0,
-        "l3_sot": 3.33,
-        "l3_total_shots": 12.67,
-        "l3_blocked": 3.0,
-        "recent_corners": [
-          7,
-          5,
-          5
-        ],
-        "recent_conceded": [
-          8,
-          5,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401880716",
-            "date": "02 Dec",
-            "leagueCode": "EFL1",
-            "venue": "A",
-            "opponent": "Bradford",
-            "cornersWon": 7,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401880725",
-            "date": "28 Nov",
-            "leagueCode": "EFL1",
-            "venue": "H",
-            "opponent": "Notts County",
-            "cornersWon": 5,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401880735",
-            "date": "21 Nov",
-            "leagueCode": "EFL1",
-            "venue": "A",
-            "opponent": "Mansfield",
-            "cornersWon": 5,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 4.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 4.0,
-          "away": 5.67,
-          "total": 9.67
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.0,
-          "away": 6.33,
-          "total": 12.33
-        },
-        "l3": {
-          "pts": 2.0,
-          "max": 2.0,
-          "home": 6.33,
-          "away": 6.0,
-          "homePts": 1.0,
-          "awayPts": 1.0
-        },
-        "refExpHome": 5.0,
-        "refExpAway": 6.0,
-        "refTotal": 11.0,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.67 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 12.33 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (6.33 / 6.0, +2)"
-        ]
-      }
-    },
-    {
       "id": "401874984",
       "leagueSlug": "ita.1",
       "leagueCode": "SER",
@@ -1691,6 +1540,157 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 14.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
           "SOT+Blocked စုစုပေါင်း 23.01 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "Bologna (2.67) နှင့် AS Roma (3.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (-1)"
+        ]
+      }
+    },
+    {
+      "id": "401933818",
+      "leagueSlug": "eng.fa",
+      "leagueCode": "FAC",
+      "leagueName": "FA Cup",
+      "leagueGroup": "cups",
+      "homeId": "344",
+      "awayId": "390",
+      "home": "Wycombe Wanderers",
+      "away": "Milton Keynes Dons",
+      "kickoffUTC": "2026-12-04T19:45Z",
+      "kickoffMMT": "05 Dec, 02:15 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.0,
+        "l3_conceded": 6.33,
+        "l3_sot": 3.33,
+        "l3_total_shots": 10.33,
+        "l3_blocked": 2.67,
+        "recent_corners": [
+          4,
+          4,
+          4
+        ],
+        "recent_conceded": [
+          7,
+          6,
+          6
+        ],
+        "recent_matches": [
+          {
+            "id": "401880718",
+            "date": "02 Dec",
+            "leagueCode": "EFL1",
+            "venue": "A",
+            "opponent": "Barnsley",
+            "cornersWon": 4,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401880719",
+            "date": "28 Nov",
+            "leagueCode": "EFL1",
+            "venue": "H",
+            "opponent": "Bradford",
+            "cornersWon": 4,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401880823",
+            "date": "25 Nov",
+            "leagueCode": "EFL1",
+            "venue": "A",
+            "opponent": "Bromley",
+            "cornersWon": 4,
+            "cornersConceded": 6
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 5.67,
+        "l3_conceded": 6.0,
+        "l3_sot": 3.33,
+        "l3_total_shots": 12.67,
+        "l3_blocked": 3.0,
+        "recent_corners": [
+          7,
+          5,
+          5
+        ],
+        "recent_conceded": [
+          8,
+          5,
+          5
+        ],
+        "recent_matches": [
+          {
+            "id": "401880716",
+            "date": "02 Dec",
+            "leagueCode": "EFL1",
+            "venue": "A",
+            "opponent": "Bradford",
+            "cornersWon": 7,
+            "cornersConceded": 8
+          },
+          {
+            "id": "401880725",
+            "date": "28 Nov",
+            "leagueCode": "EFL1",
+            "venue": "H",
+            "opponent": "Notts County",
+            "cornersWon": 5,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401880735",
+            "date": "21 Nov",
+            "leagueCode": "EFL1",
+            "venue": "A",
+            "opponent": "Mansfield",
+            "cornersWon": 5,
+            "cornersConceded": 5
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 4.0,
+        "maxScore": 7.0,
+        "tier": "RISKY",
+        "verdict": "RISKY",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 4.0,
+          "away": 5.67,
+          "total": 9.67
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 6.0,
+          "away": 6.33,
+          "total": 12.33
+        },
+        "l3": {
+          "pts": 2.0,
+          "max": 2.0,
+          "home": 6.33,
+          "away": 6.0,
+          "homePts": 1.0,
+          "awayPts": 1.0
+        },
+        "refExpHome": 5.0,
+        "refExpAway": 6.0,
+        "refTotal": 11.0,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.67 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 12.33 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (6.33 / 6.0, +2)"
         ]
       }
     },
