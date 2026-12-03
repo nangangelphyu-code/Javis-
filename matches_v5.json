@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:00:23Z",
+  "generated_at": "2026-12-03T23:55:03Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -678,81 +678,6 @@
       }
     },
     {
-      "id": "401874984",
-      "league": "Serie A",
-      "league_slug": "ita.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-04T19:45:00Z",
-      "home_team": "Bologna",
-      "away_team": "AS Roma",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 9.67,
-        "away_l3_corners": 5.0,
-        "home_l3_chaos": 13.34,
-        "away_l3_chaos": 9.67,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 2.67,
-        "away_l3_conceded": 3.33,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "28 Nov",
-            "comp": "SER",
-            "ha": "A",
-            "opp": "Venezia",
-            "cr": 6,
-            "con": 3
-          },
-          {
-            "date": "22 Nov",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "Udinese",
-            "cr": 8,
-            "con": 4
-          },
-          {
-            "date": "07 Nov",
-            "comp": "SER",
-            "ha": "A",
-            "opp": "Parma",
-            "cr": 15,
-            "con": 1
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "Monza",
-            "cr": 3,
-            "con": 4
-          },
-          {
-            "date": "26 Nov",
-            "comp": "UCL",
-            "ha": "A",
-            "opp": "PSG",
-            "cr": 4,
-            "con": 3
-          },
-          {
-            "date": "21 Nov",
-            "comp": "SER",
-            "ha": "A",
-            "opp": "Parma",
-            "cr": 8,
-            "con": 3
-          }
-        ]
-      }
-    },
-    {
       "id": "401876378",
       "league": "Ligue 1",
       "league_slug": "fra.1",
@@ -823,6 +748,81 @@
             "opp": "Nice",
             "cr": 5,
             "con": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "401874984",
+      "league": "Serie A",
+      "league_slug": "ita.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-04T19:45:00Z",
+      "home_team": "Bologna",
+      "away_team": "AS Roma",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 9.67,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 13.34,
+        "away_l3_chaos": 9.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.67,
+        "away_l3_conceded": 3.33,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Venezia",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "22 Nov",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Udinese",
+            "cr": 8,
+            "con": 4
+          },
+          {
+            "date": "07 Nov",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Parma",
+            "cr": 15,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Monza",
+            "cr": 3,
+            "con": 4
+          },
+          {
+            "date": "26 Nov",
+            "comp": "UCL",
+            "ha": "A",
+            "opp": "PSG",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Parma",
+            "cr": 8,
+            "con": 3
           }
         ]
       }
@@ -3239,12 +3239,12 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 2.67,
-        "away_l3_corners": 4.33,
+        "away_l3_corners": 4.0,
         "home_l3_chaos": 7.67,
         "away_l3_chaos": 8.67,
         "chaos_mode": "exact",
         "home_l3_conceded": 5.67,
-        "away_l3_conceded": 5.33,
+        "away_l3_conceded": 6.33,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
@@ -3276,6 +3276,14 @@
         ],
         "away_audit": [
           {
+            "date": "04 Dec",
+            "comp": "CIT",
+            "ha": "H",
+            "opp": "Sassuolo",
+            "cr": 4,
+            "con": 5
+          },
+          {
             "date": "30 Nov",
             "comp": "SER",
             "ha": "A",
@@ -3290,14 +3298,6 @@
             "opp": "Omonia",
             "cr": 5,
             "con": 3
-          },
-          {
-            "date": "22 Nov",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "Venezia",
-            "cr": 5,
-            "con": 2
           }
         ]
       }
