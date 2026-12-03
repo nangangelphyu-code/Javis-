@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:04:01Z",
+  "generated_at": "2026-12-03T00:01:51Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -1653,81 +1653,6 @@
       }
     },
     {
-      "id": "401876378",
-      "league": "Ligue 1",
-      "league_slug": "fra.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-04T19:45:00Z",
-      "home_team": "Toulouse",
-      "away_team": "Paris Saint-Germain",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.67,
-        "away_l3_corners": 6.0,
-        "home_l3_chaos": 6.34,
-        "away_l3_chaos": 9.33,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 6.67,
-        "away_l3_conceded": 3.0,
-        "home_spike": false,
-        "away_spike": true,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "LG1",
-            "ha": "H",
-            "opp": "Rennes",
-            "cr": 2,
-            "con": 10
-          },
-          {
-            "date": "22 Nov",
-            "comp": "LG1",
-            "ha": "A",
-            "opp": "Lens",
-            "cr": 5,
-            "con": 9
-          },
-          {
-            "date": "07 Nov",
-            "comp": "LG1",
-            "ha": "H",
-            "opp": "Strasbourg",
-            "cr": 7,
-            "con": 1
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "LG1",
-            "ha": "H",
-            "opp": "Lorient",
-            "cr": 10,
-            "con": 4
-          },
-          {
-            "date": "26 Nov",
-            "comp": "UCL",
-            "ha": "H",
-            "opp": "AS Roma",
-            "cr": 3,
-            "con": 4
-          },
-          {
-            "date": "21 Nov",
-            "comp": "LG1",
-            "ha": "A",
-            "opp": "Nice",
-            "cr": 5,
-            "con": 1
-          }
-        ]
-      }
-    },
-    {
       "id": "401874984",
       "league": "Serie A",
       "league_slug": "ita.1",
@@ -1798,6 +1723,81 @@
             "opp": "Parma",
             "cr": 8,
             "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401876378",
+      "league": "Ligue 1",
+      "league_slug": "fra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-04T19:45:00Z",
+      "home_team": "Toulouse",
+      "away_team": "Paris Saint-Germain",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 6.0,
+        "home_l3_chaos": 6.34,
+        "away_l3_chaos": 9.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.67,
+        "away_l3_conceded": 3.0,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "LG1",
+            "ha": "H",
+            "opp": "Rennes",
+            "cr": 2,
+            "con": 10
+          },
+          {
+            "date": "22 Nov",
+            "comp": "LG1",
+            "ha": "A",
+            "opp": "Lens",
+            "cr": 5,
+            "con": 9
+          },
+          {
+            "date": "07 Nov",
+            "comp": "LG1",
+            "ha": "H",
+            "opp": "Strasbourg",
+            "cr": 7,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "LG1",
+            "ha": "H",
+            "opp": "Lorient",
+            "cr": 10,
+            "con": 4
+          },
+          {
+            "date": "26 Nov",
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "AS Roma",
+            "cr": 3,
+            "con": 4
+          },
+          {
+            "date": "21 Nov",
+            "comp": "LG1",
+            "ha": "A",
+            "opp": "Nice",
+            "cr": 5,
+            "con": 1
           }
         ]
       }
@@ -2039,12 +2039,12 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 5.67,
-        "away_l3_corners": 3.33,
+        "away_l3_corners": 2.0,
         "home_l3_chaos": 7.66,
-        "away_l3_chaos": 4.67,
+        "away_l3_chaos": 3.33,
         "chaos_mode": "exact",
         "home_l3_conceded": 4.67,
-        "away_l3_conceded": 8.33,
+        "away_l3_conceded": 5.33,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
@@ -2076,6 +2076,14 @@
         ],
         "away_audit": [
           {
+            "date": "03 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Mirandés",
+            "cr": 0,
+            "con": 0
+          },
+          {
             "date": "28 Nov",
             "comp": "LL2",
             "ha": "H",
@@ -2090,14 +2098,6 @@
             "opp": "FC Andorra",
             "cr": 1,
             "con": 7
-          },
-          {
-            "date": "14 Nov",
-            "comp": "LL2",
-            "ha": "H",
-            "opp": "Burgos",
-            "cr": 4,
-            "con": 9
           }
         ]
       }
@@ -2414,12 +2414,12 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 6.0,
-        "away_l3_corners": 3.33,
+        "away_l3_corners": 3.0,
         "home_l3_chaos": 3.0,
-        "away_l3_chaos": 11.34,
+        "away_l3_chaos": 8.0,
         "chaos_mode": "exact",
         "home_l3_conceded": 3.0,
-        "away_l3_conceded": 4.67,
+        "away_l3_conceded": 4.0,
         "home_spike": true,
         "away_spike": true,
         "spike_flag": true,
@@ -2451,6 +2451,14 @@
         ],
         "away_audit": [
           {
+            "date": "03 Dec",
+            "comp": "CDR",
+            "ha": "H",
+            "opp": "Tenerife",
+            "cr": 0,
+            "con": 0
+          },
+          {
             "date": "28 Nov",
             "comp": "LL2",
             "ha": "H",
@@ -2465,14 +2473,6 @@
             "opp": "Castellón",
             "cr": 1,
             "con": 9
-          },
-          {
-            "date": "16 Nov",
-            "comp": "LL2",
-            "ha": "H",
-            "opp": "CD Sabadell",
-            "cr": 1,
-            "con": 2
           }
         ]
       }
@@ -2638,17 +2638,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 0.67,
+        "home_l3_corners": 3.33,
         "away_l3_corners": 4.67,
-        "home_l3_chaos": 3.67,
+        "home_l3_chaos": 6.67,
         "away_l3_chaos": 6.67,
         "chaos_mode": "exact",
-        "home_l3_conceded": 8.67,
+        "home_l3_conceded": 6.33,
         "away_l3_conceded": 8.33,
-        "home_spike": false,
+        "home_spike": true,
         "away_spike": false,
-        "spike_flag": false,
+        "spike_flag": true,
         "home_audit": [
+          {
+            "date": "03 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Sestao",
+            "cr": 8,
+            "con": 3
+          },
           {
             "date": "30 Nov",
             "comp": "LAL",
@@ -2664,14 +2672,6 @@
             "opp": "Slavia Prague",
             "cr": 0,
             "con": 13
-          },
-          {
-            "date": "22 Nov",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Barcelona",
-            "cr": 0,
-            "con": 10
           }
         ],
         "away_audit": [
@@ -2863,17 +2863,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 5.0,
+        "home_l3_corners": 5.67,
         "away_l3_corners": 6.0,
         "home_l3_chaos": 8.33,
         "away_l3_chaos": 9.33,
         "chaos_mode": "exact",
-        "home_l3_conceded": 3.67,
+        "home_l3_conceded": 5.0,
         "away_l3_conceded": 3.0,
-        "home_spike": false,
+        "home_spike": true,
         "away_spike": true,
         "spike_flag": true,
         "home_audit": [
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Everton",
+            "cr": 9,
+            "con": 6
+          },
           {
             "date": "29 Nov",
             "comp": "EPL",
@@ -2889,14 +2897,6 @@
             "opp": "Galatasaray",
             "cr": 1,
             "con": 5
-          },
-          {
-            "date": "21 Nov",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Sunderland",
-            "cr": 7,
-            "con": 2
           }
         ],
         "away_audit": [
@@ -2938,17 +2938,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 8.0,
+        "home_l3_corners": 6.33,
         "away_l3_corners": 5.67,
-        "home_l3_chaos": 17.34,
+        "home_l3_chaos": 13.67,
         "away_l3_chaos": 10.33,
         "chaos_mode": "exact",
-        "home_l3_conceded": 2.67,
+        "home_l3_conceded": 5.0,
         "away_l3_conceded": 4.67,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
         "home_audit": [
+          {
+            "date": "03 Dec",
+            "comp": "LAL",
+            "ha": "H",
+            "opp": "Atlético",
+            "cr": 5,
+            "con": 7
+          },
           {
             "date": "29 Nov",
             "comp": "LAL",
@@ -2964,14 +2972,6 @@
             "opp": "Sabah",
             "cr": 6,
             "con": 4
-          },
-          {
-            "date": "22 Nov",
-            "comp": "LAL",
-            "ha": "H",
-            "opp": "Villarreal",
-            "cr": 10,
-            "con": 0
           }
         ],
         "away_audit": [
@@ -3088,17 +3088,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 4.0,
+        "home_l3_corners": 3.33,
         "away_l3_corners": 8.0,
-        "home_l3_chaos": 8.0,
+        "home_l3_chaos": 8.66,
         "away_l3_chaos": 11.0,
         "chaos_mode": "exact",
-        "home_l3_conceded": 7.67,
+        "home_l3_conceded": 4.0,
         "away_l3_conceded": 6.33,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
         "home_audit": [
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Newcastle",
+            "cr": 3,
+            "con": 4
+          },
           {
             "date": "28 Nov",
             "comp": "EPL",
@@ -3114,14 +3122,6 @@
             "opp": "Sporting",
             "cr": 2,
             "con": 3
-          },
-          {
-            "date": "22 Nov",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Liverpool",
-            "cr": 5,
-            "con": 15
           }
         ],
         "away_audit": [
