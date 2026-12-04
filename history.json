@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "05 Dec 2026, 01:29 AM",
+  "updatedAtMMT": "05 Dec 2026, 03:18 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 320,
-    "pendingCount": 84,
+    "totalGraded": 324,
+    "pendingCount": 80,
     "picksSummary": {
       "hits": 82,
-      "misses": 53,
-      "total": 135,
-      "hitRate": 60.7
+      "misses": 54,
+      "total": 136,
+      "hitRate": 60.3
     },
     "allSummary": {
-      "hits": 175,
-      "misses": 145,
-      "total": 320,
-      "hitRate": 54.7
+      "hits": 177,
+      "misses": 147,
+      "total": 324,
+      "hitRate": 54.6
     },
     "byTier": {
       "GOLDEN": {
@@ -26,28 +26,28 @@
       },
       "VALUE": {
         "hits": 67,
-        "misses": 44,
-        "total": 111,
-        "hitRate": 60.4
+        "misses": 45,
+        "total": 112,
+        "hitRate": 59.8
       },
       "RISKY": {
-        "hits": 63,
+        "hits": 65,
         "misses": 62,
-        "total": 125,
-        "hitRate": 50.4
+        "total": 127,
+        "hitRate": 51.2
       },
       "NO_BET": {
         "hits": 30,
-        "misses": 30,
-        "total": 60,
-        "hitRate": 50.0
+        "misses": 31,
+        "total": 61,
+        "hitRate": 49.2
       }
     },
     "exactMode": {
       "hits": 82,
-      "misses": 53,
-      "total": 135,
-      "hitRate": 60.7
+      "misses": 54,
+      "total": 136,
+      "hitRate": 60.3
     },
     "fallbackMode": {
       "hits": 0,
@@ -169,14 +169,6 @@
         "hitRate": 50.0
       },
       {
-        "code": "BL2",
-        "name": "2. Bundesliga",
-        "hits": 4,
-        "misses": 4,
-        "total": 8,
-        "hitRate": 50.0
-      },
-      {
         "code": "BEL",
         "name": "Belgian Pro League",
         "hits": 3,
@@ -191,6 +183,14 @@
         "misses": 1,
         "total": 2,
         "hitRate": 50.0
+      },
+      {
+        "code": "BL2",
+        "name": "2. Bundesliga",
+        "hits": 4,
+        "misses": 5,
+        "total": 9,
+        "hitRate": 44.4
       },
       {
         "code": "MLS",
@@ -2388,12 +2388,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 0,
+      "actualAwayCorners": 0,
+      "actualTotal": 0,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "05 Dec, 03:18 AM"
     },
     {
       "id": "401885031",
@@ -2415,12 +2416,13 @@
       "targetLine": 9.5,
       "dominanceSide": "HOME",
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 8,
+      "actualAwayCorners": 1,
+      "actualTotal": 9,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "05 Dec, 03:18 AM"
     },
     {
       "id": "401885030",
@@ -2442,12 +2444,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 5,
+      "actualAwayCorners": 9,
+      "actualTotal": 14,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "05 Dec, 03:18 AM"
     },
     {
       "id": "401888231",
@@ -2469,12 +2472,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 5,
+      "actualTotal": 12,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "05 Dec, 03:18 AM"
     },
     {
       "id": "401878749",
