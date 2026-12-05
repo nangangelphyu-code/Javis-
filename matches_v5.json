@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:56:34Z",
+  "generated_at": "2026-12-05T22:53:07Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -763,17 +763,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 6.33,
-        "away_l3_corners": 5.67,
-        "home_l3_chaos": 13.67,
-        "away_l3_chaos": 10.33,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 10.33,
+        "away_l3_chaos": 11.0,
         "chaos_mode": "exact",
-        "home_l3_conceded": 5.0,
-        "away_l3_conceded": 4.67,
+        "home_l3_conceded": 4.67,
+        "away_l3_conceded": 6.0,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
         "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "LAL",
+            "ha": "H",
+            "opp": "Celta Vigo",
+            "cr": 2,
+            "con": 3
+          },
           {
             "date": "03 Dec",
             "comp": "LAL",
@@ -789,17 +797,17 @@
             "opp": "Deportivo",
             "cr": 8,
             "con": 4
-          },
-          {
-            "date": "26 Nov",
-            "comp": "UCL",
-            "ha": "A",
-            "opp": "Sabah",
-            "cr": 6,
-            "con": 4
           }
         ],
         "away_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Brentford",
+            "cr": 4,
+            "con": 7
+          },
           {
             "date": "03 Dec",
             "comp": "EPL",
@@ -815,14 +823,6 @@
             "opp": "Arsenal",
             "cr": 3,
             "con": 6
-          },
-          {
-            "date": "25 Nov",
-            "comp": "UCL",
-            "ha": "H",
-            "opp": "Napoli",
-            "cr": 9,
-            "con": 3
           }
         ]
       }
@@ -988,17 +988,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 7.0,
+        "home_l3_corners": 8.33,
         "away_l3_corners": 8.33,
-        "home_l3_chaos": 10.67,
+        "home_l3_chaos": 9.33,
         "away_l3_chaos": 13.66,
         "chaos_mode": "exact",
-        "home_l3_conceded": 5.0,
+        "home_l3_conceded": 4.33,
         "away_l3_conceded": 4.33,
         "home_spike": true,
         "away_spike": false,
         "spike_flag": true,
         "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Lecce",
+            "cr": 12,
+            "con": 3
+          },
           {
             "date": "29 Nov",
             "comp": "SER",
@@ -1014,14 +1022,6 @@
             "opp": "Man City",
             "cr": 3,
             "con": 9
-          },
-          {
-            "date": "22 Nov",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "Torino",
-            "cr": 8,
-            "con": 5
           }
         ],
         "away_audit": [
@@ -1288,9 +1288,9 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 5.0,
+        "home_l3_corners": 5.67,
         "away_l3_corners": 1.33,
-        "home_l3_chaos": 12.66,
+        "home_l3_chaos": 12.33,
         "away_l3_chaos": 3.0,
         "chaos_mode": "exact",
         "home_l3_conceded": 3.0,
@@ -1299,6 +1299,14 @@
         "away_spike": false,
         "spike_flag": true,
         "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "ERE",
+            "ha": "H",
+            "opp": "PSV",
+            "cr": 6,
+            "con": 5
+          },
           {
             "date": "29 Nov",
             "comp": "ERE",
@@ -1314,14 +1322,6 @@
             "opp": "Sparta",
             "cr": 0,
             "con": 2
-          },
-          {
-            "date": "22 Nov",
-            "comp": "ERE",
-            "ha": "A",
-            "opp": "Sparta",
-            "cr": 4,
-            "con": 5
           }
         ],
         "away_audit": [
@@ -1514,12 +1514,12 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 4.0,
-        "away_l3_corners": 6.0,
+        "away_l3_corners": 5.0,
         "home_l3_chaos": 7.33,
-        "away_l3_chaos": 10.34,
+        "away_l3_chaos": 8.67,
         "chaos_mode": "exact",
         "home_l3_conceded": 4.67,
-        "away_l3_conceded": 2.67,
+        "away_l3_conceded": 1.67,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
@@ -1551,6 +1551,14 @@
         ],
         "away_audit": [
           {
+            "date": "06 Dec",
+            "comp": "LAL",
+            "ha": "A",
+            "opp": "Barcelona",
+            "cr": 3,
+            "con": 2
+          },
+          {
             "date": "03 Dec",
             "comp": "CDR",
             "ha": "A",
@@ -1565,14 +1573,6 @@
             "opp": "Villarreal",
             "cr": 3,
             "con": 2
-          },
-          {
-            "date": "27 Nov",
-            "comp": "UEL",
-            "ha": "H",
-            "opp": "Bournemouth",
-            "cr": 6,
-            "con": 5
           }
         ]
       }
@@ -2339,15 +2339,15 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 4.67,
-        "away_l3_corners": 9.0,
+        "away_l3_corners": 8.67,
         "home_l3_chaos": 11.0,
-        "away_l3_chaos": 9.0,
+        "away_l3_chaos": 11.34,
         "chaos_mode": "exact",
         "home_l3_conceded": 4.33,
-        "away_l3_conceded": 1.67,
+        "away_l3_conceded": 2.67,
         "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
+        "away_spike": true,
+        "spike_flag": true,
         "home_audit": [
           {
             "date": "29 Nov",
@@ -2376,6 +2376,14 @@
         ],
         "away_audit": [
           {
+            "date": "06 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Arouca",
+            "cr": 7,
+            "con": 3
+          },
+          {
             "date": "01 Dec",
             "comp": "POR",
             "ha": "A",
@@ -2390,14 +2398,6 @@
             "opp": "KuPS Kuopio",
             "cr": 7,
             "con": 3
-          },
-          {
-            "date": "09 Nov",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Rio Ave",
-            "cr": 8,
-            "con": 0
           }
         ]
       }
@@ -3239,12 +3239,12 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 4.67,
-        "away_l3_corners": 4.33,
+        "away_l3_corners": 6.33,
         "home_l3_chaos": 11.0,
-        "away_l3_chaos": 9.66,
+        "away_l3_chaos": 10.33,
         "chaos_mode": "exact",
         "home_l3_conceded": 3.67,
-        "away_l3_conceded": 1.67,
+        "away_l3_conceded": 2.0,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
@@ -3276,6 +3276,14 @@
         ],
         "away_audit": [
           {
+            "date": "06 Dec",
+            "comp": "LG1",
+            "ha": "H",
+            "opp": "Angers",
+            "cr": 9,
+            "con": 1
+          },
+          {
             "date": "30 Nov",
             "comp": "LG1",
             "ha": "A",
@@ -3290,14 +3298,6 @@
             "opp": "Hearts",
             "cr": 7,
             "con": 4
-          },
-          {
-            "date": "22 Nov",
-            "comp": "LG1",
-            "ha": "H",
-            "opp": "Auxerre",
-            "cr": 3,
-            "con": 0
           }
         ]
       }
@@ -3838,17 +3838,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 5.67,
+        "home_l3_corners": 4.0,
         "away_l3_corners": 8.0,
-        "home_l3_chaos": 10.33,
+        "home_l3_chaos": 11.0,
         "away_l3_chaos": 8.67,
         "chaos_mode": "exact",
-        "home_l3_conceded": 4.67,
+        "home_l3_conceded": 6.0,
         "away_l3_conceded": 4.67,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
         "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Brentford",
+            "cr": 4,
+            "con": 7
+          },
           {
             "date": "03 Dec",
             "comp": "EPL",
@@ -3864,14 +3872,6 @@
             "opp": "Arsenal",
             "cr": 3,
             "con": 6
-          },
-          {
-            "date": "25 Nov",
-            "comp": "UCL",
-            "ha": "H",
-            "opp": "Napoli",
-            "cr": 9,
-            "con": 3
           }
         ],
         "away_audit": [
