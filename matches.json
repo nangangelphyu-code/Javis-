@@ -1,12 +1,12 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-05T04:57:18.385518+00:00",
-  "updatedAtMMT": "05 Dec 2026, 11:27 AM",
+  "updatedAtUTC": "2026-12-05T07:01:52.917437+00:00",
+  "updatedAtMMT": "05 Dec 2026, 01:31 PM",
   "leagueCount": 28,
-  "matchCount": 70,
+  "matchCount": 71,
   "goldenCount": 6,
-  "valueCount": 20,
+  "valueCount": 21,
   "filteredLowDataCount": 0,
   "matches": [
     {
@@ -1067,157 +1067,6 @@
       }
     },
     {
-      "id": "401880748",
-      "leagueSlug": "eng.3",
-      "leagueCode": "EFL1",
-      "leagueName": "England League One",
-      "leagueGroup": "global",
-      "homeId": "342",
-      "awayId": "311",
-      "home": "Peterborough United",
-      "away": "Oxford United",
-      "kickoffUTC": "2026-12-05T15:00Z",
-      "kickoffMMT": "05 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.0,
-        "l3_conceded": 3.0,
-        "l3_sot": 3.67,
-        "l3_total_shots": 11.0,
-        "l3_blocked": 3.33,
-        "recent_corners": [
-          2,
-          5,
-          5
-        ],
-        "recent_conceded": [
-          3,
-          1,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401880712",
-            "date": "02 Dec",
-            "leagueCode": "EFL1",
-            "venue": "A",
-            "opponent": "Leyton Orient",
-            "cornersWon": 2,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401880724",
-            "date": "28 Nov",
-            "leagueCode": "EFL1",
-            "venue": "H",
-            "opponent": "Cambridge",
-            "cornersWon": 5,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401880732",
-            "date": "21 Nov",
-            "leagueCode": "EFL1",
-            "venue": "A",
-            "opponent": "Plymouth",
-            "cornersWon": 5,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 4.67,
-        "l3_sot": 5.67,
-        "l3_total_shots": 18.0,
-        "l3_blocked": 6.0,
-        "recent_corners": [
-          3,
-          8,
-          4
-        ],
-        "recent_conceded": [
-          7,
-          2,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401880709",
-            "date": "02 Dec",
-            "leagueCode": "EFL1",
-            "venue": "H",
-            "opponent": "Sheffield Wed",
-            "cornersWon": 3,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401880726",
-            "date": "28 Nov",
-            "leagueCode": "EFL1",
-            "venue": "A",
-            "opponent": "Luton",
-            "cornersWon": 8,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401906248",
-            "date": "25 Nov",
-            "leagueCode": "EFL TROPHY",
-            "venue": "H",
-            "opponent": "Spurs U21",
-            "cornersWon": 4,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 3.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 4.0,
-          "away": 5.0,
-          "total": 9.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 7.0,
-          "away": 11.67,
-          "total": 18.67
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 3.0,
-          "away": 4.67,
-          "homePts": -0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 4.3,
-        "refExpAway": 4.0,
-        "refTotal": 8.3,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 3.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.0 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 18.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "Peterborough United (3.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
-    {
       "id": "401878320",
       "leagueSlug": "sco.1",
       "leagueCode": "SCO",
@@ -1834,6 +1683,157 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 13.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
           "SOT+Blocked စုစုပေါင်း 17.01 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (6.33 / 3.0, +0.5)"
+        ]
+      }
+    },
+    {
+      "id": "401880748",
+      "leagueSlug": "eng.3",
+      "leagueCode": "EFL1",
+      "leagueName": "England League One",
+      "leagueGroup": "global",
+      "homeId": "342",
+      "awayId": "311",
+      "home": "Peterborough United",
+      "away": "Oxford United",
+      "kickoffUTC": "2026-12-05T15:00Z",
+      "kickoffMMT": "05 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.0,
+        "l3_conceded": 3.0,
+        "l3_sot": 3.67,
+        "l3_total_shots": 11.0,
+        "l3_blocked": 3.33,
+        "recent_corners": [
+          2,
+          5,
+          5
+        ],
+        "recent_conceded": [
+          3,
+          1,
+          5
+        ],
+        "recent_matches": [
+          {
+            "id": "401880712",
+            "date": "02 Dec",
+            "leagueCode": "EFL1",
+            "venue": "A",
+            "opponent": "Leyton Orient",
+            "cornersWon": 2,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401880724",
+            "date": "28 Nov",
+            "leagueCode": "EFL1",
+            "venue": "H",
+            "opponent": "Cambridge",
+            "cornersWon": 5,
+            "cornersConceded": 1
+          },
+          {
+            "id": "401880732",
+            "date": "21 Nov",
+            "leagueCode": "EFL1",
+            "venue": "A",
+            "opponent": "Plymouth",
+            "cornersWon": 5,
+            "cornersConceded": 5
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 5.0,
+        "l3_conceded": 4.67,
+        "l3_sot": 5.67,
+        "l3_total_shots": 18.0,
+        "l3_blocked": 6.0,
+        "recent_corners": [
+          3,
+          8,
+          4
+        ],
+        "recent_conceded": [
+          7,
+          2,
+          5
+        ],
+        "recent_matches": [
+          {
+            "id": "401880709",
+            "date": "02 Dec",
+            "leagueCode": "EFL1",
+            "venue": "H",
+            "opponent": "Sheffield Wed",
+            "cornersWon": 3,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401880726",
+            "date": "28 Nov",
+            "leagueCode": "EFL1",
+            "venue": "A",
+            "opponent": "Luton",
+            "cornersWon": 8,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401906248",
+            "date": "25 Nov",
+            "leagueCode": "EFL TROPHY",
+            "venue": "H",
+            "opponent": "Spurs U21",
+            "cornersWon": 4,
+            "cornersConceded": 5
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 3.0,
+        "maxScore": 7.0,
+        "tier": "RISKY",
+        "verdict": "RISKY",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 4.0,
+          "away": 5.0,
+          "total": 9.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 7.0,
+          "away": 11.67,
+          "total": 18.67
+        },
+        "l3": {
+          "pts": 0.0,
+          "max": 2.0,
+          "home": 3.0,
+          "away": 4.67,
+          "homePts": -0.5,
+          "awayPts": 0.5
+        },
+        "refExpHome": 4.3,
+        "refExpAway": 4.0,
+        "refTotal": 8.3,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 3.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.0 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 18.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "Peterborough United (3.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
         ]
       }
     },
@@ -10481,6 +10481,157 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 6.66 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
           "SOT+Blocked စုစုပေါင်း 14.33 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
           "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.67 / 4.33, +1.5)"
+        ]
+      }
+    },
+    {
+      "id": "401878924",
+      "leagueSlug": "bel.1",
+      "leagueCode": "BEL",
+      "leagueName": "Belgian Pro League",
+      "leagueGroup": "global",
+      "homeId": "938",
+      "awayId": "5579",
+      "home": "Racing Genk",
+      "away": "OH Leuven",
+      "kickoffUTC": "2026-12-11T19:45Z",
+      "kickoffMMT": "12 Dec, 02:15 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 2.67,
+        "l3_conceded": 5.67,
+        "l3_sot": 3.33,
+        "l3_total_shots": 10.33,
+        "l3_blocked": 2.0,
+        "recent_corners": [
+          2,
+          3,
+          3
+        ],
+        "recent_conceded": [
+          6,
+          1,
+          10
+        ],
+        "recent_matches": [
+          {
+            "id": "401878926",
+            "date": "29 Nov",
+            "leagueCode": "BEL",
+            "venue": "A",
+            "opponent": "Sint-Truidense",
+            "cornersWon": 2,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401878939",
+            "date": "21 Nov",
+            "leagueCode": "BEL",
+            "venue": "H",
+            "opponent": "La Louvière",
+            "cornersWon": 3,
+            "cornersConceded": 1
+          },
+          {
+            "id": "401878943",
+            "date": "09 Nov",
+            "leagueCode": "BEL",
+            "venue": "A",
+            "opponent": "Union SG",
+            "cornersWon": 3,
+            "cornersConceded": 10
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 6.33,
+        "l3_conceded": 8.0,
+        "l3_sot": 6.0,
+        "l3_total_shots": 17.67,
+        "l3_blocked": 6.33,
+        "recent_corners": [
+          9,
+          4,
+          6
+        ],
+        "recent_conceded": [
+          2,
+          6,
+          16
+        ],
+        "recent_matches": [
+          {
+            "id": "401878930",
+            "date": "28 Nov",
+            "leagueCode": "BEL",
+            "venue": "H",
+            "opponent": "KV Kortrijk",
+            "cornersWon": 9,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401878941",
+            "date": "23 Nov",
+            "leagueCode": "BEL",
+            "venue": "A",
+            "opponent": "Anderlecht",
+            "cornersWon": 4,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401878949",
+            "date": "07 Nov",
+            "leagueCode": "BEL",
+            "venue": "H",
+            "opponent": "KV Mechelen",
+            "cornersWon": 6,
+            "cornersConceded": 16
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 5.0,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 2.67,
+          "away": 6.33,
+          "total": 9.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 5.33,
+          "away": 12.33,
+          "total": 17.66
+        },
+        "l3": {
+          "pts": 2.0,
+          "max": 2.0,
+          "home": 5.67,
+          "away": 8.0,
+          "homePts": 1.0,
+          "awayPts": 1.0
+        },
+        "refExpHome": 5.3,
+        "refExpAway": 6.0,
+        "refTotal": 11.3,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.0 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 17.66 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.67 / 8.0, +2)"
         ]
       }
     },
