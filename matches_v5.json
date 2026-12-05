@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:08:25Z",
+  "generated_at": "2026-12-05T05:13:11Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -5173,6 +5173,81 @@
             "opp": "Ararat-Armenia",
             "cr": 4,
             "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878924",
+      "league": "Belgian Pro League",
+      "league_slug": "bel.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-11T19:45:00Z",
+      "home_team": "Racing Genk",
+      "away_team": "OH Leuven",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 2.67,
+        "away_l3_corners": 6.33,
+        "home_l3_chaos": 5.33,
+        "away_l3_chaos": 12.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 8.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "BEL",
+            "ha": "A",
+            "opp": "Sint-Truidense",
+            "cr": 2,
+            "con": 6
+          },
+          {
+            "date": "21 Nov",
+            "comp": "BEL",
+            "ha": "H",
+            "opp": "La Louvière",
+            "cr": 3,
+            "con": 1
+          },
+          {
+            "date": "09 Nov",
+            "comp": "BEL",
+            "ha": "A",
+            "opp": "Union SG",
+            "cr": 3,
+            "con": 10
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "BEL",
+            "ha": "H",
+            "opp": "KV Kortrijk",
+            "cr": 9,
+            "con": 2
+          },
+          {
+            "date": "23 Nov",
+            "comp": "BEL",
+            "ha": "A",
+            "opp": "Anderlecht",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "07 Nov",
+            "comp": "BEL",
+            "ha": "H",
+            "opp": "KV Mechelen",
+            "cr": 6,
+            "con": 16
           }
         ]
       }
