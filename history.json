@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "06 Dec 2026, 11:28 AM",
+  "updatedAtMMT": "06 Dec 2026, 01:31 PM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 415,
+    "totalGraded": 416,
     "pendingCount": 51,
     "picksSummary": {
       "hits": 108,
-      "misses": 70,
-      "total": 178,
-      "hitRate": 60.7
+      "misses": 71,
+      "total": 179,
+      "hitRate": 60.3
     },
     "allSummary": {
       "hits": 235,
-      "misses": 180,
-      "total": 415,
-      "hitRate": 56.6
+      "misses": 181,
+      "total": 416,
+      "hitRate": 56.5
     },
     "byTier": {
       "GOLDEN": {
@@ -26,9 +26,9 @@
       },
       "VALUE": {
         "hits": 87,
-        "misses": 60,
-        "total": 147,
-        "hitRate": 59.2
+        "misses": 61,
+        "total": 148,
+        "hitRate": 58.8
       },
       "RISKY": {
         "hits": 83,
@@ -45,9 +45,9 @@
     },
     "exactMode": {
       "hits": 108,
-      "misses": 70,
-      "total": 178,
-      "hitRate": 60.7
+      "misses": 71,
+      "total": 179,
+      "hitRate": 60.3
     },
     "fallbackMode": {
       "hits": 0,
@@ -129,14 +129,6 @@
         "hitRate": 66.7
       },
       {
-        "code": "LMX",
-        "name": "Liga MX",
-        "hits": 4,
-        "misses": 2,
-        "total": 6,
-        "hitRate": 66.7
-      },
-      {
         "code": "SER",
         "name": "Serie A",
         "hits": 5,
@@ -159,6 +151,14 @@
         "misses": 2,
         "total": 5,
         "hitRate": 60.0
+      },
+      {
+        "code": "LMX",
+        "name": "Liga MX",
+        "hits": 4,
+        "misses": 3,
+        "total": 7,
+        "hitRate": 57.1
       },
       {
         "code": "BL2",
@@ -1521,6 +1521,33 @@
       "isExtraTime": false
     },
     {
+      "id": "401878317",
+      "engineVersion": "4.1-cn-ultra-3L",
+      "leagueSlug": "sco.1",
+      "leagueCode": "SCO",
+      "leagueName": "Scottish Premiership",
+      "homeId": "258",
+      "awayId": "257",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "kickoffUTC": "2026-12-07T20:00Z",
+      "kickoffMMT": "08 Dec, 02:30 AM",
+      "score": 3.0,
+      "tier": "RISKY",
+      "verdict": "RISKY",
+      "l2Mode": "exact",
+      "refTotal": 8.4,
+      "targetLine": 9.5,
+      "dominanceSide": null,
+      "hasSpike": true,
+      "status": "PENDING",
+      "actualHomeCorners": null,
+      "actualAwayCorners": null,
+      "actualTotal": null,
+      "grade": null,
+      "isExtraTime": false
+    },
+    {
       "id": "401937487",
       "engineVersion": "4.1-cn-ultra-3L",
       "leagueSlug": "arg.1",
@@ -1594,12 +1621,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 1,
+      "actualAwayCorners": 2,
+      "actualTotal": 3,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "06 Dec, 01:31 PM"
     },
     {
       "id": "401892131",

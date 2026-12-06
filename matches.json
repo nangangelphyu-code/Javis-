@@ -1,10 +1,10 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-06T04:58:41.062046+00:00",
-  "updatedAtMMT": "06 Dec 2026, 11:28 AM",
+  "updatedAtUTC": "2026-12-06T07:01:38.598640+00:00",
+  "updatedAtMMT": "06 Dec 2026, 01:31 PM",
   "leagueCount": 28,
-  "matchCount": 49,
+  "matchCount": 50,
   "goldenCount": 3,
   "valueCount": 17,
   "filteredLowDataCount": 0,
@@ -308,6 +308,157 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 17.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
           "SOT+Blocked စုစုပေါင်း 20.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "Rosario Central (2.33) နှင့် Boca Juniors (2.67) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (-1)"
+        ]
+      }
+    },
+    {
+      "id": "401878317",
+      "leagueSlug": "sco.1",
+      "leagueCode": "SCO",
+      "leagueName": "Scottish Premiership",
+      "leagueGroup": "global",
+      "homeId": "258",
+      "awayId": "257",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "kickoffUTC": "2026-12-07T20:00Z",
+      "kickoffMMT": "08 Dec, 02:30 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.33,
+        "l3_conceded": 3.67,
+        "l3_sot": 3.0,
+        "l3_total_shots": 10.67,
+        "l3_blocked": 4.33,
+        "recent_corners": [
+          6,
+          2,
+          5
+        ],
+        "recent_conceded": [
+          3,
+          5,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401878323",
+            "date": "03 Dec",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "Kilmarnock",
+            "cornersWon": 6,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401878329",
+            "date": "29 Nov",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "Motherwell",
+            "cornersWon": 2,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401878348",
+            "date": "25 Nov",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Dundee",
+            "cornersWon": 5,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 6.67,
+        "l3_conceded": 2.0,
+        "l3_sot": 7.0,
+        "l3_total_shots": 24.33,
+        "l3_blocked": 7.67,
+        "recent_corners": [
+          4,
+          13,
+          3
+        ],
+        "recent_conceded": [
+          2,
+          1,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401878322",
+            "date": "03 Dec",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Dundee Utd",
+            "cornersWon": 4,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401878328",
+            "date": "28 Nov",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Falkirk",
+            "cornersWon": 13,
+            "cornersConceded": 1
+          },
+          {
+            "id": "401878345",
+            "date": "25 Nov",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Aberdeen",
+            "cornersWon": 3,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": true
+      },
+      "cn": {
+        "score": 3.0,
+        "maxScore": 7.0,
+        "tier": "RISKY",
+        "verdict": "RISKY",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 2.0,
+          "max": 3.0,
+          "home": 4.33,
+          "away": 6.67,
+          "total": 11.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 7.33,
+          "away": 14.67,
+          "total": 22.0
+        },
+        "l3": {
+          "pts": -1.0,
+          "max": 2.0,
+          "home": 3.67,
+          "away": 2.0,
+          "homePts": -0.5,
+          "awayPts": -0.5
+        },
+        "refExpHome": 3.2,
+        "refExpAway": 5.2,
+        "refTotal": 8.4,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "Rangers ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 3.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 11.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "SOT+Blocked စုစုပေါင်း 22.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "Hibernian (3.67) နှင့် Rangers (2.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (-1)"
         ]
       }
     },
