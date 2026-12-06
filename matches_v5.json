@@ -1,603 +1,78 @@
 {
-  "generated_at": "2026-12-06T16:56:55Z",
+  "generated_at": "2026-12-06T19:00:10Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
-      "id": "401875006",
+      "id": "401874995",
       "league": "Serie A",
       "league_slug": "ita.1",
       "comp_type": "club",
-      "kickoff_utc": "2026-12-06T17:00:00Z",
-      "home_team": "Juventus",
-      "away_team": "Udinese",
+      "kickoff_utc": "2026-12-06T19:45:00Z",
+      "home_team": "AC Milan",
+      "away_team": "Parma",
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 4.0,
-        "away_l3_corners": 4.67,
-        "home_l3_chaos": 8.67,
-        "away_l3_chaos": 6.33,
+        "home_l3_corners": 3.33,
+        "away_l3_corners": 3.0,
+        "home_l3_chaos": 7.33,
+        "away_l3_chaos": 8.0,
         "chaos_mode": "exact",
-        "home_l3_conceded": 6.33,
-        "away_l3_conceded": 5.0,
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 11.0,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
         "home_audit": [
           {
-            "date": "04 Dec",
-            "comp": "CIT",
-            "ha": "H",
-            "opp": "Sassuolo",
-            "cr": 4,
-            "con": 5
-          },
-          {
-            "date": "30 Nov",
+            "date": "01 Dec",
             "comp": "SER",
             "ha": "A",
-            "opp": "Como",
-            "cr": 3,
-            "con": 11
+            "opp": "Cagliari",
+            "cr": 7,
+            "con": 2
           },
           {
             "date": "27 Nov",
             "comp": "UEL",
-            "ha": "H",
-            "opp": "Omonia",
-            "cr": 5,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "Fiorentina",
-            "cr": 3,
-            "con": 4
+            "ha": "A",
+            "opp": "Olympiacos",
+            "cr": 1,
+            "con": 6
           },
           {
             "date": "22 Nov",
             "comp": "SER",
+            "ha": "H",
+            "opp": "Frosinone",
+            "cr": 2,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Nov",
+            "comp": "SER",
             "ha": "A",
-            "opp": "Bologna",
-            "cr": 4,
+            "opp": "Frosinone",
+            "cr": 5,
+            "con": 10
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "AS Roma",
+            "cr": 3,
             "con": 8
           },
           {
             "date": "07 Nov",
             "comp": "SER",
-            "ha": "A",
-            "opp": "Venezia",
-            "cr": 7,
-            "con": 3
-          }
-        ]
-      }
-    },
-    {
-      "id": "401937455",
-      "league": "USA MLS",
-      "league_slug": "usa.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-06T17:00:00Z",
-      "home_team": "Charlotte FC",
-      "away_team": "FC Cincinnati",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.67,
-        "away_l3_corners": 3.67,
-        "home_l3_chaos": 8.67,
-        "away_l3_chaos": 6.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 5.67,
-        "away_l3_conceded": 7.0,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "MLS",
             "ha": "H",
-            "opp": "Chicago",
-            "cr": 4,
-            "con": 6
-          },
-          {
-            "date": "23 Nov",
-            "comp": "MLS",
-            "ha": "A",
-            "opp": "Chicago",
-            "cr": 8,
-            "con": 5
-          },
-          {
-            "date": "08 Nov",
-            "comp": "MLS",
-            "ha": "A",
-            "opp": "Miami",
-            "cr": 2,
-            "con": 6
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "MLS",
-            "ha": "H",
-            "opp": "Nashville",
-            "cr": 4,
-            "con": 9
-          },
-          {
-            "date": "23 Nov",
-            "comp": "MLS",
-            "ha": "A",
-            "opp": "Nashville",
-            "cr": 2,
-            "con": 9
-          },
-          {
-            "date": "20 Nov",
-            "comp": "MLS",
-            "ha": "A",
-            "opp": "Orlando",
-            "cr": 5,
-            "con": 3
-          }
-        ]
-      }
-    },
-    {
-      "id": "401874560",
-      "league": "Danish Superliga",
-      "league_slug": "den.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-06T17:00:00Z",
-      "home_team": "AC Horsens",
-      "away_team": "F.C. København",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 3.67,
-        "away_l3_corners": 4.67,
-        "home_l3_chaos": 8.67,
-        "away_l3_chaos": 4.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.0,
-        "away_l3_conceded": 2.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "DEN",
-            "ha": "A",
-            "opp": "Randers",
-            "cr": 7,
-            "con": 6
-          },
-          {
-            "date": "22 Nov",
-            "comp": "DEN",
-            "ha": "H",
-            "opp": "Silkeborg",
+            "opp": "Bologna",
             "cr": 1,
-            "con": 1
-          },
-          {
-            "date": "08 Nov",
-            "comp": "DEN",
-            "ha": "A",
-            "opp": "AGF",
-            "cr": 3,
-            "con": 5
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "DEN",
-            "ha": "H",
-            "opp": "Midtjylland",
-            "cr": 4,
-            "con": 3
-          },
-          {
-            "date": "27 Nov",
-            "comp": "UECL",
-            "ha": "A",
-            "opp": "Inter D'Escaldes",
-            "cr": 5,
-            "con": 1
-          },
-          {
-            "date": "22 Nov",
-            "comp": "DEN",
-            "ha": "A",
-            "opp": "Nordsjælland",
-            "cr": 5,
-            "con": 4
-          }
-        ]
-      }
-    },
-    {
-      "id": "401882782",
-      "league": "La Liga",
-      "league_slug": "esp.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-06T17:30:00Z",
-      "home_team": "Getafe",
-      "away_team": "Valencia",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 6.33,
-        "away_l3_corners": 4.67,
-        "home_l3_chaos": 5.67,
-        "away_l3_chaos": 4.33,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 3.33,
-        "away_l3_conceded": 6.33,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "04 Dec",
-            "comp": "CDR",
-            "ha": "A",
-            "opp": "Real Ávila",
-            "cr": 11,
-            "con": 3
-          },
-          {
-            "date": "01 Dec",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Espanyol",
-            "cr": 3,
-            "con": 4
-          },
-          {
-            "date": "27 Nov",
-            "comp": "UECL",
-            "ha": "A",
-            "opp": "Iberia 1999",
-            "cr": 5,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "04 Dec",
-            "comp": "CDR",
-            "ha": "A",
-            "opp": "Real Jaen CF",
-            "cr": 3,
-            "con": 6
-          },
-          {
-            "date": "29 Nov",
-            "comp": "LAL",
-            "ha": "H",
-            "opp": "Osasuna",
-            "cr": 6,
-            "con": 5
-          },
-          {
-            "date": "21 Nov",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Rayo",
-            "cr": 5,
-            "con": 8
-          }
-        ]
-      }
-    },
-    {
-      "id": "401882292",
-      "league": "La Liga 2",
-      "league_slug": "esp.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-06T17:30:00Z",
-      "home_team": "Ceuta",
-      "away_team": "Albacete",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.33,
-        "away_l3_corners": 3.67,
-        "home_l3_chaos": 5.67,
-        "away_l3_chaos": 6.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 1.0,
-        "away_l3_conceded": 4.67,
-        "home_spike": true,
-        "away_spike": true,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "03 Dec",
-            "comp": "CDR",
-            "ha": "H",
-            "opp": "Cádiz",
-            "cr": 0,
-            "con": 0
-          },
-          {
-            "date": "29 Nov",
-            "comp": "LL2",
-            "ha": "A",
-            "opp": "Granada",
-            "cr": 4,
-            "con": 0
-          },
-          {
-            "date": "24 Nov",
-            "comp": "LL2",
-            "ha": "H",
-            "opp": "Almería",
-            "cr": 9,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "02 Dec",
-            "comp": "CDR",
-            "ha": "H",
-            "opp": "Las Palmas",
-            "cr": 0,
-            "con": 0
-          },
-          {
-            "date": "28 Nov",
-            "comp": "LL2",
-            "ha": "H",
-            "opp": "Tenerife",
-            "cr": 4,
-            "con": 10
-          },
-          {
-            "date": "23 Nov",
-            "comp": "LL2",
-            "ha": "A",
-            "opp": "Burgos",
-            "cr": 7,
-            "con": 4
-          }
-        ]
-      }
-    },
-    {
-      "id": "401882290",
-      "league": "La Liga 2",
-      "league_slug": "esp.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-06T17:30:00Z",
-      "home_team": "Sporting Gijón",
-      "away_team": "Granada",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 2.33,
-        "away_l3_corners": 0.67,
-        "home_l3_chaos": 3.66,
-        "away_l3_chaos": 4.34,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 2.33,
-        "away_l3_conceded": 4.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "03 Dec",
-            "comp": "CDR",
-            "ha": "A",
-            "opp": "CD Sabadell",
-            "cr": 0,
-            "con": 0
-          },
-          {
-            "date": "30 Nov",
-            "comp": "LL2",
-            "ha": "A",
-            "opp": "Almería",
-            "cr": 4,
-            "con": 2
-          },
-          {
-            "date": "22 Nov",
-            "comp": "LL2",
-            "ha": "H",
-            "opp": "Las Palmas",
-            "cr": 3,
-            "con": 5
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "03 Dec",
-            "comp": "CDR",
-            "ha": "A",
-            "opp": "Almería",
-            "cr": 0,
-            "con": 0
-          },
-          {
-            "date": "29 Nov",
-            "comp": "LL2",
-            "ha": "H",
-            "opp": "Ceuta",
-            "cr": 0,
-            "con": 4
-          },
-          {
-            "date": "21 Nov",
-            "comp": "LL2",
-            "ha": "A",
-            "opp": "CD Sabadell",
-            "cr": 2,
-            "con": 10
-          }
-        ]
-      }
-    },
-    {
-      "id": "401885381",
-      "league": "Primeira Liga",
-      "league_slug": "por.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-06T18:00:00Z",
-      "home_team": "Estoril",
-      "away_team": "Vitória de Guimaraes",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.0,
-        "away_l3_corners": 5.0,
-        "home_l3_chaos": 7.0,
-        "away_l3_chaos": 7.67,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.67,
-        "away_l3_conceded": 3.33,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "30 Nov",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Gil Vicente",
-            "cr": 6,
-            "con": 3
-          },
-          {
-            "date": "01 Nov",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "FC Porto",
-            "cr": 0,
-            "con": 8
-          },
-          {
-            "date": "25 Oct",
-            "comp": "POR",
-            "ha": "H",
-            "opp": "Moreirense",
-            "cr": 6,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "29 Nov",
-            "comp": "POR",
-            "ha": "H",
-            "opp": "Estrela",
-            "cr": 8,
-            "con": 3
-          },
-          {
-            "date": "09 Nov",
-            "comp": "POR",
-            "ha": "H",
-            "opp": "FC Porto",
-            "cr": 4,
-            "con": 5
-          },
-          {
-            "date": "03 Nov",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Gil Vicente",
-            "cr": 3,
-            "con": 2
-          }
-        ]
-      }
-    },
-    {
-      "id": "401899510",
-      "league": "Serie B",
-      "league_slug": "ita.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-06T18:30:00Z",
-      "home_team": "Virtus Entella",
-      "away_team": "Empoli",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.33,
-        "away_l3_corners": 5.33,
-        "home_l3_chaos": 6.66,
-        "away_l3_chaos": 6.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 7.67,
-        "away_l3_conceded": 7.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "28 Nov",
-            "comp": "SRB",
-            "ha": "A",
-            "opp": "Ascoli",
-            "cr": 4,
-            "con": 7
-          },
-          {
-            "date": "25 Nov",
-            "comp": "SRB",
-            "ha": "H",
-            "opp": "Verona",
-            "cr": 7,
-            "con": 5
-          },
-          {
-            "date": "21 Nov",
-            "comp": "SRB",
-            "ha": "A",
-            "opp": "Carrarese",
-            "cr": 2,
-            "con": 11
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "28 Nov",
-            "comp": "SRB",
-            "ha": "H",
-            "opp": "Verona",
-            "cr": 3,
-            "con": 9
-          },
-          {
-            "date": "25 Nov",
-            "comp": "SRB",
-            "ha": "A",
-            "opp": "Benevento",
-            "cr": 8,
-            "con": 3
-          },
-          {
-            "date": "22 Nov",
-            "comp": "SRB",
-            "ha": "H",
-            "opp": "Pisa",
-            "cr": 5,
-            "con": 11
+            "con": 15
           }
         ]
       }
@@ -673,81 +148,6 @@
             "opp": "Angers",
             "cr": 4,
             "con": 6
-          }
-        ]
-      }
-    },
-    {
-      "id": "401874995",
-      "league": "Serie A",
-      "league_slug": "ita.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-06T19:45:00Z",
-      "home_team": "AC Milan",
-      "away_team": "Parma",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 3.33,
-        "away_l3_corners": 3.0,
-        "home_l3_chaos": 7.33,
-        "away_l3_chaos": 8.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 5.67,
-        "away_l3_conceded": 11.0,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "01 Dec",
-            "comp": "SER",
-            "ha": "A",
-            "opp": "Cagliari",
-            "cr": 7,
-            "con": 2
-          },
-          {
-            "date": "27 Nov",
-            "comp": "UEL",
-            "ha": "A",
-            "opp": "Olympiacos",
-            "cr": 1,
-            "con": 6
-          },
-          {
-            "date": "22 Nov",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "Frosinone",
-            "cr": 2,
-            "con": 9
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "28 Nov",
-            "comp": "SER",
-            "ha": "A",
-            "opp": "Frosinone",
-            "cr": 5,
-            "con": 10
-          },
-          {
-            "date": "21 Nov",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "AS Roma",
-            "cr": 3,
-            "con": 8
-          },
-          {
-            "date": "07 Nov",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "Bologna",
-            "cr": 1,
-            "con": 15
           }
         ]
       }
@@ -2376,6 +1776,14 @@
         ],
         "away_audit": [
           {
+            "date": "06 Dec",
+            "comp": "AUT",
+            "ha": "H",
+            "opp": "Vienna",
+            "cr": 0,
+            "con": 0
+          },
+          {
             "date": "29 Nov",
             "comp": "AUT",
             "ha": "H",
@@ -2390,14 +1798,6 @@
             "opp": "Hoffenheim",
             "cr": 4,
             "con": 10
-          },
-          {
-            "date": "22 Nov",
-            "comp": "AUT",
-            "ha": "A",
-            "opp": "SC Rheindorf",
-            "cr": 0,
-            "con": 0
           }
         ]
       }
@@ -2414,15 +1814,15 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 2.67,
-        "away_l3_corners": 4.0,
+        "away_l3_corners": 5.67,
         "home_l3_chaos": 7.67,
-        "away_l3_chaos": 8.67,
+        "away_l3_chaos": 7.33,
         "chaos_mode": "exact",
         "home_l3_conceded": 5.67,
-        "away_l3_conceded": 6.33,
+        "away_l3_conceded": 5.33,
         "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
+        "away_spike": true,
+        "spike_flag": true,
         "home_audit": [
           {
             "date": "27 Nov",
@@ -2451,6 +1851,14 @@
         ],
         "away_audit": [
           {
+            "date": "06 Dec",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Udinese",
+            "cr": 10,
+            "con": 0
+          },
+          {
             "date": "04 Dec",
             "comp": "CIT",
             "ha": "H",
@@ -2465,14 +1873,6 @@
             "opp": "Como",
             "cr": 3,
             "con": 11
-          },
-          {
-            "date": "27 Nov",
-            "comp": "UEL",
-            "ha": "H",
-            "opp": "Omonia",
-            "cr": 5,
-            "con": 3
           }
         ]
       }
@@ -2788,17 +2188,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 6.67,
+        "home_l3_corners": 6.33,
         "away_l3_corners": 4.67,
-        "home_l3_chaos": 14.0,
+        "home_l3_chaos": 15.67,
         "away_l3_chaos": 8.34,
         "chaos_mode": "exact",
-        "home_l3_conceded": 3.33,
+        "home_l3_conceded": 2.0,
         "away_l3_conceded": 4.33,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
         "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "LG1",
+            "ha": "H",
+            "opp": "Brest",
+            "cr": 4,
+            "con": 3
+          },
           {
             "date": "29 Nov",
             "comp": "LG1",
@@ -2814,14 +2222,6 @@
             "opp": "NEC",
             "cr": 5,
             "con": 1
-          },
-          {
-            "date": "22 Nov",
-            "comp": "LG1",
-            "ha": "A",
-            "opp": "Lorient",
-            "cr": 5,
-            "con": 7
           }
         ],
         "away_audit": [
@@ -3314,12 +2714,12 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 3.67,
-        "away_l3_corners": 3.67,
+        "away_l3_corners": 4.67,
         "home_l3_chaos": 10.0,
-        "away_l3_chaos": 10.0,
+        "away_l3_chaos": 11.0,
         "chaos_mode": "exact",
         "home_l3_conceded": 5.0,
-        "away_l3_conceded": 3.33,
+        "away_l3_conceded": 4.0,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
@@ -3351,6 +2751,14 @@
         ],
         "away_audit": [
           {
+            "date": "06 Dec",
+            "comp": "GREEK SUPER LEAGUE",
+            "ha": "H",
+            "opp": "Aris",
+            "cr": 7,
+            "con": 5
+          },
+          {
             "date": "29 Nov",
             "comp": "GREEK SUPER LEAGUE",
             "ha": "A",
@@ -3365,14 +2773,6 @@
             "opp": "Nordsjælland",
             "cr": 3,
             "con": 5
-          },
-          {
-            "date": "22 Nov",
-            "comp": "GREEK SUPER LEAGUE",
-            "ha": "H",
-            "opp": "OFI Crete",
-            "cr": 4,
-            "con": 3
           }
         ]
       }
@@ -3463,17 +2863,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 5.67,
+        "home_l3_corners": 3.0,
         "away_l3_corners": 4.33,
-        "home_l3_chaos": 10.0,
+        "home_l3_chaos": 8.0,
         "away_l3_chaos": 6.67,
         "chaos_mode": "exact",
-        "home_l3_conceded": 6.0,
+        "home_l3_conceded": 5.67,
         "away_l3_conceded": 5.0,
-        "home_spike": true,
+        "home_spike": false,
         "away_spike": false,
-        "spike_flag": true,
+        "spike_flag": false,
         "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Çorum FK",
+            "cr": 3,
+            "con": 3
+          },
           {
             "date": "30 Nov",
             "comp": "TUR",
@@ -3488,14 +2896,6 @@
             "ha": "A",
             "opp": "CSKA Sofia",
             "cr": 1,
-            "con": 4
-          },
-          {
-            "date": "22 Nov",
-            "comp": "TUR",
-            "ha": "H",
-            "opp": "Eyupspor",
-            "cr": 11,
             "con": 4
           }
         ],
@@ -3766,10 +3166,10 @@
         "home_l3_corners": 7.67,
         "away_l3_corners": 4.0,
         "home_l3_chaos": 11.67,
-        "away_l3_chaos": 3.34,
+        "away_l3_chaos": 4.67,
         "chaos_mode": "exact",
         "home_l3_conceded": 3.0,
-        "away_l3_conceded": 6.0,
+        "away_l3_conceded": 6.33,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
@@ -3801,6 +3201,14 @@
         ],
         "away_audit": [
           {
+            "date": "06 Dec",
+            "comp": "GREEK SUPER LEAGUE",
+            "ha": "H",
+            "opp": "Iraklis",
+            "cr": 3,
+            "con": 5
+          },
+          {
             "date": "29 Nov",
             "comp": "GREEK SUPER LEAGUE",
             "ha": "H",
@@ -3815,14 +3223,6 @@
             "opp": "Anderlecht",
             "cr": 3,
             "con": 7
-          },
-          {
-            "date": "22 Nov",
-            "comp": "GREEK SUPER LEAGUE",
-            "ha": "A",
-            "opp": "Panathinaikos",
-            "cr": 3,
-            "con": 4
           }
         ]
       }
@@ -3916,10 +3316,10 @@
         "home_l3_corners": 2.33,
         "away_l3_corners": 6.0,
         "home_l3_chaos": 5.67,
-        "away_l3_chaos": 5.33,
+        "away_l3_chaos": 6.33,
         "chaos_mode": "exact",
         "home_l3_conceded": 4.0,
-        "away_l3_conceded": 6.67,
+        "away_l3_conceded": 6.33,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
@@ -3951,6 +3351,14 @@
         ],
         "away_audit": [
           {
+            "date": "06 Dec",
+            "comp": "NORWEGIAN ELITESERIEN",
+            "ha": "A",
+            "opp": "Kristiansund",
+            "cr": 4,
+            "con": 9
+          },
+          {
             "date": "01 Dec",
             "comp": "NORWEGIAN ELITESERIEN",
             "ha": "H",
@@ -3965,14 +3373,6 @@
             "opp": "Lyon",
             "cr": 6,
             "con": 9
-          },
-          {
-            "date": "23 Nov",
-            "comp": "NORWEGIAN ELITESERIEN",
-            "ha": "A",
-            "opp": "Sarpsborg FK",
-            "cr": 4,
-            "con": 10
           }
         ]
       }
