@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:58:53Z",
+  "generated_at": "2026-12-06T05:12:52Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -4032,6 +4032,91 @@
       }
     },
     {
+      "id": "401878317",
+      "formula_ver": "v4.2",
+      "league": "Scottish Premiership",
+      "league_slug": "sco.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-07T20:00:00Z",
+      "home_team": "Hibernian",
+      "away_team": "Rangers",
+      "home_id": "258",
+      "away_id": "257",
+      "score": 3.0,
+      "ref_exp": 8.4,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.33,
+        "away_l3_corners": 6.67,
+        "home_l3_chaos": 7.33,
+        "away_l3_chaos": 14.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.67,
+        "away_l3_conceded": 2.0,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "03 Dec",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Kilmarnock",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "29 Nov",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Motherwell",
+            "cr": 2,
+            "con": 5
+          },
+          {
+            "date": "25 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Dundee",
+            "cr": 5,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "03 Dec",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Dundee Utd",
+            "cr": 4,
+            "con": 2
+          },
+          {
+            "date": "28 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Falkirk",
+            "cr": 13,
+            "con": 1
+          },
+          {
+            "date": "25 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Aberdeen",
+            "cr": 3,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
       "id": "401937487",
       "formula_ver": "v4.2",
       "league": "Argentina Liga",
@@ -4202,6 +4287,91 @@
       }
     },
     {
+      "id": "401892129",
+      "formula_ver": "v4.2",
+      "league": "A-League",
+      "league_slug": "aus.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-06T06:00:00Z",
+      "home_team": "Sydney FC",
+      "away_team": "Melbourne Victory",
+      "home_id": "5327",
+      "away_id": "5328",
+      "score": 2.0,
+      "ref_exp": 8.1,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 6.0,
+        "away_l3_chaos": 9.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 3.0,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "21 Nov",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Brisbane",
+            "cr": 7,
+            "con": 3
+          },
+          {
+            "date": "06 Nov",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "CC Mariners",
+            "cr": 4,
+            "con": 7
+          },
+          {
+            "date": "31 Oct",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Melbourne C",
+            "cr": 3,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "02 Dec",
+            "comp": "AFC CHAMPIONS LEAGUE TWO",
+            "ha": "A",
+            "opp": "FC Seoul",
+            "cr": 9,
+            "con": 3
+          },
+          {
+            "date": "25 Nov",
+            "comp": "AFC CHAMPIONS LEAGUE TWO",
+            "ha": "H",
+            "opp": "The Cong-Viettel",
+            "cr": 5,
+            "con": 0
+          },
+          {
+            "date": "21 Nov",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Auckland",
+            "cr": 0,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
       "id": "401931985",
       "formula_ver": "v4.2",
       "league": "Liga MX",
@@ -4299,10 +4469,10 @@
       "away_id": "5321",
       "score": 4.5,
       "ref_exp": 10.2,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 5,
+      "actual_away_corners": 2,
+      "actual_corners": 7,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
