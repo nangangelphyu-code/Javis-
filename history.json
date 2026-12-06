@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "06 Dec 2026, 09:20 AM",
+  "updatedAtMMT": "06 Dec 2026, 11:28 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 414,
-    "pendingCount": 52,
+    "totalGraded": 415,
+    "pendingCount": 51,
     "picksSummary": {
       "hits": 108,
-      "misses": 69,
-      "total": 177,
-      "hitRate": 61.0
+      "misses": 70,
+      "total": 178,
+      "hitRate": 60.7
     },
     "allSummary": {
       "hits": 235,
-      "misses": 179,
-      "total": 414,
-      "hitRate": 56.8
+      "misses": 180,
+      "total": 415,
+      "hitRate": 56.6
     },
     "byTier": {
       "GOLDEN": {
@@ -26,9 +26,9 @@
       },
       "VALUE": {
         "hits": 87,
-        "misses": 59,
-        "total": 146,
-        "hitRate": 59.6
+        "misses": 60,
+        "total": 147,
+        "hitRate": 59.2
       },
       "RISKY": {
         "hits": 83,
@@ -45,9 +45,9 @@
     },
     "exactMode": {
       "hits": 108,
-      "misses": 69,
-      "total": 177,
-      "hitRate": 61.0
+      "misses": 70,
+      "total": 178,
+      "hitRate": 60.7
     },
     "fallbackMode": {
       "hits": 0,
@@ -78,14 +78,6 @@
         "hits": 2,
         "misses": 0,
         "total": 2,
-        "hitRate": 100.0
-      },
-      {
-        "code": "ALE",
-        "name": "A-League",
-        "hits": 1,
-        "misses": 0,
-        "total": 1,
         "hitRate": 100.0
       },
       {
@@ -206,6 +198,14 @@
         "hits": 2,
         "misses": 2,
         "total": 4,
+        "hitRate": 50.0
+      },
+      {
+        "code": "ALE",
+        "name": "A-League",
+        "hits": 1,
+        "misses": 1,
+        "total": 2,
         "hitRate": 50.0
       },
       {
@@ -1621,12 +1621,13 @@
       "targetLine": 9.5,
       "dominanceSide": "AWAY",
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 5,
+      "actualAwayCorners": 2,
+      "actualTotal": 7,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "06 Dec, 11:28 AM"
     },
     {
       "id": "401937601",
