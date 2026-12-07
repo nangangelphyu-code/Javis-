@@ -1,9 +1,9 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "07 Dec 2026, 11:29 PM",
+  "updatedAtMMT": "08 Dec 2026, 01:32 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 472,
+    "totalGraded": 473,
     "pendingCount": 71,
     "picksSummary": {
       "hits": 117,
@@ -12,10 +12,10 @@
       "hitRate": 59.7
     },
     "allSummary": {
-      "hits": 262,
+      "hits": 263,
       "misses": 210,
-      "total": 472,
-      "hitRate": 55.5
+      "total": 473,
+      "hitRate": 55.6
     },
     "byTier": {
       "GOLDEN": {
@@ -37,10 +37,10 @@
         "hitRate": 52.3
       },
       "NO_BET": {
-        "hits": 53,
+        "hits": 54,
         "misses": 47,
-        "total": 100,
-        "hitRate": 53.0
+        "total": 101,
+        "hitRate": 53.5
       }
     },
     "exactMode": {
@@ -298,6 +298,33 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
+      "status": "PENDING",
+      "actualHomeCorners": null,
+      "actualAwayCorners": null,
+      "actualTotal": null,
+      "grade": null,
+      "isExtraTime": false
+    },
+    {
+      "id": "401938871",
+      "engineVersion": "4.1-cn-ultra-3L",
+      "leagueSlug": "mex.1",
+      "leagueCode": "LMX",
+      "leagueName": "Liga MX",
+      "homeId": "218",
+      "awayId": "219",
+      "home": "Cruz Azul",
+      "away": "Guadalajara",
+      "kickoffUTC": "2026-12-11T02:00Z",
+      "kickoffMMT": "11 Dec, 08:30 AM",
+      "score": 3.0,
+      "tier": "RISKY",
+      "verdict": "RISKY",
+      "l2Mode": "exact",
+      "refTotal": 7.8,
+      "targetLine": 9.5,
+      "dominanceSide": null,
+      "hasSpike": true,
       "status": "PENDING",
       "actualHomeCorners": null,
       "actualAwayCorners": null,
@@ -2134,12 +2161,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 3,
+      "actualTotal": 10,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "08 Dec, 01:32 AM"
     },
     {
       "id": "401931987",
