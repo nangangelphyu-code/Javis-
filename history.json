@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "07 Dec 2026, 05:12 AM",
+  "updatedAtMMT": "07 Dec 2026, 07:30 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 467,
-    "pendingCount": 54,
+    "totalGraded": 469,
+    "pendingCount": 52,
     "picksSummary": {
       "hits": 117,
-      "misses": 76,
-      "total": 193,
-      "hitRate": 60.6
+      "misses": 78,
+      "total": 195,
+      "hitRate": 60.0
     },
     "allSummary": {
       "hits": 262,
-      "misses": 205,
-      "total": 467,
-      "hitRate": 56.1
+      "misses": 207,
+      "total": 469,
+      "hitRate": 55.9
     },
     "byTier": {
       "GOLDEN": {
@@ -26,9 +26,9 @@
       },
       "VALUE": {
         "hits": 95,
-        "misses": 66,
-        "total": 161,
-        "hitRate": 59.0
+        "misses": 68,
+        "total": 163,
+        "hitRate": 58.3
       },
       "RISKY": {
         "hits": 92,
@@ -45,9 +45,9 @@
     },
     "exactMode": {
       "hits": 117,
-      "misses": 76,
-      "total": 193,
-      "hitRate": 60.6
+      "misses": 78,
+      "total": 195,
+      "hitRate": 60.0
     },
     "fallbackMode": {
       "hits": 0,
@@ -56,14 +56,6 @@
       "hitRate": 0.0
     },
     "byLeague": [
-      {
-        "code": "ARG",
-        "name": "Argentina Liga",
-        "hits": 3,
-        "misses": 0,
-        "total": 3,
-        "hitRate": 100.0
-      },
       {
         "code": "LAL",
         "name": "La Liga",
@@ -94,6 +86,14 @@
         "hits": 9,
         "misses": 3,
         "total": 12,
+        "hitRate": 75.0
+      },
+      {
+        "code": "ARG",
+        "name": "Argentina Liga",
+        "hits": 3,
+        "misses": 1,
+        "total": 4,
         "hitRate": 75.0
       },
       {
@@ -217,20 +217,20 @@
         "hitRate": 50.0
       },
       {
-        "code": "MLS",
-        "name": "USA MLS",
-        "hits": 4,
-        "misses": 5,
-        "total": 9,
-        "hitRate": 44.4
-      },
-      {
         "code": "SCO",
         "name": "Scottish Premiership",
         "hits": 6,
         "misses": 8,
         "total": 14,
         "hitRate": 42.9
+      },
+      {
+        "code": "MLS",
+        "name": "USA MLS",
+        "hits": 4,
+        "misses": 6,
+        "total": 10,
+        "hitRate": 40.0
       },
       {
         "code": "LG1",
@@ -1648,12 +1648,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 4,
+      "actualAwayCorners": 2,
+      "actualTotal": 6,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "07 Dec, 07:30 AM"
     },
     {
       "id": "401937600",
@@ -1675,12 +1676,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 2,
+      "actualAwayCorners": 6,
+      "actualTotal": 8,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "07 Dec, 07:30 AM"
     },
     {
       "id": "401885380",
