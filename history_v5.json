@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:11:43Z",
+  "generated_at": "2026-12-07T21:06:03Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -202,6 +202,91 @@
             "opp": "KV Mechelen",
             "cr": 6,
             "con": 16
+          }
+        ]
+      }
+    },
+    {
+      "id": "401938871",
+      "formula_ver": "v4.2",
+      "league": "Liga MX",
+      "league_slug": "mex.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-11T02:00:00Z",
+      "home_team": "Cruz Azul",
+      "away_team": "Guadalajara",
+      "home_id": "218",
+      "away_id": "219",
+      "score": 3.0,
+      "ref_exp": 7.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.33,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 8.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.67,
+        "away_l3_conceded": 4.67,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Toluca",
+            "cr": 1,
+            "con": 2
+          },
+          {
+            "date": "03 Dec",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Toluca",
+            "cr": 1,
+            "con": 3
+          },
+          {
+            "date": "30 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "León",
+            "cr": 8,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "07 Dec",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Monterrey",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "04 Dec",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Monterrey",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "30 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Pachuca",
+            "cr": 3,
+            "con": 6
           }
         ]
       }
@@ -5574,10 +5659,10 @@
       "away_id": "8118",
       "score": 4.0,
       "ref_exp": 10.7,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 6,
+      "actual_away_corners": 5,
+      "actual_corners": 11,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5659,10 +5744,10 @@
       "away_id": "3997",
       "score": 4.0,
       "ref_exp": 9.0,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 8,
+      "actual_away_corners": 3,
+      "actual_corners": 11,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5744,10 +5829,10 @@
       "away_id": "98",
       "score": 3.0,
       "ref_exp": 7.9,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 3,
+      "actual_away_corners": 3,
+      "actual_corners": 6,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5829,10 +5914,10 @@
       "away_id": "789",
       "score": 5.5,
       "ref_exp": 10.0,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 2,
+      "actual_away_corners": 5,
+      "actual_corners": 7,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5914,10 +5999,10 @@
       "away_id": "3842",
       "score": 1.0,
       "ref_exp": 6.7,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 7,
+      "actual_away_corners": 3,
+      "actual_corners": 10,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
