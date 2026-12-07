@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "07 Dec 2026, 07:30 AM",
+  "updatedAtMMT": "07 Dec 2026, 09:25 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 469,
-    "pendingCount": 52,
+    "totalGraded": 470,
+    "pendingCount": 51,
     "picksSummary": {
       "hits": 117,
-      "misses": 78,
-      "total": 195,
-      "hitRate": 60.0
+      "misses": 79,
+      "total": 196,
+      "hitRate": 59.7
     },
     "allSummary": {
       "hits": 262,
-      "misses": 207,
-      "total": 469,
-      "hitRate": 55.9
+      "misses": 208,
+      "total": 470,
+      "hitRate": 55.7
     },
     "byTier": {
       "GOLDEN": {
@@ -26,9 +26,9 @@
       },
       "VALUE": {
         "hits": 95,
-        "misses": 68,
-        "total": 163,
-        "hitRate": 58.3
+        "misses": 69,
+        "total": 164,
+        "hitRate": 57.9
       },
       "RISKY": {
         "hits": 92,
@@ -45,9 +45,9 @@
     },
     "exactMode": {
       "hits": 117,
-      "misses": 78,
-      "total": 195,
-      "hitRate": 60.0
+      "misses": 79,
+      "total": 196,
+      "hitRate": 59.7
     },
     "fallbackMode": {
       "hits": 0,
@@ -228,9 +228,9 @@
         "code": "MLS",
         "name": "USA MLS",
         "hits": 4,
-        "misses": 6,
-        "total": 10,
-        "hitRate": 40.0
+        "misses": 7,
+        "total": 11,
+        "hitRate": 36.4
       },
       {
         "code": "LG1",
@@ -1621,12 +1621,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 6,
+      "actualAwayCorners": 2,
+      "actualTotal": 8,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "07 Dec, 09:25 AM"
     },
     {
       "id": "401937453",
