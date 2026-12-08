@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "08 Dec 2026, 09:28 PM",
+  "updatedAtMMT": "08 Dec 2026, 11:35 PM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 482,
-    "pendingCount": 76,
+    "totalGraded": 484,
+    "pendingCount": 74,
     "picksSummary": {
-      "hits": 118,
+      "hits": 119,
       "misses": 81,
-      "total": 199,
-      "hitRate": 59.3
+      "total": 200,
+      "hitRate": 59.5
     },
     "allSummary": {
-      "hits": 268,
+      "hits": 270,
       "misses": 214,
-      "total": 482,
-      "hitRate": 55.6
+      "total": 484,
+      "hitRate": 55.8
     },
     "byTier": {
       "GOLDEN": {
@@ -25,16 +25,16 @@
         "hitRate": 66.7
       },
       "VALUE": {
-        "hits": 96,
+        "hits": 97,
         "misses": 70,
-        "total": 166,
-        "hitRate": 57.8
+        "total": 167,
+        "hitRate": 58.1
       },
       "RISKY": {
-        "hits": 96,
+        "hits": 97,
         "misses": 86,
-        "total": 182,
-        "hitRate": 52.7
+        "total": 183,
+        "hitRate": 53.0
       },
       "NO_BET": {
         "hits": 54,
@@ -44,10 +44,10 @@
       }
     },
     "exactMode": {
-      "hits": 118,
+      "hits": 119,
       "misses": 81,
-      "total": 199,
-      "hitRate": 59.3
+      "total": 200,
+      "hitRate": 59.5
     },
     "fallbackMode": {
       "hits": 0,
@@ -57,16 +57,16 @@
     },
     "byLeague": [
       {
-        "code": "LAL",
-        "name": "La Liga",
-        "hits": 8,
-        "misses": 2,
-        "total": 10,
-        "hitRate": 80.0
-      },
-      {
         "code": "SRB",
         "name": "Serie B",
+        "hits": 9,
+        "misses": 2,
+        "total": 11,
+        "hitRate": 81.8
+      },
+      {
+        "code": "LAL",
+        "name": "La Liga",
         "hits": 8,
         "misses": 2,
         "total": 10,
@@ -2269,12 +2269,13 @@
       "targetLine": 9.5,
       "dominanceSide": "AWAY",
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 6,
+      "actualAwayCorners": 4,
+      "actualTotal": 10,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "08 Dec, 11:35 PM"
     },
     {
       "id": "401899502",
@@ -2296,12 +2297,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 4,
+      "actualAwayCorners": 6,
+      "actualTotal": 10,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "08 Dec, 11:35 PM"
     },
     {
       "id": "401899507",
