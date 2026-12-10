@@ -1,53 +1,53 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "11 Dec 2026, 03:38 AM",
+  "updatedAtMMT": "11 Dec 2026, 05:43 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 544,
-    "pendingCount": 53,
+    "totalGraded": 562,
+    "pendingCount": 35,
     "picksSummary": {
-      "hits": 136,
-      "misses": 91,
-      "total": 227,
-      "hitRate": 59.9
+      "hits": 139,
+      "misses": 92,
+      "total": 231,
+      "hitRate": 60.2
     },
     "allSummary": {
-      "hits": 305,
-      "misses": 239,
-      "total": 544,
-      "hitRate": 56.1
+      "hits": 312,
+      "misses": 250,
+      "total": 562,
+      "hitRate": 55.5
     },
     "byTier": {
       "GOLDEN": {
         "hits": 26,
-        "misses": 11,
-        "total": 37,
-        "hitRate": 70.3
+        "misses": 12,
+        "total": 38,
+        "hitRate": 68.4
       },
       "VALUE": {
-        "hits": 110,
+        "hits": 113,
         "misses": 80,
-        "total": 190,
-        "hitRate": 57.9
+        "total": 193,
+        "hitRate": 58.5
       },
       "RISKY": {
-        "hits": 110,
-        "misses": 93,
-        "total": 203,
-        "hitRate": 54.2
+        "hits": 113,
+        "misses": 100,
+        "total": 213,
+        "hitRate": 53.1
       },
       "NO_BET": {
-        "hits": 59,
-        "misses": 55,
-        "total": 114,
-        "hitRate": 51.8
+        "hits": 60,
+        "misses": 58,
+        "total": 118,
+        "hitRate": 50.8
       }
     },
     "exactMode": {
-      "hits": 136,
-      "misses": 91,
-      "total": 227,
-      "hitRate": 59.9
+      "hits": 139,
+      "misses": 92,
+      "total": 231,
+      "hitRate": 60.2
     },
     "fallbackMode": {
       "hits": 0,
@@ -131,10 +131,10 @@
       {
         "code": "UECL",
         "name": "Conference League",
-        "hits": 5,
-        "misses": 3,
-        "total": 8,
-        "hitRate": 62.5
+        "hits": 6,
+        "misses": 4,
+        "total": 10,
+        "hitRate": 60.0
       },
       {
         "code": "BL2",
@@ -142,6 +142,14 @@
         "hits": 8,
         "misses": 6,
         "total": 14,
+        "hitRate": 57.1
+      },
+      {
+        "code": "UEL",
+        "name": "Europa League",
+        "hits": 4,
+        "misses": 3,
+        "total": 7,
         "hitRate": 57.1
       },
       {
@@ -223,14 +231,6 @@
         "misses": 8,
         "total": 14,
         "hitRate": 42.9
-      },
-      {
-        "code": "UEL",
-        "name": "Europa League",
-        "hits": 2,
-        "misses": 3,
-        "total": 5,
-        "hitRate": 40.0
       },
       {
         "code": "MLS",
@@ -1216,12 +1216,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 3,
+      "actualAwayCorners": 5,
+      "actualTotal": 8,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915732",
@@ -1243,12 +1244,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 5,
+      "actualAwayCorners": 2,
+      "actualTotal": 7,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915629",
@@ -1270,12 +1272,13 @@
       "targetLine": 9.5,
       "dominanceSide": "HOME",
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 5,
+      "actualAwayCorners": 4,
+      "actualTotal": 9,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915794",
@@ -1297,12 +1300,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 4,
+      "actualAwayCorners": 3,
+      "actualTotal": 7,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915792",
@@ -1324,12 +1328,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 1,
+      "actualAwayCorners": 3,
+      "actualTotal": 4,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915793",
@@ -1351,12 +1356,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 3,
+      "actualTotal": 10,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915628",
@@ -1378,12 +1384,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 5,
+      "actualAwayCorners": 6,
+      "actualTotal": 11,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915630",
@@ -1405,12 +1412,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 2,
+      "actualAwayCorners": 2,
+      "actualTotal": 4,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915493",
@@ -1432,12 +1440,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 2,
+      "actualAwayCorners": 4,
+      "actualTotal": 6,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915488",
@@ -1459,12 +1468,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 10,
+      "actualAwayCorners": 2,
+      "actualTotal": 12,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915492",
@@ -1486,12 +1496,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 12,
+      "actualAwayCorners": 5,
+      "actualTotal": 17,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915491",
@@ -1513,12 +1524,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 3,
+      "actualAwayCorners": 1,
+      "actualTotal": 4,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915486",
@@ -1540,12 +1552,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 5,
+      "actualAwayCorners": 4,
+      "actualTotal": 9,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915510",
@@ -1567,12 +1580,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 9,
+      "actualAwayCorners": 3,
+      "actualTotal": 12,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915485",
@@ -1594,12 +1608,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 8,
+      "actualAwayCorners": 3,
+      "actualTotal": 11,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915489",
@@ -1621,12 +1636,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 2,
+      "actualAwayCorners": 4,
+      "actualTotal": 6,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915490",
@@ -1648,12 +1664,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 11,
+      "actualAwayCorners": 2,
+      "actualTotal": 13,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401880702",
@@ -1675,12 +1692,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 3,
+      "actualAwayCorners": 3,
+      "actualTotal": 6,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:43 AM"
     },
     {
       "id": "401915800",
