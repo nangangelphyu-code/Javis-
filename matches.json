@@ -1,8 +1,8 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-09T23:07:52.343708+00:00",
-  "updatedAtMMT": "10 Dec 2026, 05:37 AM",
+  "updatedAtUTC": "2026-12-10T01:27:49.926366+00:00",
+  "updatedAtMMT": "10 Dec 2026, 07:57 AM",
   "leagueCount": 28,
   "matchCount": 64,
   "goldenCount": 6,
@@ -6869,6 +6869,157 @@
       }
     },
     {
+      "id": "401876375",
+      "leagueSlug": "fra.1",
+      "leagueCode": "LG1",
+      "leagueName": "Ligue 1",
+      "leagueGroup": "top5",
+      "homeId": "172",
+      "awayId": "179",
+      "home": "AJ Auxerre",
+      "away": "Toulouse",
+      "kickoffUTC": "2026-12-11T19:45Z",
+      "kickoffMMT": "12 Dec, 02:15 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 3.33,
+        "l3_conceded": 6.33,
+        "l3_sot": 3.0,
+        "l3_total_shots": 10.33,
+        "l3_blocked": 3.0,
+        "recent_corners": [
+          3,
+          7,
+          0
+        ],
+        "recent_conceded": [
+          9,
+          7,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401876384",
+            "date": "05 Dec",
+            "leagueCode": "LG1",
+            "venue": "A",
+            "opponent": "Lille",
+            "cornersWon": 3,
+            "cornersConceded": 9
+          },
+          {
+            "id": "401876393",
+            "date": "29 Nov",
+            "leagueCode": "LG1",
+            "venue": "H",
+            "opponent": "Marseille",
+            "cornersWon": 7,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401876399",
+            "date": "22 Nov",
+            "leagueCode": "LG1",
+            "venue": "A",
+            "opponent": "Monaco",
+            "cornersWon": 0,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": true
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 4.0,
+        "l3_conceded": 9.0,
+        "l3_sot": 3.67,
+        "l3_total_shots": 8.67,
+        "l3_blocked": 2.33,
+        "recent_corners": [
+          5,
+          2,
+          5
+        ],
+        "recent_conceded": [
+          8,
+          10,
+          9
+        ],
+        "recent_matches": [
+          {
+            "id": "401876378",
+            "date": "05 Dec",
+            "leagueCode": "LG1",
+            "venue": "H",
+            "opponent": "PSG",
+            "cornersWon": 5,
+            "cornersConceded": 8
+          },
+          {
+            "id": "401876386",
+            "date": "29 Nov",
+            "leagueCode": "LG1",
+            "venue": "H",
+            "opponent": "Rennes",
+            "cornersWon": 2,
+            "cornersConceded": 10
+          },
+          {
+            "id": "401876403",
+            "date": "22 Nov",
+            "leagueCode": "LG1",
+            "venue": "A",
+            "opponent": "Lens",
+            "cornersWon": 5,
+            "cornersConceded": 9
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 3.0,
+        "maxScore": 7.0,
+        "tier": "RISKY",
+        "verdict": "RISKY",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 0.0,
+          "max": 3.0,
+          "home": 3.33,
+          "away": 4.0,
+          "total": 7.33
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 6.0,
+          "away": 6.0,
+          "total": 12.0
+        },
+        "l3": {
+          "pts": 2.0,
+          "max": 2.0,
+          "home": 6.33,
+          "away": 9.0,
+          "homePts": 1.0,
+          "awayPts": 1.0
+        },
+        "refExpHome": 6.2,
+        "refExpAway": 5.2,
+        "refTotal": 11.4,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "AJ Auxerre ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 3.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 7.33 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
+          "SOT+Blocked စုစုပေါင်း 12.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (6.33 / 9.0, +2)"
+        ]
+      }
+    },
+    {
       "id": "401874775",
       "leagueSlug": "ita.1",
       "leagueCode": "SER",
@@ -7024,157 +7175,6 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 10.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
           "SOT+Blocked စုစုပေါင်း 14.99 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
           "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.33 / 4.67, +1.5)"
-        ]
-      }
-    },
-    {
-      "id": "401876375",
-      "leagueSlug": "fra.1",
-      "leagueCode": "LG1",
-      "leagueName": "Ligue 1",
-      "leagueGroup": "top5",
-      "homeId": "172",
-      "awayId": "179",
-      "home": "AJ Auxerre",
-      "away": "Toulouse",
-      "kickoffUTC": "2026-12-11T19:45Z",
-      "kickoffMMT": "12 Dec, 02:15 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 3.33,
-        "l3_conceded": 6.33,
-        "l3_sot": 3.0,
-        "l3_total_shots": 10.33,
-        "l3_blocked": 3.0,
-        "recent_corners": [
-          3,
-          7,
-          0
-        ],
-        "recent_conceded": [
-          9,
-          7,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401876384",
-            "date": "05 Dec",
-            "leagueCode": "LG1",
-            "venue": "A",
-            "opponent": "Lille",
-            "cornersWon": 3,
-            "cornersConceded": 9
-          },
-          {
-            "id": "401876393",
-            "date": "29 Nov",
-            "leagueCode": "LG1",
-            "venue": "H",
-            "opponent": "Marseille",
-            "cornersWon": 7,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401876399",
-            "date": "22 Nov",
-            "leagueCode": "LG1",
-            "venue": "A",
-            "opponent": "Monaco",
-            "cornersWon": 0,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": true
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 4.0,
-        "l3_conceded": 9.0,
-        "l3_sot": 3.67,
-        "l3_total_shots": 8.67,
-        "l3_blocked": 2.33,
-        "recent_corners": [
-          5,
-          2,
-          5
-        ],
-        "recent_conceded": [
-          8,
-          10,
-          9
-        ],
-        "recent_matches": [
-          {
-            "id": "401876378",
-            "date": "05 Dec",
-            "leagueCode": "LG1",
-            "venue": "H",
-            "opponent": "PSG",
-            "cornersWon": 5,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401876386",
-            "date": "29 Nov",
-            "leagueCode": "LG1",
-            "venue": "H",
-            "opponent": "Rennes",
-            "cornersWon": 2,
-            "cornersConceded": 10
-          },
-          {
-            "id": "401876403",
-            "date": "22 Nov",
-            "leagueCode": "LG1",
-            "venue": "A",
-            "opponent": "Lens",
-            "cornersWon": 5,
-            "cornersConceded": 9
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 3.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 0.0,
-          "max": 3.0,
-          "home": 3.33,
-          "away": 4.0,
-          "total": 7.33
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.0,
-          "away": 6.0,
-          "total": 12.0
-        },
-        "l3": {
-          "pts": 2.0,
-          "max": 2.0,
-          "home": 6.33,
-          "away": 9.0,
-          "homePts": 1.0,
-          "awayPts": 1.0
-        },
-        "refExpHome": 6.2,
-        "refExpAway": 5.2,
-        "refTotal": 11.4,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "AJ Auxerre ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 3.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 7.33 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
-          "SOT+Blocked စုစုပေါင်း 12.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (6.33 / 9.0, +2)"
         ]
       }
     },
