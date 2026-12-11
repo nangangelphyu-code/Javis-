@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "12 Dec 2026, 01:42 AM",
+  "updatedAtMMT": "12 Dec 2026, 03:32 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 566,
-    "pendingCount": 43,
+    "totalGraded": 569,
+    "pendingCount": 40,
     "picksSummary": {
       "hits": 139,
-      "misses": 92,
-      "total": 231,
-      "hitRate": 60.2
+      "misses": 94,
+      "total": 233,
+      "hitRate": 59.7
     },
     "allSummary": {
       "hits": 315,
-      "misses": 251,
-      "total": 566,
-      "hitRate": 55.7
+      "misses": 254,
+      "total": 569,
+      "hitRate": 55.4
     },
     "byTier": {
       "GOLDEN": {
@@ -26,9 +26,9 @@
       },
       "VALUE": {
         "hits": 113,
-        "misses": 80,
-        "total": 193,
-        "hitRate": 58.5
+        "misses": 82,
+        "total": 195,
+        "hitRate": 57.9
       },
       "RISKY": {
         "hits": 116,
@@ -38,16 +38,16 @@
       },
       "NO_BET": {
         "hits": 60,
-        "misses": 58,
-        "total": 118,
-        "hitRate": 50.8
+        "misses": 59,
+        "total": 119,
+        "hitRate": 50.4
       }
     },
     "exactMode": {
       "hits": 139,
-      "misses": 92,
-      "total": 231,
-      "hitRate": 60.2
+      "misses": 94,
+      "total": 233,
+      "hitRate": 59.7
     },
     "fallbackMode": {
       "hits": 0,
@@ -137,14 +137,6 @@
         "hitRate": 60.0
       },
       {
-        "code": "BL2",
-        "name": "2. Bundesliga",
-        "hits": 8,
-        "misses": 6,
-        "total": 14,
-        "hitRate": 57.1
-      },
-      {
         "code": "UEL",
         "name": "Europa League",
         "hits": 4,
@@ -175,6 +167,14 @@
         "misses": 10,
         "total": 21,
         "hitRate": 52.4
+      },
+      {
+        "code": "BL2",
+        "name": "2. Bundesliga",
+        "hits": 8,
+        "misses": 8,
+        "total": 16,
+        "hitRate": 50.0
       },
       {
         "code": "EPL",
@@ -1351,12 +1351,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 0,
+      "actualAwayCorners": 0,
+      "actualTotal": 0,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "12 Dec, 03:32 AM"
     },
     {
       "id": "401885024",
@@ -1378,12 +1379,13 @@
       "targetLine": 9.5,
       "dominanceSide": "AWAY",
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 2,
+      "actualAwayCorners": 6,
+      "actualTotal": 8,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "12 Dec, 03:32 AM"
     },
     {
       "id": "401885025",
@@ -1405,12 +1407,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 3,
+      "actualAwayCorners": 5,
+      "actualTotal": 8,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "12 Dec, 03:32 AM"
     },
     {
       "id": "401888364",
