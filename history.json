@@ -1,10 +1,10 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "11 Dec 2026, 04:16 PM",
+  "updatedAtMMT": "11 Dec 2026, 05:59 PM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 563,
-    "pendingCount": 46,
+    "totalGraded": 564,
+    "pendingCount": 45,
     "picksSummary": {
       "hits": 139,
       "misses": 92,
@@ -12,10 +12,10 @@
       "hitRate": 60.2
     },
     "allSummary": {
-      "hits": 313,
+      "hits": 314,
       "misses": 250,
-      "total": 563,
-      "hitRate": 55.6
+      "total": 564,
+      "hitRate": 55.7
     },
     "byTier": {
       "GOLDEN": {
@@ -31,10 +31,10 @@
         "hitRate": 58.5
       },
       "RISKY": {
-        "hits": 114,
+        "hits": 115,
         "misses": 100,
-        "total": 214,
-        "hitRate": 53.3
+        "total": 215,
+        "hitRate": 53.5
       },
       "NO_BET": {
         "hits": 60,
@@ -1486,12 +1486,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 4,
+      "actualTotal": 11,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "11 Dec, 05:59 PM"
     },
     {
       "id": "401938871",
