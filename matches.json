@@ -1,475 +1,14 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-11T17:21:01.035521+00:00",
-  "updatedAtMMT": "11 Dec 2026, 11:51 PM",
+  "updatedAtUTC": "2026-12-11T19:12:29.276549+00:00",
+  "updatedAtMMT": "12 Dec 2026, 01:42 AM",
   "leagueCount": 28,
-  "matchCount": 43,
+  "matchCount": 40,
   "goldenCount": 5,
-  "valueCount": 17,
+  "valueCount": 15,
   "filteredLowDataCount": 0,
   "matches": [
-    {
-      "id": "401885024",
-      "leagueSlug": "ger.2",
-      "leagueCode": "BL2",
-      "leagueName": "2. Bundesliga",
-      "leagueGroup": "global",
-      "homeId": "10382",
-      "awayId": "269",
-      "home": "1. FC Magdeburg",
-      "away": "1. FC Nürnberg",
-      "kickoffUTC": "2026-12-11T17:30Z",
-      "kickoffMMT": "12 Dec, 12:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.0,
-        "l3_conceded": 6.0,
-        "l3_sot": 6.67,
-        "l3_total_shots": 16.67,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          7,
-          4,
-          1
-        ],
-        "recent_conceded": [
-          6,
-          5,
-          7
-        ],
-        "recent_matches": [
-          {
-            "id": "401885038",
-            "date": "06 Dec",
-            "leagueCode": "BL2",
-            "venue": "A",
-            "opponent": "Wolfsburg",
-            "cornersWon": 7,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401885042",
-            "date": "29 Nov",
-            "leagueCode": "BL2",
-            "venue": "H",
-            "opponent": "Cottbus",
-            "cornersWon": 4,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401885049",
-            "date": "21 Nov",
-            "leagueCode": "BL2",
-            "venue": "A",
-            "opponent": "Bielefeld",
-            "cornersWon": 1,
-            "cornersConceded": 7
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.67,
-        "l3_conceded": 3.67,
-        "l3_sot": 5.0,
-        "l3_total_shots": 18.0,
-        "l3_blocked": 6.33,
-        "recent_corners": [
-          8,
-          5,
-          7
-        ],
-        "recent_conceded": [
-          2,
-          4,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401885033",
-            "date": "05 Dec",
-            "leagueCode": "BL2",
-            "venue": "H",
-            "opponent": "Bochum",
-            "cornersWon": 8,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401885047",
-            "date": "28 Nov",
-            "leagueCode": "BL2",
-            "venue": "A",
-            "opponent": "Heidenheim",
-            "cornersWon": 5,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401885051",
-            "date": "21 Nov",
-            "leagueCode": "BL2",
-            "venue": "H",
-            "opponent": "E Braunschweig",
-            "cornersWon": 7,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 4.5,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 4.0,
-          "away": 6.67,
-          "total": 10.67
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 10.34,
-          "away": 11.33,
-          "total": 21.67
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 6.0,
-          "away": 3.67,
-          "homePts": 1.0,
-          "awayPts": -0.5
-        },
-        "refExpHome": 3.8,
-        "refExpAway": 6.3,
-        "refTotal": 10.1,
-        "dominance": {
-          "side": "AWAY",
-          "team": "1. FC Nürnberg",
-          "teamAvg": 6.67,
-          "oppConceded": 6.0,
-          "gap": 2.7,
-          "expTeam": 6.3,
-          "note": "1. FC Nürnberg တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 6.67 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 6.0 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 10.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 21.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (6.0 / 3.67, +0.5)"
-        ]
-      }
-    },
-    {
-      "id": "401885025",
-      "leagueSlug": "ger.2",
-      "leagueCode": "BL2",
-      "leagueName": "2. Bundesliga",
-      "leagueGroup": "global",
-      "homeId": "2506",
-      "awayId": "130",
-      "home": "Arminia Bielefeld",
-      "away": "Kaiserslautern",
-      "kickoffUTC": "2026-12-11T17:30Z",
-      "kickoffMMT": "12 Dec, 12:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 7.67,
-        "l3_conceded": 2.33,
-        "l3_sot": 3.33,
-        "l3_total_shots": 13.67,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          8,
-          8,
-          7
-        ],
-        "recent_conceded": [
-          1,
-          5,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401885031",
-            "date": "05 Dec",
-            "leagueCode": "BL2",
-            "venue": "H",
-            "opponent": "D Dresden",
-            "cornersWon": 8,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401885040",
-            "date": "29 Nov",
-            "leagueCode": "BL2",
-            "venue": "A",
-            "opponent": "Greuther Furth",
-            "cornersWon": 8,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401885049",
-            "date": "21 Nov",
-            "leagueCode": "BL2",
-            "venue": "H",
-            "opponent": "Magdeburg",
-            "cornersWon": 7,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.33,
-        "l3_conceded": 5.33,
-        "l3_sot": 5.0,
-        "l3_total_shots": 14.33,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          10,
-          6,
-          3
-        ],
-        "recent_conceded": [
-          6,
-          4,
-          6
-        ],
-        "recent_matches": [
-          {
-            "id": "401885034",
-            "date": "05 Dec",
-            "leagueCode": "BL2",
-            "venue": "H",
-            "opponent": "Greuther Furth",
-            "cornersWon": 10,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401932917",
-            "date": "02 Dec",
-            "leagueCode": "DFB",
-            "venue": "H",
-            "opponent": "Freiburg",
-            "cornersWon": 6,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401885043",
-            "date": "28 Nov",
-            "leagueCode": "BL2",
-            "venue": "A",
-            "opponent": "Holstein Kiel",
-            "cornersWon": 3,
-            "cornersConceded": 6
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 5.5,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 7.67,
-          "away": 6.33,
-          "total": 14.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 7.0,
-          "away": 9.0,
-          "total": 16.0
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 2.33,
-          "away": 5.33,
-          "homePts": -0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 6.5,
-        "refExpAway": 4.3,
-        "refTotal": 10.8,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Kaiserslautern ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 5.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 14.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 16.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (2.33 / 5.33, +0.5)"
-        ]
-      }
-    },
-    {
-      "id": "401881726",
-      "leagueSlug": "aut.1",
-      "leagueCode": "AUT",
-      "leagueName": "Austrian Bundesliga",
-      "leagueGroup": "global",
-      "homeId": "21540",
-      "awayId": "6907",
-      "home": "Austria Lustenau",
-      "away": "TSV Hartberg",
-      "kickoffUTC": "2026-12-11T18:30Z",
-      "kickoffMMT": "12 Dec, 01:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 0.0,
-        "l3_conceded": 0.0,
-        "l3_sot": 0.0,
-        "l3_total_shots": 0.0,
-        "l3_blocked": 0.0,
-        "recent_corners": [
-          0,
-          0,
-          0
-        ],
-        "recent_conceded": [
-          0,
-          0,
-          0
-        ],
-        "recent_matches": [
-          {
-            "id": "401881733",
-            "date": "06 Dec",
-            "leagueCode": "AUT",
-            "venue": "A",
-            "opponent": "Wolfsberger",
-            "cornersWon": 0,
-            "cornersConceded": 0
-          },
-          {
-            "id": "401881738",
-            "date": "29 Nov",
-            "leagueCode": "AUT",
-            "venue": "H",
-            "opponent": "Rapid Vienna",
-            "cornersWon": 0,
-            "cornersConceded": 0
-          },
-          {
-            "id": "401881744",
-            "date": "21 Nov",
-            "leagueCode": "AUT",
-            "venue": "A",
-            "opponent": "Swarovski Tirol",
-            "cornersWon": 0,
-            "cornersConceded": 0
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 0.0,
-        "l3_conceded": 0.0,
-        "l3_sot": 0.0,
-        "l3_total_shots": 0.0,
-        "l3_blocked": 0.0,
-        "recent_corners": [
-          0,
-          0,
-          0
-        ],
-        "recent_conceded": [
-          0,
-          0,
-          0
-        ],
-        "recent_matches": [
-          {
-            "id": "401881735",
-            "date": "05 Dec",
-            "leagueCode": "AUT",
-            "venue": "H",
-            "opponent": "Grazer",
-            "cornersWon": 0,
-            "cornersConceded": 0
-          },
-          {
-            "id": "401881741",
-            "date": "29 Nov",
-            "leagueCode": "AUT",
-            "venue": "A",
-            "opponent": "SV Josko Ried",
-            "cornersWon": 0,
-            "cornersConceded": 0
-          },
-          {
-            "id": "401881749",
-            "date": "21 Nov",
-            "leagueCode": "AUT",
-            "venue": "A",
-            "opponent": "LASK Linz",
-            "cornersWon": 0,
-            "cornersConceded": 0
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": -1.0,
-        "maxScore": 7.0,
-        "tier": "NO_BET",
-        "verdict": "NO BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 0.0,
-          "max": 3.0,
-          "home": 0.0,
-          "away": 0.0,
-          "total": 0.0
-        },
-        "l2": {
-          "pts": 0.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 0.0,
-          "away": 0.0,
-          "total": 0.0
-        },
-        "l3": {
-          "pts": -1.0,
-          "max": 2.0,
-          "home": 0.0,
-          "away": 0.0,
-          "homePts": -0.5,
-          "awayPts": -0.5
-        },
-        "refExpHome": 0.0,
-        "refExpAway": 0.0,
-        "refTotal": 0.0,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း -1.0/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 0.0 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
-          "SOT+Blocked စုစုပေါင်း 0.0 ကြိမ်သာရှိ၍ ဂိုးပေါက်ဖိအားနည်းသည် (0)",
-          "Austria Lustenau (0.0) နှင့် TSV Hartberg (0.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (-1)"
-        ]
-      }
-    },
     {
       "id": "401884704",
       "leagueSlug": "ger.1",
@@ -1234,6 +773,157 @@
       }
     },
     {
+      "id": "401880099",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "358",
+      "awayId": "352",
+      "home": "Bolton Wanderers",
+      "away": "Wrexham",
+      "kickoffUTC": "2026-12-11T20:00Z",
+      "kickoffMMT": "12 Dec, 02:30 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.67,
+        "l3_conceded": 7.0,
+        "l3_sot": 6.67,
+        "l3_total_shots": 18.0,
+        "l3_blocked": 2.67,
+        "recent_corners": [
+          3,
+          6,
+          5
+        ],
+        "recent_conceded": [
+          14,
+          4,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401880108",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Swansea",
+            "cornersWon": 3,
+            "cornersConceded": 14
+          },
+          {
+            "id": "401880124",
+            "date": "05 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Blackburn",
+            "cornersWon": 6,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401880136",
+            "date": "28 Nov",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Birmingham",
+            "cornersWon": 5,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 3.67,
+        "l3_conceded": 3.67,
+        "l3_sot": 2.33,
+        "l3_total_shots": 7.33,
+        "l3_blocked": 2.0,
+        "recent_corners": [
+          7,
+          3,
+          1
+        ],
+        "recent_conceded": [
+          3,
+          3,
+          5
+        ],
+        "recent_matches": [
+          {
+            "id": "401880105",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Charlton",
+            "cornersWon": 7,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401880118",
+            "date": "05 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Norwich City",
+            "cornersWon": 3,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401880125",
+            "date": "28 Nov",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Portsmouth",
+            "cornersWon": 1,
+            "cornersConceded": 5
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 2.5,
+        "maxScore": 7.0,
+        "tier": "NO_BET",
+        "verdict": "NO BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 4.67,
+          "away": 3.67,
+          "total": 8.34
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 9.34,
+          "away": 4.33,
+          "total": 13.67
+        },
+        "l3": {
+          "pts": 0.5,
+          "max": 2.0,
+          "home": 7.0,
+          "away": 3.67,
+          "homePts": 1.0,
+          "awayPts": -0.5
+        },
+        "refExpHome": 4.2,
+        "refExpAway": 5.3,
+        "refTotal": 9.5,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 2.5/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 8.34 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 13.67 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (7.0 / 3.67, +0.5)"
+        ]
+      }
+    },
+    {
       "id": "401882773",
       "leagueSlug": "esp.1",
       "leagueCode": "LAL",
@@ -1389,157 +1079,6 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 12.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
           "SOT+Blocked စုစုပေါင်း 23.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "Elche (2.33) နှင့် Sevilla (3.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (-1)"
-        ]
-      }
-    },
-    {
-      "id": "401880099",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "358",
-      "awayId": "352",
-      "home": "Bolton Wanderers",
-      "away": "Wrexham",
-      "kickoffUTC": "2026-12-11T20:00Z",
-      "kickoffMMT": "12 Dec, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 7.0,
-        "l3_sot": 6.67,
-        "l3_total_shots": 18.0,
-        "l3_blocked": 2.67,
-        "recent_corners": [
-          3,
-          6,
-          5
-        ],
-        "recent_conceded": [
-          14,
-          4,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401880108",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Swansea",
-            "cornersWon": 3,
-            "cornersConceded": 14
-          },
-          {
-            "id": "401880124",
-            "date": "05 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Blackburn",
-            "cornersWon": 6,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401880136",
-            "date": "28 Nov",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Birmingham",
-            "cornersWon": 5,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 3.67,
-        "l3_conceded": 3.67,
-        "l3_sot": 2.33,
-        "l3_total_shots": 7.33,
-        "l3_blocked": 2.0,
-        "recent_corners": [
-          7,
-          3,
-          1
-        ],
-        "recent_conceded": [
-          3,
-          3,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401880105",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Charlton",
-            "cornersWon": 7,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401880118",
-            "date": "05 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Norwich City",
-            "cornersWon": 3,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401880125",
-            "date": "28 Nov",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Portsmouth",
-            "cornersWon": 1,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 2.5,
-        "maxScore": 7.0,
-        "tier": "NO_BET",
-        "verdict": "NO BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 4.67,
-          "away": 3.67,
-          "total": 8.34
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 9.34,
-          "away": 4.33,
-          "total": 13.67
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 7.0,
-          "away": 3.67,
-          "homePts": 1.0,
-          "awayPts": -0.5
-        },
-        "refExpHome": 4.2,
-        "refExpAway": 5.3,
-        "refTotal": 9.5,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 2.5/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 8.34 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 13.67 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (7.0 / 3.67, +0.5)"
         ]
       }
     },
@@ -3078,6 +2617,475 @@
       }
     },
     {
+      "id": "401878313",
+      "leagueSlug": "sco.1",
+      "leagueCode": "SCO",
+      "leagueName": "Scottish Premiership",
+      "leagueGroup": "global",
+      "homeId": "264",
+      "awayId": "250",
+      "home": "Dundee United",
+      "away": "St Mirren",
+      "kickoffUTC": "2026-12-12T15:00Z",
+      "kickoffMMT": "12 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 8.0,
+        "l3_conceded": 7.67,
+        "l3_sot": 6.0,
+        "l3_total_shots": 13.0,
+        "l3_blocked": 3.67,
+        "recent_corners": [
+          9,
+          2,
+          13
+        ],
+        "recent_conceded": [
+          9,
+          4,
+          10
+        ],
+        "recent_matches": [
+          {
+            "id": "401878320",
+            "date": "05 Dec",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "Aberdeen",
+            "cornersWon": 9,
+            "cornersConceded": 9
+          },
+          {
+            "id": "401878322",
+            "date": "03 Dec",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "Rangers",
+            "cornersWon": 2,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401878331",
+            "date": "28 Nov",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "St Johnstone",
+            "cornersWon": 13,
+            "cornersConceded": 10
+          }
+        ],
+        "has_spike": true
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 3.0,
+        "l3_conceded": 5.67,
+        "l3_sot": 3.67,
+        "l3_total_shots": 12.33,
+        "l3_blocked": 4.0,
+        "recent_corners": [
+          4,
+          3,
+          2
+        ],
+        "recent_conceded": [
+          5,
+          6,
+          6
+        ],
+        "recent_matches": [
+          {
+            "id": "401878315",
+            "date": "06 Dec",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Hearts",
+            "cornersWon": 4,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401878321",
+            "date": "03 Dec",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "St Johnstone",
+            "cornersWon": 3,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401878327",
+            "date": "28 Nov",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Kilmarnock",
+            "cornersWon": 2,
+            "cornersConceded": 6
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 6.0,
+        "maxScore": 7.0,
+        "tier": "GOLDEN",
+        "verdict": "GOLDEN BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 2.0,
+          "max": 3.0,
+          "home": 8.0,
+          "away": 3.0,
+          "total": 11.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 9.67,
+          "away": 7.67,
+          "total": 17.34
+        },
+        "l3": {
+          "pts": 2.0,
+          "max": 2.0,
+          "home": 7.67,
+          "away": 5.67,
+          "homePts": 1.0,
+          "awayPts": 1.0
+        },
+        "refExpHome": 6.8,
+        "refExpAway": 5.3,
+        "refTotal": 12.1,
+        "dominance": {
+          "side": "HOME",
+          "team": "Dundee United",
+          "teamAvg": 8.0,
+          "oppConceded": 5.67,
+          "gap": 5.0,
+          "expTeam": 6.8,
+          "note": "Dundee United တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 8.0 လုံးအထိ အားသာနေပြီး ပြိုင်ဘက်ကလည်း ပျမ်းမျှ 5.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Home Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+        },
+        "hasSpike": true,
+        "spikeNote": "Dundee United ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.0/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 11.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "SOT+Blocked စုစုပေါင်း 17.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.67 / 5.67, +2)"
+        ]
+      }
+    },
+    {
+      "id": "401878312",
+      "leagueSlug": "sco.1",
+      "leagueCode": "SCO",
+      "leagueName": "Scottish Premiership",
+      "leagueGroup": "global",
+      "homeId": "254",
+      "awayId": "263",
+      "home": "Falkirk",
+      "away": "Aberdeen",
+      "kickoffUTC": "2026-12-12T15:00Z",
+      "kickoffMMT": "12 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 3.67,
+        "l3_conceded": 8.67,
+        "l3_sot": 3.0,
+        "l3_total_shots": 8.0,
+        "l3_blocked": 1.33,
+        "recent_corners": [
+          6,
+          4,
+          1
+        ],
+        "recent_conceded": [
+          6,
+          7,
+          13
+        ],
+        "recent_matches": [
+          {
+            "id": "401878318",
+            "date": "05 Dec",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "Dundee",
+            "cornersWon": 6,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401878325",
+            "date": "03 Dec",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Motherwell",
+            "cornersWon": 4,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401878328",
+            "date": "28 Nov",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "Rangers",
+            "cornersWon": 1,
+            "cornersConceded": 13
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 6.67,
+        "l3_conceded": 8.0,
+        "l3_sot": 4.33,
+        "l3_total_shots": 15.33,
+        "l3_blocked": 6.33,
+        "recent_corners": [
+          9,
+          4,
+          7
+        ],
+        "recent_conceded": [
+          9,
+          9,
+          6
+        ],
+        "recent_matches": [
+          {
+            "id": "401878320",
+            "date": "05 Dec",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Dundee Utd",
+            "cornersWon": 9,
+            "cornersConceded": 9
+          },
+          {
+            "id": "401878324",
+            "date": "03 Dec",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "Hearts",
+            "cornersWon": 4,
+            "cornersConceded": 9
+          },
+          {
+            "id": "401878332",
+            "date": "28 Nov",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Dundee",
+            "cornersWon": 7,
+            "cornersConceded": 6
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 5.0,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 2.0,
+          "max": 3.0,
+          "home": 3.67,
+          "away": 6.67,
+          "total": 10.34
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 4.33,
+          "away": 10.66,
+          "total": 14.99
+        },
+        "l3": {
+          "pts": 2.0,
+          "max": 2.0,
+          "home": 8.67,
+          "away": 8.0,
+          "homePts": 1.0,
+          "awayPts": 1.0
+        },
+        "refExpHome": 5.8,
+        "refExpAway": 7.7,
+        "refTotal": 13.5,
+        "dominance": {
+          "side": "AWAY",
+          "team": "Aberdeen",
+          "teamAvg": 6.67,
+          "oppConceded": 8.67,
+          "gap": 3.0,
+          "expTeam": 7.7,
+          "note": "Aberdeen တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 6.67 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 8.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+        },
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 10.34 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "SOT+Blocked စုစုပေါင်း 14.99 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (8.67 / 8.0, +2)"
+        ]
+      }
+    },
+    {
+      "id": "401878310",
+      "leagueSlug": "sco.1",
+      "leagueCode": "SCO",
+      "leagueName": "Scottish Premiership",
+      "leagueGroup": "global",
+      "homeId": "260",
+      "awayId": "261",
+      "home": "Kilmarnock",
+      "away": "Dundee",
+      "kickoffUTC": "2026-12-12T15:00Z",
+      "kickoffMMT": "12 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 3.33,
+        "l3_conceded": 4.33,
+        "l3_sot": 6.67,
+        "l3_total_shots": 15.33,
+        "l3_blocked": 2.67,
+        "recent_corners": [
+          1,
+          3,
+          6
+        ],
+        "recent_conceded": [
+          5,
+          6,
+          2
+        ],
+        "recent_matches": [
+          {
+            "id": "401878316",
+            "date": "05 Dec",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "Motherwell",
+            "cornersWon": 1,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401878323",
+            "date": "03 Dec",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Hibernian",
+            "cornersWon": 3,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401878327",
+            "date": "28 Nov",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "St Mirren",
+            "cornersWon": 6,
+            "cornersConceded": 2
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 4.33,
+        "l3_conceded": 7.0,
+        "l3_sot": 3.33,
+        "l3_total_shots": 12.0,
+        "l3_blocked": 4.0,
+        "recent_corners": [
+          6,
+          1,
+          6
+        ],
+        "recent_conceded": [
+          6,
+          8,
+          7
+        ],
+        "recent_matches": [
+          {
+            "id": "401878318",
+            "date": "05 Dec",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Falkirk",
+            "cornersWon": 6,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401878326",
+            "date": "03 Dec",
+            "leagueCode": "SCO",
+            "venue": "H",
+            "opponent": "Celtic",
+            "cornersWon": 1,
+            "cornersConceded": 8
+          },
+          {
+            "id": "401878332",
+            "date": "28 Nov",
+            "leagueCode": "SCO",
+            "venue": "A",
+            "opponent": "Aberdeen",
+            "cornersWon": 6,
+            "cornersConceded": 7
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 3.5,
+        "maxScore": 7.0,
+        "tier": "RISKY",
+        "verdict": "RISKY",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 0.0,
+          "max": 3.0,
+          "home": 3.33,
+          "away": 4.33,
+          "total": 7.66
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 9.34,
+          "away": 7.33,
+          "total": 16.67
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 4.33,
+          "away": 7.0,
+          "homePts": 0.5,
+          "awayPts": 1.0
+        },
+        "refExpHome": 5.2,
+        "refExpAway": 4.3,
+        "refTotal": 9.5,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 3.5/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 7.66 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
+          "SOT+Blocked စုစုပေါင်း 16.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.33 / 7.0, +1.5)"
+        ]
+      }
+    },
+    {
       "id": "401880706",
       "leagueSlug": "eng.3",
       "leagueCode": "EFL1",
@@ -4449,475 +4457,6 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 10.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
           "SOT+Blocked စုစုပေါင်း 15.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
           "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (4.33 / 4.33, +1)"
-        ]
-      }
-    },
-    {
-      "id": "401878313",
-      "leagueSlug": "sco.1",
-      "leagueCode": "SCO",
-      "leagueName": "Scottish Premiership",
-      "leagueGroup": "global",
-      "homeId": "264",
-      "awayId": "250",
-      "home": "Dundee United",
-      "away": "St Mirren",
-      "kickoffUTC": "2026-12-12T15:00Z",
-      "kickoffMMT": "12 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 8.0,
-        "l3_conceded": 7.67,
-        "l3_sot": 6.0,
-        "l3_total_shots": 13.0,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          9,
-          2,
-          13
-        ],
-        "recent_conceded": [
-          9,
-          4,
-          10
-        ],
-        "recent_matches": [
-          {
-            "id": "401878320",
-            "date": "05 Dec",
-            "leagueCode": "SCO",
-            "venue": "A",
-            "opponent": "Aberdeen",
-            "cornersWon": 9,
-            "cornersConceded": 9
-          },
-          {
-            "id": "401878322",
-            "date": "03 Dec",
-            "leagueCode": "SCO",
-            "venue": "A",
-            "opponent": "Rangers",
-            "cornersWon": 2,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401878331",
-            "date": "28 Nov",
-            "leagueCode": "SCO",
-            "venue": "H",
-            "opponent": "St Johnstone",
-            "cornersWon": 13,
-            "cornersConceded": 10
-          }
-        ],
-        "has_spike": true
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 3.0,
-        "l3_conceded": 5.67,
-        "l3_sot": 3.67,
-        "l3_total_shots": 12.33,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          4,
-          3,
-          2
-        ],
-        "recent_conceded": [
-          5,
-          6,
-          6
-        ],
-        "recent_matches": [
-          {
-            "id": "401878315",
-            "date": "06 Dec",
-            "leagueCode": "SCO",
-            "venue": "H",
-            "opponent": "Hearts",
-            "cornersWon": 4,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401878321",
-            "date": "03 Dec",
-            "leagueCode": "SCO",
-            "venue": "A",
-            "opponent": "St Johnstone",
-            "cornersWon": 3,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401878327",
-            "date": "28 Nov",
-            "leagueCode": "SCO",
-            "venue": "H",
-            "opponent": "Kilmarnock",
-            "cornersWon": 2,
-            "cornersConceded": 6
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 6.0,
-        "maxScore": 7.0,
-        "tier": "GOLDEN",
-        "verdict": "GOLDEN BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 8.0,
-          "away": 3.0,
-          "total": 11.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 9.67,
-          "away": 7.67,
-          "total": 17.34
-        },
-        "l3": {
-          "pts": 2.0,
-          "max": 2.0,
-          "home": 7.67,
-          "away": 5.67,
-          "homePts": 1.0,
-          "awayPts": 1.0
-        },
-        "refExpHome": 6.8,
-        "refExpAway": 5.3,
-        "refTotal": 12.1,
-        "dominance": {
-          "side": "HOME",
-          "team": "Dundee United",
-          "teamAvg": 8.0,
-          "oppConceded": 5.67,
-          "gap": 5.0,
-          "expTeam": 6.8,
-          "note": "Dundee United တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 8.0 လုံးအထိ အားသာနေပြီး ပြိုင်ဘက်ကလည်း ပျမ်းမျှ 5.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Home Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": true,
-        "spikeNote": "Dundee United ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.0/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 11.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 17.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.67 / 5.67, +2)"
-        ]
-      }
-    },
-    {
-      "id": "401878312",
-      "leagueSlug": "sco.1",
-      "leagueCode": "SCO",
-      "leagueName": "Scottish Premiership",
-      "leagueGroup": "global",
-      "homeId": "254",
-      "awayId": "263",
-      "home": "Falkirk",
-      "away": "Aberdeen",
-      "kickoffUTC": "2026-12-12T15:00Z",
-      "kickoffMMT": "12 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 3.67,
-        "l3_conceded": 8.67,
-        "l3_sot": 3.0,
-        "l3_total_shots": 8.0,
-        "l3_blocked": 1.33,
-        "recent_corners": [
-          6,
-          4,
-          1
-        ],
-        "recent_conceded": [
-          6,
-          7,
-          13
-        ],
-        "recent_matches": [
-          {
-            "id": "401878318",
-            "date": "05 Dec",
-            "leagueCode": "SCO",
-            "venue": "A",
-            "opponent": "Dundee",
-            "cornersWon": 6,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401878325",
-            "date": "03 Dec",
-            "leagueCode": "SCO",
-            "venue": "H",
-            "opponent": "Motherwell",
-            "cornersWon": 4,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401878328",
-            "date": "28 Nov",
-            "leagueCode": "SCO",
-            "venue": "A",
-            "opponent": "Rangers",
-            "cornersWon": 1,
-            "cornersConceded": 13
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.67,
-        "l3_conceded": 8.0,
-        "l3_sot": 4.33,
-        "l3_total_shots": 15.33,
-        "l3_blocked": 6.33,
-        "recent_corners": [
-          9,
-          4,
-          7
-        ],
-        "recent_conceded": [
-          9,
-          9,
-          6
-        ],
-        "recent_matches": [
-          {
-            "id": "401878320",
-            "date": "05 Dec",
-            "leagueCode": "SCO",
-            "venue": "H",
-            "opponent": "Dundee Utd",
-            "cornersWon": 9,
-            "cornersConceded": 9
-          },
-          {
-            "id": "401878324",
-            "date": "03 Dec",
-            "leagueCode": "SCO",
-            "venue": "A",
-            "opponent": "Hearts",
-            "cornersWon": 4,
-            "cornersConceded": 9
-          },
-          {
-            "id": "401878332",
-            "date": "28 Nov",
-            "leagueCode": "SCO",
-            "venue": "H",
-            "opponent": "Dundee",
-            "cornersWon": 7,
-            "cornersConceded": 6
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 5.0,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 3.67,
-          "away": 6.67,
-          "total": 10.34
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 4.33,
-          "away": 10.66,
-          "total": 14.99
-        },
-        "l3": {
-          "pts": 2.0,
-          "max": 2.0,
-          "home": 8.67,
-          "away": 8.0,
-          "homePts": 1.0,
-          "awayPts": 1.0
-        },
-        "refExpHome": 5.8,
-        "refExpAway": 7.7,
-        "refTotal": 13.5,
-        "dominance": {
-          "side": "AWAY",
-          "team": "Aberdeen",
-          "teamAvg": 6.67,
-          "oppConceded": 8.67,
-          "gap": 3.0,
-          "expTeam": 7.7,
-          "note": "Aberdeen တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 6.67 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 8.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 10.34 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 14.99 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (8.67 / 8.0, +2)"
-        ]
-      }
-    },
-    {
-      "id": "401878310",
-      "leagueSlug": "sco.1",
-      "leagueCode": "SCO",
-      "leagueName": "Scottish Premiership",
-      "leagueGroup": "global",
-      "homeId": "260",
-      "awayId": "261",
-      "home": "Kilmarnock",
-      "away": "Dundee",
-      "kickoffUTC": "2026-12-12T15:00Z",
-      "kickoffMMT": "12 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 3.33,
-        "l3_conceded": 4.33,
-        "l3_sot": 6.67,
-        "l3_total_shots": 15.33,
-        "l3_blocked": 2.67,
-        "recent_corners": [
-          1,
-          3,
-          6
-        ],
-        "recent_conceded": [
-          5,
-          6,
-          2
-        ],
-        "recent_matches": [
-          {
-            "id": "401878316",
-            "date": "05 Dec",
-            "leagueCode": "SCO",
-            "venue": "A",
-            "opponent": "Motherwell",
-            "cornersWon": 1,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401878323",
-            "date": "03 Dec",
-            "leagueCode": "SCO",
-            "venue": "H",
-            "opponent": "Hibernian",
-            "cornersWon": 3,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401878327",
-            "date": "28 Nov",
-            "leagueCode": "SCO",
-            "venue": "A",
-            "opponent": "St Mirren",
-            "cornersWon": 6,
-            "cornersConceded": 2
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 4.33,
-        "l3_conceded": 7.0,
-        "l3_sot": 3.33,
-        "l3_total_shots": 12.0,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          6,
-          1,
-          6
-        ],
-        "recent_conceded": [
-          6,
-          8,
-          7
-        ],
-        "recent_matches": [
-          {
-            "id": "401878318",
-            "date": "05 Dec",
-            "leagueCode": "SCO",
-            "venue": "H",
-            "opponent": "Falkirk",
-            "cornersWon": 6,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401878326",
-            "date": "03 Dec",
-            "leagueCode": "SCO",
-            "venue": "H",
-            "opponent": "Celtic",
-            "cornersWon": 1,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401878332",
-            "date": "28 Nov",
-            "leagueCode": "SCO",
-            "venue": "A",
-            "opponent": "Aberdeen",
-            "cornersWon": 6,
-            "cornersConceded": 7
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 3.5,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 0.0,
-          "max": 3.0,
-          "home": 3.33,
-          "away": 4.33,
-          "total": 7.66
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 9.34,
-          "away": 7.33,
-          "total": 16.67
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 4.33,
-          "away": 7.0,
-          "homePts": 0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 5.2,
-        "refExpAway": 4.3,
-        "refTotal": 9.5,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 3.5/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 7.66 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
-          "SOT+Blocked စုစုပေါင်း 16.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.33 / 7.0, +1.5)"
         ]
       }
     },
