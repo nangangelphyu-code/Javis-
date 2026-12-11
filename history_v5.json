@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:47:57Z",
+  "generated_at": "2026-12-11T05:50:16Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -116,6 +116,91 @@
             "ha": "H",
             "opp": "Doncaster",
             "cr": 6,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401938872",
+      "formula_ver": "v4.2",
+      "league": "Liga MX",
+      "league_slug": "mex.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-14T02:07:00Z",
+      "home_team": "Guadalajara",
+      "away_team": "Cruz Azul",
+      "home_id": "219",
+      "away_id": "218",
+      "score": 3.5,
+      "ref_exp": 7.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 3.33,
+        "home_l3_chaos": 7.33,
+        "away_l3_chaos": 10.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.33,
+        "away_l3_conceded": 2.33,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Cruz Azul",
+            "cr": 2,
+            "con": 8
+          },
+          {
+            "date": "07 Dec",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Monterrey",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "04 Dec",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Monterrey",
+            "cr": 5,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Guadalajara",
+            "cr": 8,
+            "con": 2
+          },
+          {
+            "date": "06 Dec",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Toluca",
+            "cr": 1,
+            "con": 2
+          },
+          {
+            "date": "03 Dec",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Toluca",
+            "cr": 1,
             "con": 3
           }
         ]
@@ -1397,6 +1482,771 @@
       }
     },
     {
+      "id": "401880706",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home_team": "Bradford City",
+      "away_team": "AFC Wimbledon",
+      "home_id": "387",
+      "away_id": "3802",
+      "score": 5.0,
+      "ref_exp": 11.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.0,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 7.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.67,
+        "away_l3_conceded": 3.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Nottm Forest U21",
+            "cr": 6,
+            "con": 4
+          },
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Wimborne",
+            "cr": 10,
+            "con": 3
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "MK Dons",
+            "cr": 8,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Notts County",
+            "cr": 3,
+            "con": 4
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Barnsley",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "21 Nov",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Leyton Orient",
+            "cr": 7,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880704",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home_team": "Doncaster Rovers",
+      "away_team": "Bromley",
+      "home_id": "279",
+      "away_id": "3129",
+      "score": 3.5,
+      "ref_exp": 10.5,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 6.66,
+        "away_l3_chaos": 6.34,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 8.0,
+        "away_l3_conceded": 4.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "A",
+            "opp": "Wigan",
+            "cr": 4,
+            "con": 10
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Reading",
+            "cr": 5,
+            "con": 8
+          },
+          {
+            "date": "27 Nov",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Huddersfield",
+            "cr": 5,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Plymouth",
+            "cr": 4,
+            "con": 4
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Burton Albion",
+            "cr": 2,
+            "con": 5
+          },
+          {
+            "date": "25 Nov",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Wycombe",
+            "cr": 6,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880703",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home_team": "Huddersfield Town",
+      "away_team": "Leyton Orient",
+      "home_id": "335",
+      "away_id": "309",
+      "score": 4.5,
+      "ref_exp": 10.5,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 10.0,
+        "away_l3_chaos": 6.34,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.33,
+        "away_l3_conceded": 7.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Newcastle U21",
+            "cr": 3,
+            "con": 4
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Stevenage",
+            "cr": 5,
+            "con": 1
+          },
+          {
+            "date": "27 Nov",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Doncaster",
+            "cr": 6,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Port Vale",
+            "cr": 9,
+            "con": 10
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Peterborough",
+            "cr": 3,
+            "con": 2
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Stockport",
+            "cr": 4,
+            "con": 11
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880068",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home_team": "Luton Town",
+      "away_team": "Wigan Athletic",
+      "home_id": "301",
+      "away_id": "350",
+      "score": 4.0,
+      "ref_exp": 9.2,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.33,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 11.34,
+        "away_l3_chaos": 3.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.33,
+        "away_l3_conceded": 5.67,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "AFC Fylde",
+            "cr": 5,
+            "con": 5
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Blackpool",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Oxford Utd",
+            "cr": 2,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Doncaster",
+            "cr": 10,
+            "con": 4
+          },
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "H",
+            "opp": "Barnsley",
+            "cr": 2,
+            "con": 10
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Burton Albion",
+            "cr": 0,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880067",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home_team": "Mansfield Town",
+      "away_team": "Wycombe Wanderers",
+      "home_id": "304",
+      "away_id": "344",
+      "score": 2.0,
+      "ref_exp": 10.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 5.0,
+        "away_l3_chaos": 4.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.67,
+        "away_l3_conceded": 5.0,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Colchester",
+            "cr": 10,
+            "con": 5
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Stockport",
+            "cr": 4,
+            "con": 2
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Leicester",
+            "cr": 3,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "H",
+            "opp": "MK Dons",
+            "cr": 9,
+            "con": 2
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Barnsley",
+            "cr": 4,
+            "con": 7
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Bradford",
+            "cr": 4,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880066",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home_team": "Milton Keynes Dons",
+      "away_team": "Cambridge United",
+      "home_id": "390",
+      "away_id": "351",
+      "score": 5.5,
+      "ref_exp": 11.6,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 7.0,
+        "away_l3_chaos": 11.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 8.67,
+        "away_l3_conceded": 4.0,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Chelsea U21",
+            "cr": 8,
+            "con": 9
+          },
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Wycombe",
+            "cr": 2,
+            "con": 9
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Bradford",
+            "cr": 7,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Exeter",
+            "cr": 9,
+            "con": 4
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Leicester",
+            "cr": 5,
+            "con": 3
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Peterborough",
+            "cr": 1,
+            "con": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880065",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home_team": "Notts County",
+      "away_team": "Plymouth Argyle",
+      "home_id": "340",
+      "away_id": "307",
+      "score": 5.0,
+      "ref_exp": 11.4,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 9.33,
+        "home_l3_chaos": 6.67,
+        "away_l3_chaos": 12.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.0,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "08 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Guiseley",
+            "cr": 8,
+            "con": 1
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Wimbledon",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "MK Dons",
+            "cr": 5,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Peterborough",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "06 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Crewe",
+            "cr": 17,
+            "con": 5
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Bromley",
+            "cr": 4,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880064",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home_team": "Oxford United",
+      "away_team": "Blackpool",
+      "home_id": "311",
+      "away_id": "346",
+      "score": 3.5,
+      "ref_exp": 9.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.67,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 12.33,
+        "away_l3_chaos": 5.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 6.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Brentford U21",
+            "cr": 5,
+            "con": 3
+          },
+          {
+            "date": "05 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Peterborough",
+            "cr": 3,
+            "con": 2
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Sheffield Wed",
+            "cr": 3,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Salisbury",
+            "cr": 2,
+            "con": 11
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Luton",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Stevenage",
+            "cr": 7,
+            "con": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880063",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "home_team": "Peterborough United",
+      "away_team": "Barnsley",
+      "home_id": "342",
+      "away_id": "397",
+      "score": 4.0,
+      "ref_exp": 9.5,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.0,
+        "away_l3_corners": 7.33,
+        "home_l3_chaos": 6.0,
+        "away_l3_chaos": 9.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.33,
+        "away_l3_conceded": 4.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "A",
+            "opp": "Plymouth",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "05 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Oxford Utd",
+            "cr": 2,
+            "con": 3
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Leyton Orient",
+            "cr": 2,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Wigan",
+            "cr": 10,
+            "con": 2
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Wycombe",
+            "cr": 7,
+            "con": 4
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Wimbledon",
+            "cr": 5,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
       "id": "401899496",
       "formula_ver": "v4.2",
       "league": "Serie B",
@@ -1646,6 +2496,176 @@
             "ha": "H",
             "opp": "Virtus Entella",
             "cr": 7,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880705",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T12:30:00Z",
+      "home_team": "Burton Albion",
+      "away_team": "Reading",
+      "home_id": "2567",
+      "away_id": "338",
+      "score": 2.0,
+      "ref_exp": 8.1,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.67,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 5.67,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.33,
+        "away_l3_conceded": 5.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Shrewsbury",
+            "cr": 3,
+            "con": 5
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Wigan",
+            "cr": 3,
+            "con": 0
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Bromley",
+            "cr": 5,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "H",
+            "opp": "Stockport",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Doncaster",
+            "cr": 8,
+            "con": 5
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Sheffield Wed",
+            "cr": 3,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880062",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T12:30:00Z",
+      "home_team": "Stevenage",
+      "away_team": "Stockport County",
+      "home_id": "285",
+      "away_id": "400",
+      "score": 4.5,
+      "ref_exp": 9.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 7.66,
+        "away_l3_chaos": 6.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.33,
+        "away_l3_conceded": 4.33,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Gillingham",
+            "cr": 9,
+            "con": 4
+          },
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Exeter",
+            "cr": 4,
+            "con": 7
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Huddersfield",
+            "cr": 1,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Port Vale",
+            "cr": 8,
+            "con": 4
+          },
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Reading",
+            "cr": 6,
+            "con": 5
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Mansfield",
+            "cr": 2,
             "con": 4
           }
         ]
@@ -2939,10 +3959,10 @@
       "away_id": "219",
       "score": 3.0,
       "ref_exp": 7.8,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 8,
+      "actual_away_corners": 2,
+      "actual_corners": 10,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
