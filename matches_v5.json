@@ -1,82 +1,7 @@
 {
-  "generated_at": "2026-12-11T01:47:48Z",
+  "generated_at": "2026-12-11T03:47:57Z",
   "engine_version": "5.0-v42sync",
   "matches": [
-    {
-      "id": "401938871",
-      "league": "Liga MX",
-      "league_slug": "mex.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-11T02:00:00Z",
-      "home_team": "Cruz Azul",
-      "away_team": "Guadalajara",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 3.33,
-        "away_l3_corners": 5.0,
-        "home_l3_chaos": 9.0,
-        "away_l3_chaos": 8.67,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 2.67,
-        "away_l3_conceded": 4.67,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "06 Dec",
-            "comp": "LMX",
-            "ha": "H",
-            "opp": "Toluca",
-            "cr": 1,
-            "con": 2
-          },
-          {
-            "date": "03 Dec",
-            "comp": "LMX",
-            "ha": "A",
-            "opp": "Toluca",
-            "cr": 1,
-            "con": 3
-          },
-          {
-            "date": "30 Nov",
-            "comp": "LMX",
-            "ha": "H",
-            "opp": "León",
-            "cr": 8,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "07 Dec",
-            "comp": "LMX",
-            "ha": "H",
-            "opp": "Monterrey",
-            "cr": 7,
-            "con": 2
-          },
-          {
-            "date": "04 Dec",
-            "comp": "LMX",
-            "ha": "A",
-            "opp": "Monterrey",
-            "cr": 5,
-            "con": 6
-          },
-          {
-            "date": "30 Nov",
-            "comp": "LMX",
-            "ha": "H",
-            "opp": "Pachuca",
-            "cr": 3,
-            "con": 6
-          }
-        ]
-      }
-    },
     {
       "id": "401892128",
       "league": "A-League",
@@ -678,81 +603,6 @@
       }
     },
     {
-      "id": "401876375",
-      "league": "Ligue 1",
-      "league_slug": "fra.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-11T19:45:00Z",
-      "home_team": "AJ Auxerre",
-      "away_team": "Toulouse",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 3.33,
-        "away_l3_corners": 4.0,
-        "home_l3_chaos": 6.0,
-        "away_l3_chaos": 6.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 6.33,
-        "away_l3_conceded": 9.0,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "05 Dec",
-            "comp": "LG1",
-            "ha": "A",
-            "opp": "Lille",
-            "cr": 3,
-            "con": 9
-          },
-          {
-            "date": "29 Nov",
-            "comp": "LG1",
-            "ha": "H",
-            "opp": "Marseille",
-            "cr": 7,
-            "con": 7
-          },
-          {
-            "date": "22 Nov",
-            "comp": "LG1",
-            "ha": "A",
-            "opp": "Monaco",
-            "cr": 0,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "05 Dec",
-            "comp": "LG1",
-            "ha": "H",
-            "opp": "PSG",
-            "cr": 5,
-            "con": 8
-          },
-          {
-            "date": "29 Nov",
-            "comp": "LG1",
-            "ha": "H",
-            "opp": "Rennes",
-            "cr": 2,
-            "con": 10
-          },
-          {
-            "date": "22 Nov",
-            "comp": "LG1",
-            "ha": "A",
-            "opp": "Lens",
-            "cr": 5,
-            "con": 9
-          }
-        ]
-      }
-    },
-    {
       "id": "401874775",
       "league": "Serie A",
       "league_slug": "ita.1",
@@ -823,6 +673,81 @@
             "opp": "Milan",
             "cr": 9,
             "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401876375",
+      "league": "Ligue 1",
+      "league_slug": "fra.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-11T19:45:00Z",
+      "home_team": "AJ Auxerre",
+      "away_team": "Toulouse",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.33,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 6.0,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.33,
+        "away_l3_conceded": 9.0,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "LG1",
+            "ha": "A",
+            "opp": "Lille",
+            "cr": 3,
+            "con": 9
+          },
+          {
+            "date": "29 Nov",
+            "comp": "LG1",
+            "ha": "H",
+            "opp": "Marseille",
+            "cr": 7,
+            "con": 7
+          },
+          {
+            "date": "22 Nov",
+            "comp": "LG1",
+            "ha": "A",
+            "opp": "Monaco",
+            "cr": 0,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "LG1",
+            "ha": "H",
+            "opp": "PSG",
+            "cr": 5,
+            "con": 8
+          },
+          {
+            "date": "29 Nov",
+            "comp": "LG1",
+            "ha": "H",
+            "opp": "Rennes",
+            "cr": 2,
+            "con": 10
+          },
+          {
+            "date": "22 Nov",
+            "comp": "LG1",
+            "ha": "A",
+            "opp": "Lens",
+            "cr": 5,
+            "con": 9
           }
         ]
       }
