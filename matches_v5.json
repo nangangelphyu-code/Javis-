@@ -1,78 +1,153 @@
 {
-  "generated_at": "2026-12-12T03:35:23Z",
+  "generated_at": "2026-12-12T05:39:06Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
-      "id": "401892126",
+      "id": "401892125",
       "league": "A-League",
       "league_slug": "aus.1",
       "comp_type": "club",
-      "kickoff_utc": "2026-12-12T04:00:00Z",
-      "home_team": "Auckland FC",
-      "away_team": "Sydney FC",
+      "kickoff_utc": "2026-12-12T06:00:00Z",
+      "home_team": "Central Coast Mariners FC",
+      "away_team": "Brisbane Roar FC",
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 5.33,
-        "away_l3_corners": 5.33,
-        "home_l3_chaos": 10.0,
-        "away_l3_chaos": 7.67,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 6.0,
+        "home_l3_chaos": 7.0,
+        "away_l3_chaos": 8.33,
         "chaos_mode": "exact",
-        "home_l3_conceded": 2.33,
-        "away_l3_conceded": 3.67,
+        "home_l3_conceded": 4.67,
+        "away_l3_conceded": 4.33,
         "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
+        "away_spike": true,
+        "spike_flag": true,
         "home_audit": [
           {
             "date": "28 Nov",
             "comp": "ALE",
-            "ha": "A",
-            "opp": "CC Mariners",
+            "ha": "H",
+            "opp": "Auckland",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "Perth Glory",
             "cr": 3,
-            "con": 4
-          },
-          {
-            "date": "21 Nov",
-            "comp": "ALE",
-            "ha": "H",
-            "opp": "Melbourne V",
-            "cr": 6,
-            "con": 0
-          },
-          {
-            "date": "07 Nov",
-            "comp": "ALE",
-            "ha": "H",
-            "opp": "Wellington",
-            "cr": 7,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "06 Dec",
-            "comp": "ALE",
-            "ha": "H",
-            "opp": "Melbourne V",
-            "cr": 5,
-            "con": 1
-          },
-          {
-            "date": "21 Nov",
-            "comp": "ALE",
-            "ha": "A",
-            "opp": "Brisbane",
-            "cr": 7,
-            "con": 3
+            "con": 7
           },
           {
             "date": "06 Nov",
             "comp": "ALE",
+            "ha": "A",
+            "opp": "Sydney FC",
+            "cr": 7,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "21 Nov",
+            "comp": "ALE",
             "ha": "H",
-            "opp": "CC Mariners",
-            "cr": 4,
+            "opp": "Sydney FC",
+            "cr": 3,
             "con": 7
+          },
+          {
+            "date": "08 Nov",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Macarthur",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "30 Oct",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "Auckland",
+            "cr": 12,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401892124",
+      "league": "A-League",
+      "league_slug": "aus.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-12T08:40:00Z",
+      "home_team": "Melbourne Victory",
+      "away_team": "Newcastle Jets",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 4.33,
+        "home_l3_chaos": 10.0,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.67,
+        "away_l3_conceded": 6.0,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Sydney FC",
+            "cr": 1,
+            "con": 5
+          },
+          {
+            "date": "02 Dec",
+            "comp": "AFC CHAMPIONS LEAGUE TWO",
+            "ha": "A",
+            "opp": "FC Seoul",
+            "cr": 9,
+            "con": 3
+          },
+          {
+            "date": "25 Nov",
+            "comp": "AFC CHAMPIONS LEAGUE TWO",
+            "ha": "H",
+            "opp": "The Cong-Viettel",
+            "cr": 5,
+            "con": 0
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "01 Dec",
+            "comp": "AFC CHAMPIONS LEAGUE ELITE",
+            "ha": "A",
+            "opp": "Vissel Kobe",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "24 Nov",
+            "comp": "AFC CHAMPIONS LEAGUE ELITE",
+            "ha": "H",
+            "opp": "Kashiwa",
+            "cr": 2,
+            "con": 7
+          },
+          {
+            "date": "07 Nov",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Perth Glory",
+            "cr": 6,
+            "con": 5
           }
         ]
       }
