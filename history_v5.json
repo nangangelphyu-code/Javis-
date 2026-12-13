@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:05:17Z",
+  "generated_at": "2026-12-13T09:54:21Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -462,6 +462,91 @@
       }
     },
     {
+      "id": "401885369",
+      "formula_ver": "v4.2",
+      "league": "Primeira Liga",
+      "league_slug": "por.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T20:30:00Z",
+      "home_team": "FC Porto",
+      "away_team": "Estrela",
+      "home_id": "437",
+      "away_id": "21610",
+      "score": 3.0,
+      "ref_exp": 10.7,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 1.67,
+        "home_l3_chaos": 9.67,
+        "away_l3_chaos": 2.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 8.33,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "UCL",
+            "ha": "A",
+            "opp": "Liverpool",
+            "cr": 3,
+            "con": 8
+          },
+          {
+            "date": "06 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Santa Clara",
+            "cr": 12,
+            "con": 5
+          },
+          {
+            "date": "30 Nov",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Sporting",
+            "cr": 2,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Gil Vicente",
+            "cr": 1,
+            "con": 7
+          },
+          {
+            "date": "29 Nov",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Vitória ",
+            "cr": 3,
+            "con": 8
+          },
+          {
+            "date": "09 Nov",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Benfica",
+            "cr": 1,
+            "con": 10
+          }
+        ]
+      }
+    },
+    {
       "id": "401882769",
       "formula_ver": "v4.2",
       "league": "La Liga",
@@ -542,6 +627,91 @@
             "opp": "Valencia",
             "cr": 5,
             "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401883087",
+      "formula_ver": "v4.2",
+      "league": "La Liga 2",
+      "league_slug": "esp.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T20:00:00Z",
+      "home_team": "Real Valladolid",
+      "away_team": "Tenerife",
+      "home_id": "95",
+      "away_id": "245",
+      "score": 2.0,
+      "ref_exp": 8.3,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 6.0,
+        "away_l3_chaos": 4.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 3.33,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "07 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Girona",
+            "cr": 10,
+            "con": 8
+          },
+          {
+            "date": "03 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Zamora CF",
+            "cr": 0,
+            "con": 0
+          },
+          {
+            "date": "29 Nov",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Real Sociedad II",
+            "cr": 7,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Granada",
+            "cr": 6,
+            "con": 5
+          },
+          {
+            "date": "06 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Eldense",
+            "cr": 5,
+            "con": 5
+          },
+          {
+            "date": "03 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Eldense",
+            "cr": 0,
+            "con": 0
           }
         ]
       }
@@ -632,6 +802,91 @@
       }
     },
     {
+      "id": "401875028",
+      "formula_ver": "v4.2",
+      "league": "Serie A",
+      "league_slug": "ita.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T19:45:00Z",
+      "home_team": "Napoli",
+      "away_team": "AC Milan",
+      "home_id": "114",
+      "away_id": "103",
+      "score": 4.0,
+      "ref_exp": 10.3,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.67,
+        "away_l3_corners": 6.67,
+        "home_l3_chaos": 11.66,
+        "away_l3_chaos": 8.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.33,
+        "away_l3_conceded": 2.0,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "Club Brugge",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "06 Dec",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Lecce",
+            "cr": 12,
+            "con": 3
+          },
+          {
+            "date": "29 Nov",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Sassuolo",
+            "cr": 10,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "UEL",
+            "ha": "H",
+            "opp": "Sunderland",
+            "cr": 2,
+            "con": 4
+          },
+          {
+            "date": "07 Dec",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Parma",
+            "cr": 11,
+            "con": 0
+          },
+          {
+            "date": "01 Dec",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Cagliari",
+            "cr": 7,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
       "id": "401875520",
       "formula_ver": "v4.2",
       "league": "Eredivisie",
@@ -712,6 +967,91 @@
             "opp": "Sparta",
             "cr": 4,
             "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879207",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T19:00:00Z",
+      "home_team": "Crystal Palace",
+      "away_team": "Manchester United",
+      "home_id": "384",
+      "away_id": "360",
+      "score": 2.5,
+      "ref_exp": 8.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 1.0,
+        "away_l3_corners": 3.0,
+        "home_l3_chaos": 5.67,
+        "away_l3_chaos": 9.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 9.0,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "UEL",
+            "ha": "A",
+            "opp": "Jagiellonia ",
+            "cr": 2,
+            "con": 3
+          },
+          {
+            "date": "05 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Aston Villa",
+            "cr": 0,
+            "con": 12
+          },
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Chelsea",
+            "cr": 1,
+            "con": 12
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "RB Leipzig",
+            "cr": 2,
+            "con": 5
+          },
+          {
+            "date": "05 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Coventry",
+            "cr": 4,
+            "con": 5
+          },
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Newcastle",
+            "cr": 3,
+            "con": 4
           }
         ]
       }
@@ -802,6 +1142,91 @@
       }
     },
     {
+      "id": "401884702",
+      "formula_ver": "v4.2",
+      "league": "Bundesliga",
+      "league_slug": "ger.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T18:30:00Z",
+      "home_team": "Werder Bremen",
+      "away_team": "Bayer Leverkusen",
+      "home_id": "137",
+      "away_id": "131",
+      "score": 7.0,
+      "ref_exp": 14.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.0,
+        "away_l3_corners": 12.33,
+        "home_l3_chaos": 9.33,
+        "away_l3_chaos": 11.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 8.67,
+        "away_l3_conceded": 5.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "BUN",
+            "ha": "A",
+            "opp": "Frankfurt",
+            "cr": 1,
+            "con": 14
+          },
+          {
+            "date": "28 Nov",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Gladbach",
+            "cr": 7,
+            "con": 4
+          },
+          {
+            "date": "22 Nov",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Hamburg",
+            "cr": 1,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "UEL",
+            "ha": "H",
+            "opp": "Besiktas",
+            "cr": 12,
+            "con": 5
+          },
+          {
+            "date": "05 Dec",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Gladbach",
+            "cr": 14,
+            "con": 2
+          },
+          {
+            "date": "02 Dec",
+            "comp": "DFB",
+            "ha": "H",
+            "opp": "RB Leipzig",
+            "cr": 11,
+            "con": 10
+          }
+        ]
+      }
+    },
+    {
       "id": "401878917",
       "formula_ver": "v4.2",
       "league": "Belgian Pro League",
@@ -882,6 +1307,91 @@
             "opp": "Hajduk Split",
             "cr": 2,
             "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401885367",
+      "formula_ver": "v4.2",
+      "league": "Primeira Liga",
+      "league_slug": "por.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T18:00:00Z",
+      "home_team": "Vitória de Guimaraes",
+      "away_team": "Alverca",
+      "home_id": "5309",
+      "away_id": "21613",
+      "score": 5.5,
+      "ref_exp": 10.2,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.33,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 7.33,
+        "away_l3_chaos": 8.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.33,
+        "away_l3_conceded": 5.67,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "07 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Estoril",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "29 Nov",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Estrela",
+            "cr": 8,
+            "con": 3
+          },
+          {
+            "date": "09 Nov",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "FC Porto",
+            "cr": 4,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "08 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Moreirense",
+            "cr": 0,
+            "con": 4
+          },
+          {
+            "date": "29 Nov",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Académico",
+            "cr": 3,
+            "con": 11
+          },
+          {
+            "date": "08 Nov",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Casa Pia",
+            "cr": 9,
+            "con": 2
           }
         ]
       }
@@ -1051,6 +1561,431 @@
             "ha": "H",
             "opp": "Lech Poznan",
             "cr": 9,
+            "con": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "401883092",
+      "formula_ver": "v4.2",
+      "league": "La Liga 2",
+      "league_slug": "esp.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T17:30:00Z",
+      "home_team": "Córdoba",
+      "away_team": "Castellón",
+      "home_id": "8447",
+      "away_id": "4438",
+      "score": 2.0,
+      "ref_exp": 6.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 3.0,
+        "home_l3_chaos": 11.33,
+        "away_l3_chaos": 5.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.0,
+        "away_l3_conceded": 2.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "08 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Las Palmas",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "30 Nov",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Cádiz",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "22 Nov",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Real Oviedo",
+            "cr": 7,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Eibar",
+            "cr": 4,
+            "con": 2
+          },
+          {
+            "date": "06 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Almería",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "03 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Leonesa",
+            "cr": 0,
+            "con": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "401883088",
+      "formula_ver": "v4.2",
+      "league": "La Liga 2",
+      "league_slug": "esp.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T17:30:00Z",
+      "home_team": "Mallorca",
+      "away_team": "Burgos",
+      "home_id": "84",
+      "away_id": "12597",
+      "score": 0.0,
+      "ref_exp": 6.6,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.67,
+        "away_l3_corners": 4.33,
+        "home_l3_chaos": 2.34,
+        "away_l3_chaos": 6.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.33,
+        "away_l3_conceded": 3.0,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "FC Andorra",
+            "cr": 4,
+            "con": 5
+          },
+          {
+            "date": "06 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Celta Fortuna",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "03 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Rayo Majadahonda",
+            "cr": 0,
+            "con": 0
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "07 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Cádiz",
+            "cr": 7,
+            "con": 3
+          },
+          {
+            "date": "04 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Real Zaragoza",
+            "cr": 0,
+            "con": 0
+          },
+          {
+            "date": "29 Nov",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Eibar",
+            "cr": 6,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401874761",
+      "formula_ver": "v4.2",
+      "league": "Serie A",
+      "league_slug": "ita.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T17:00:00Z",
+      "home_team": "Parma",
+      "away_team": "Fiorentina",
+      "home_id": "115",
+      "away_id": "109",
+      "score": 3.5,
+      "ref_exp": 10.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 2.67,
+        "away_l3_corners": 6.33,
+        "home_l3_chaos": 6.66,
+        "away_l3_chaos": 10.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 9.67,
+        "away_l3_conceded": 3.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "07 Dec",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Milan",
+            "cr": 0,
+            "con": 11
+          },
+          {
+            "date": "28 Nov",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Frosinone",
+            "cr": 5,
+            "con": 10
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "AS Roma",
+            "cr": 3,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "08 Dec",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Cagliari",
+            "cr": 8,
+            "con": 3
+          },
+          {
+            "date": "29 Nov",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Udinese",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "24 Nov",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Monza",
+            "cr": 7,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879208",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T16:30:00Z",
+      "home_team": "Coventry City",
+      "away_team": "Aston Villa",
+      "home_id": "388",
+      "away_id": "362",
+      "score": 5.5,
+      "ref_exp": 11.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.0,
+        "away_l3_corners": 9.33,
+        "home_l3_chaos": 9.34,
+        "away_l3_chaos": 12.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.67,
+        "away_l3_conceded": 3.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Man Utd",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Ipswich",
+            "cr": 4,
+            "con": 7
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Leeds",
+            "cr": 3,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "PSG",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "05 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "C Palace",
+            "cr": 12,
+            "con": 0
+          },
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Everton",
+            "cr": 9,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401884707",
+      "formula_ver": "v4.2",
+      "league": "Bundesliga",
+      "league_slug": "ger.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T16:30:00Z",
+      "home_team": "TSG Hoffenheim",
+      "away_team": "Bayern Munich",
+      "home_id": "7911",
+      "away_id": "132",
+      "score": 4.0,
+      "ref_exp": 9.9,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.67,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 11.0,
+        "away_l3_chaos": 9.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.0,
+        "away_l3_conceded": 2.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "UEL",
+            "ha": "A",
+            "opp": "Anderlecht",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "05 Dec",
+            "comp": "BUN",
+            "ha": "A",
+            "opp": "Freiburg",
+            "cr": 5,
+            "con": 3
+          },
+          {
+            "date": "29 Nov",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Augsburg",
+            "cr": 8,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Paderborn",
+            "cr": 7,
+            "con": 4
+          },
+          {
+            "date": "28 Nov",
+            "comp": "BUN",
+            "ha": "A",
+            "opp": "Hamburg",
+            "cr": 4,
+            "con": 4
+          },
+          {
+            "date": "21 Nov",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Cologne",
+            "cr": 5,
             "con": 0
           }
         ]
@@ -1312,6 +2247,91 @@
       }
     },
     {
+      "id": "401888223",
+      "formula_ver": "v4.2",
+      "league": "Turkish Super Lig",
+      "league_slug": "tur.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T16:00:00Z",
+      "home_team": "Fenerbahce",
+      "away_team": "Trabzonspor",
+      "home_id": "436",
+      "away_id": "997",
+      "score": 5.5,
+      "ref_exp": 11.2,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.67,
+        "away_l3_corners": 6.0,
+        "home_l3_chaos": 18.0,
+        "away_l3_chaos": 10.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.33,
+        "away_l3_conceded": 5.33,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "UCL",
+            "ha": "A",
+            "opp": "LASK Linz",
+            "cr": 6,
+            "con": 2
+          },
+          {
+            "date": "05 Dec",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Istanbul BB",
+            "cr": 9,
+            "con": 5
+          },
+          {
+            "date": "29 Nov",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Erzurum",
+            "cr": 11,
+            "con": 0
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "UECL",
+            "ha": "H",
+            "opp": "Jablonec",
+            "cr": 10,
+            "con": 3
+          },
+          {
+            "date": "06 Dec",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Çorum FK",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "30 Nov",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Goztepe",
+            "cr": 5,
+            "con": 10
+          }
+        ]
+      }
+    },
+    {
       "id": "401875519",
       "formula_ver": "v4.2",
       "league": "Eredivisie",
@@ -1392,6 +2412,176 @@
             "opp": "FC Twente",
             "cr": 4,
             "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401885374",
+      "formula_ver": "v4.2",
+      "league": "Primeira Liga",
+      "league_slug": "por.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T15:30:00Z",
+      "home_team": "Casa Pia",
+      "away_team": "C.D. Nacional",
+      "home_id": "21581",
+      "away_id": "3472",
+      "score": 3.0,
+      "ref_exp": 9.2,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 2.67,
+        "away_l3_corners": 3.0,
+        "home_l3_chaos": 6.67,
+        "away_l3_chaos": 7.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.0,
+        "away_l3_conceded": 5.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Rio Ave",
+            "cr": 4,
+            "con": 0
+          },
+          {
+            "date": "01 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Braga",
+            "cr": 2,
+            "con": 12
+          },
+          {
+            "date": "08 Nov",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Alverca",
+            "cr": 2,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Benfica",
+            "cr": 2,
+            "con": 4
+          },
+          {
+            "date": "28 Nov",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Maritimo",
+            "cr": 1,
+            "con": 9
+          },
+          {
+            "date": "08 Nov",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Académico",
+            "cr": 6,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401885370",
+      "formula_ver": "v4.2",
+      "league": "Primeira Liga",
+      "league_slug": "por.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T15:30:00Z",
+      "home_team": "Moreirense",
+      "away_team": "FC Famalicao",
+      "home_id": "3696",
+      "away_id": "12698",
+      "score": 4.0,
+      "ref_exp": 9.5,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 7.0,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.67,
+        "away_l3_conceded": 4.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "08 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Alverca",
+            "cr": 4,
+            "con": 0
+          },
+          {
+            "date": "28 Nov",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Santa Clara",
+            "cr": 6,
+            "con": 6
+          },
+          {
+            "date": "08 Nov",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Sporting",
+            "cr": 4,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "07 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Académico",
+            "cr": 4,
+            "con": 2
+          },
+          {
+            "date": "01 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Benfica",
+            "cr": 3,
+            "con": 9
+          },
+          {
+            "date": "07 Nov",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Arouca",
+            "cr": 9,
+            "con": 2
           }
         ]
       }
@@ -1482,6 +2672,91 @@
       }
     },
     {
+      "id": "401883090",
+      "formula_ver": "v4.2",
+      "league": "La Liga 2",
+      "league_slug": "esp.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T15:15:00Z",
+      "home_team": "Granada",
+      "away_team": "Girona",
+      "home_id": "3747",
+      "away_id": "9812",
+      "score": 1.5,
+      "ref_exp": 8.5,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 2.33,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 5.0,
+        "away_l3_chaos": 4.34,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.0,
+        "away_l3_conceded": 6.0,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Tenerife",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "07 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Gijón",
+            "cr": 2,
+            "con": 9
+          },
+          {
+            "date": "03 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Almería",
+            "cr": 0,
+            "con": 0
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "07 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Valladolid",
+            "cr": 8,
+            "con": 10
+          },
+          {
+            "date": "02 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Huesca",
+            "cr": 0,
+            "con": 0
+          },
+          {
+            "date": "28 Nov",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Eldense",
+            "cr": 3,
+            "con": 8
+          }
+        ]
+      }
+    },
+    {
       "id": "401878918",
       "formula_ver": "v4.2",
       "league": "Belgian Pro League",
@@ -1561,6 +2836,176 @@
             "ha": "H",
             "opp": "Royal Charleroi",
             "cr": 1,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878311",
+      "formula_ver": "v4.2",
+      "league": "Scottish Premiership",
+      "league_slug": "sco.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T15:00:00Z",
+      "home_team": "Heart of Midlothian",
+      "away_team": "Motherwell",
+      "home_id": "262",
+      "away_id": "266",
+      "score": 4.0,
+      "ref_exp": 9.4,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 7.0,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 16.34,
+        "away_l3_chaos": 8.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.67,
+        "away_l3_conceded": 2.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "UECL",
+            "ha": "H",
+            "opp": "Borac",
+            "cr": 7,
+            "con": 3
+          },
+          {
+            "date": "06 Dec",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "St Mirren",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "03 Dec",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Aberdeen",
+            "cr": 9,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Kilmarnock",
+            "cr": 5,
+            "con": 1
+          },
+          {
+            "date": "03 Dec",
+            "comp": "SCO",
+            "ha": "A",
+            "opp": "Falkirk",
+            "cr": 7,
+            "con": 4
+          },
+          {
+            "date": "29 Nov",
+            "comp": "SCO",
+            "ha": "H",
+            "opp": "Hibernian",
+            "cr": 5,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401884706",
+      "formula_ver": "v4.2",
+      "league": "Bundesliga",
+      "league_slug": "ger.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T14:30:00Z",
+      "home_team": "Mainz",
+      "away_team": "SC Freiburg",
+      "home_id": "2950",
+      "away_id": "126",
+      "score": 3.5,
+      "ref_exp": 8.7,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.0,
+        "away_l3_corners": 2.67,
+        "home_l3_chaos": 8.67,
+        "away_l3_chaos": 8.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 5.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "BUN",
+            "ha": "A",
+            "opp": "RB Leipzig",
+            "cr": 6,
+            "con": 7
+          },
+          {
+            "date": "28 Nov",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Union Berlin",
+            "cr": 6,
+            "con": 4
+          },
+          {
+            "date": "22 Nov",
+            "comp": "BUN",
+            "ha": "A",
+            "opp": "Augsburg",
+            "cr": 0,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "UECL",
+            "ha": "H",
+            "opp": "Panathinaikos",
+            "cr": 1,
+            "con": 4
+          },
+          {
+            "date": "05 Dec",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Hoffenheim",
+            "cr": 3,
+            "con": 5
+          },
+          {
+            "date": "02 Dec",
+            "comp": "DFB",
+            "ha": "A",
+            "opp": "Kaiserslautern",
+            "cr": 4,
             "con": 6
           }
         ]
@@ -1902,6 +3347,431 @@
             "opp": "Pisa",
             "cr": 3,
             "con": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878746",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
+      "home_team": "Arsenal",
+      "away_team": "AFC Bournemouth",
+      "home_id": "359",
+      "away_id": "349",
+      "score": 4.0,
+      "ref_exp": 10.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 8.0,
+        "home_l3_chaos": 8.66,
+        "away_l3_chaos": 10.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.33,
+        "away_l3_conceded": 3.67,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "Real Madrid",
+            "cr": 9,
+            "con": 4
+          },
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Spurs",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Brentford",
+            "cr": 3,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "UEL",
+            "ha": "H",
+            "opp": "Viktoria Plzen",
+            "cr": 10,
+            "con": 2
+          },
+          {
+            "date": "05 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Hull",
+            "cr": 13,
+            "con": 2
+          },
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Brighton",
+            "cr": 1,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878745",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
+      "home_team": "Brighton & Hove Albion",
+      "away_team": "Everton",
+      "home_id": "331",
+      "away_id": "368",
+      "score": 5.5,
+      "ref_exp": 11.5,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.33,
+        "away_l3_corners": 7.33,
+        "home_l3_chaos": 9.67,
+        "away_l3_chaos": 10.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.67,
+        "away_l3_conceded": 7.67,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "UECL",
+            "ha": "H",
+            "opp": "Monaco",
+            "cr": 5,
+            "con": 2
+          },
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Nottm Forest",
+            "cr": 4,
+            "con": 5
+          },
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Bournemouth",
+            "cr": 7,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Fulham",
+            "cr": 11,
+            "con": 5
+          },
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Aston Villa",
+            "cr": 6,
+            "con": 9
+          },
+          {
+            "date": "29 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Liverpool",
+            "cr": 5,
+            "con": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878741",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
+      "home_team": "Sunderland",
+      "away_team": "Nottingham Forest",
+      "home_id": "366",
+      "away_id": "393",
+      "score": 2.5,
+      "ref_exp": 9.3,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 2.0,
+        "away_l3_corners": 2.67,
+        "home_l3_chaos": 4.0,
+        "away_l3_chaos": 7.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 9.33,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "UEL",
+            "ha": "A",
+            "opp": "Milan",
+            "cr": 4,
+            "con": 2
+          },
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Newcastle",
+            "cr": 0,
+            "con": 16
+          },
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Liverpool",
+            "cr": 2,
+            "con": 10
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Brighton",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Hull",
+            "cr": 2,
+            "con": 8
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Chelsea",
+            "cr": 1,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401874766",
+      "formula_ver": "v4.2",
+      "league": "Serie A",
+      "league_slug": "ita.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
+      "home_team": "Internazionale",
+      "away_team": "Torino",
+      "home_id": "110",
+      "away_id": "239",
+      "score": 4.5,
+      "ref_exp": 10.3,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.0,
+        "away_l3_corners": 3.33,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 7.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.33,
+        "away_l3_conceded": 7.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "UCL",
+            "ha": "A",
+            "opp": "Dortmund",
+            "cr": 6,
+            "con": 4
+          },
+          {
+            "date": "05 Dec",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Frosinone",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "02 Dec",
+            "comp": "CIT",
+            "ha": "H",
+            "opp": "Genoa",
+            "cr": 5,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Genoa",
+            "cr": 2,
+            "con": 5
+          },
+          {
+            "date": "28 Nov",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Lazio",
+            "cr": 3,
+            "con": 8
+          },
+          {
+            "date": "22 Nov",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Napoli",
+            "cr": 5,
+            "con": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880096",
+      "formula_ver": "v4.2",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T14:00:00Z",
+      "home_team": "Lincoln City",
+      "away_team": "Norwich City",
+      "home_id": "314",
+      "away_id": "381",
+      "score": 4.5,
+      "ref_exp": 10.4,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 7.0,
+        "away_l3_chaos": 11.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.67,
+        "away_l3_conceded": 3.67,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Stoke",
+            "cr": 2,
+            "con": 9
+          },
+          {
+            "date": "05 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Cardiff",
+            "cr": 9,
+            "con": 2
+          },
+          {
+            "date": "28 Nov",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Wolves",
+            "cr": 3,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Blackburn",
+            "cr": 1,
+            "con": 6
+          },
+          {
+            "date": "05 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Wrexham",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "28 Nov",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Preston",
+            "cr": 13,
+            "con": 2
           }
         ]
       }
@@ -2332,6 +4202,261 @@
       }
     },
     {
+      "id": "401888225",
+      "formula_ver": "v4.2",
+      "league": "Turkish Super Lig",
+      "league_slug": "tur.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T13:00:00Z",
+      "home_team": "Caykur Rizespor",
+      "away_team": "Istanbul Basaksehir",
+      "home_id": "7656",
+      "away_id": "7914",
+      "score": 4.5,
+      "ref_exp": 10.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 8.66,
+        "away_l3_chaos": 9.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.33,
+        "away_l3_conceded": 5.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "04 Dec",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Galatasaray",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "27 Nov",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Kasimpasa",
+            "cr": 5,
+            "con": 2
+          },
+          {
+            "date": "21 Nov",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Amed SFK",
+            "cr": 4,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Fenerbahce",
+            "cr": 5,
+            "con": 9
+          },
+          {
+            "date": "29 Nov",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Eyupspor",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "23 Nov",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Çorum FK",
+            "cr": 3,
+            "con": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "401888224",
+      "formula_ver": "v4.2",
+      "league": "Turkish Super Lig",
+      "league_slug": "tur.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T13:00:00Z",
+      "home_team": "Goztepe",
+      "away_team": "Konyaspor",
+      "home_id": "789",
+      "away_id": "7648",
+      "score": 3.0,
+      "ref_exp": 9.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.67,
+        "away_l3_corners": 2.67,
+        "home_l3_chaos": 8.34,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "07 Dec",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Kasimpasa",
+            "cr": 5,
+            "con": 2
+          },
+          {
+            "date": "30 Nov",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Trabzonspor",
+            "cr": 10,
+            "con": 5
+          },
+          {
+            "date": "22 Nov",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Erzurum",
+            "cr": 5,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Gaziantep",
+            "cr": 3,
+            "con": 8
+          },
+          {
+            "date": "27 Nov",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Alanyaspor",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "22 Nov",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Besiktas",
+            "cr": 2,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401883091",
+      "formula_ver": "v4.2",
+      "league": "La Liga 2",
+      "league_slug": "esp.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T13:00:00Z",
+      "home_team": "Eibar",
+      "away_team": "Sporting Gijón",
+      "home_id": "3752",
+      "away_id": "3788",
+      "score": 0.0,
+      "ref_exp": 6.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 1.67,
+        "away_l3_corners": 4.33,
+        "home_l3_chaos": 3.33,
+        "away_l3_chaos": 5.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.67,
+        "away_l3_conceded": 1.33,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "10 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Castellón",
+            "cr": 2,
+            "con": 4
+          },
+          {
+            "date": "05 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "CD Sabadell",
+            "cr": 3,
+            "con": 10
+          },
+          {
+            "date": "03 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Sant Andreu",
+            "cr": 0,
+            "con": 0
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "07 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Granada",
+            "cr": 9,
+            "con": 2
+          },
+          {
+            "date": "03 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "CD Sabadell",
+            "cr": 0,
+            "con": 0
+          },
+          {
+            "date": "30 Nov",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Almería",
+            "cr": 4,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
       "id": "401878919",
       "formula_ver": "v4.2",
       "league": "Belgian Pro League",
@@ -2417,6 +4542,346 @@
       }
     },
     {
+      "id": "401885022",
+      "formula_ver": "v4.2",
+      "league": "2. Bundesliga",
+      "league_slug": "ger.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T12:30:00Z",
+      "home_team": "SpVgg Greuther Fürth",
+      "away_team": "VfL Wolfsburg",
+      "home_id": "3070",
+      "away_id": "138",
+      "score": 5.5,
+      "ref_exp": 12.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 6.33,
+        "home_l3_chaos": 7.67,
+        "away_l3_chaos": 8.34,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.33,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "BL2",
+            "ha": "A",
+            "opp": "Kaiserslautern",
+            "cr": 6,
+            "con": 10
+          },
+          {
+            "date": "29 Nov",
+            "comp": "BL2",
+            "ha": "H",
+            "opp": "Bielefeld",
+            "cr": 5,
+            "con": 8
+          },
+          {
+            "date": "21 Nov",
+            "comp": "BL2",
+            "ha": "A",
+            "opp": "Hannover",
+            "cr": 6,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "BL2",
+            "ha": "H",
+            "opp": "Magdeburg",
+            "cr": 6,
+            "con": 7
+          },
+          {
+            "date": "29 Nov",
+            "comp": "BL2",
+            "ha": "A",
+            "opp": "E Braunschweig",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "BL2",
+            "ha": "H",
+            "opp": "Holstein Kiel",
+            "cr": 10,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401885028",
+      "formula_ver": "v4.2",
+      "league": "2. Bundesliga",
+      "league_slug": "ger.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T12:30:00Z",
+      "home_team": "VfL Bochum",
+      "away_team": "1. FC Heidenheim 1846",
+      "home_id": "121",
+      "away_id": "6418",
+      "score": 5.0,
+      "ref_exp": 11.7,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 8.66,
+        "away_l3_chaos": 13.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.33,
+        "away_l3_conceded": 7.33,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "BL2",
+            "ha": "A",
+            "opp": "1. FC Nürnberg",
+            "cr": 2,
+            "con": 8
+          },
+          {
+            "date": "03 Dec",
+            "comp": "DFB",
+            "ha": "H",
+            "opp": "Augsburg",
+            "cr": 2,
+            "con": 4
+          },
+          {
+            "date": "28 Nov",
+            "comp": "BL2",
+            "ha": "H",
+            "opp": "Darmstadt",
+            "cr": 10,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "BL2",
+            "ha": "A",
+            "opp": "St. Pauli",
+            "cr": 7,
+            "con": 12
+          },
+          {
+            "date": "28 Nov",
+            "comp": "BL2",
+            "ha": "H",
+            "opp": "1. FC Nürnberg",
+            "cr": 4,
+            "con": 5
+          },
+          {
+            "date": "21 Nov",
+            "comp": "BL2",
+            "ha": "A",
+            "opp": "Darmstadt",
+            "cr": 4,
+            "con": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "401885021",
+      "formula_ver": "v4.2",
+      "league": "2. Bundesliga",
+      "league_slug": "ger.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T12:30:00Z",
+      "home_team": "VfL Osnabruck",
+      "away_team": "St. Pauli",
+      "home_id": "7013",
+      "away_id": "270",
+      "score": 6.5,
+      "ref_exp": 13.6,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 7.0,
+        "away_l3_corners": 10.33,
+        "home_l3_chaos": 8.33,
+        "away_l3_chaos": 11.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.33,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "05 Dec",
+            "comp": "BL2",
+            "ha": "A",
+            "opp": "Cottbus",
+            "cr": 9,
+            "con": 5
+          },
+          {
+            "date": "29 Nov",
+            "comp": "BL2",
+            "ha": "H",
+            "opp": "Hannover",
+            "cr": 8,
+            "con": 2
+          },
+          {
+            "date": "22 Nov",
+            "comp": "BL2",
+            "ha": "A",
+            "opp": "Karlsruher",
+            "cr": 4,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "BL2",
+            "ha": "H",
+            "opp": "Heidenheim",
+            "cr": 12,
+            "con": 7
+          },
+          {
+            "date": "28 Nov",
+            "comp": "BL2",
+            "ha": "A",
+            "opp": "D Dresden",
+            "cr": 9,
+            "con": 6
+          },
+          {
+            "date": "22 Nov",
+            "comp": "BL2",
+            "ha": "H",
+            "opp": "Bochum",
+            "cr": 10,
+            "con": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "401875007",
+      "formula_ver": "v4.2",
+      "league": "Serie A",
+      "league_slug": "ita.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T11:30:00Z",
+      "home_team": "Lazio",
+      "away_team": "AS Roma",
+      "home_id": "112",
+      "away_id": "104",
+      "score": 4.0,
+      "ref_exp": 10.7,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.33,
+        "away_l3_corners": 6.33,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 8.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.0,
+        "away_l3_conceded": 3.67,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Atalanta",
+            "cr": 8,
+            "con": 3
+          },
+          {
+            "date": "28 Nov",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Torino",
+            "cr": 8,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Lecce",
+            "cr": 9,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "09 Dec",
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "Sporting",
+            "cr": 6,
+            "con": 4
+          },
+          {
+            "date": "05 Dec",
+            "comp": "SER",
+            "ha": "A",
+            "opp": "Bologna",
+            "cr": 10,
+            "con": 3
+          },
+          {
+            "date": "29 Nov",
+            "comp": "SER",
+            "ha": "H",
+            "opp": "Monza",
+            "cr": 3,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
       "id": "401875514",
       "formula_ver": "v4.2",
       "league": "Eredivisie",
@@ -2497,6 +4962,91 @@
             "opp": "PEC Zwolle",
             "cr": 11,
             "con": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "401888222",
+      "formula_ver": "v4.2",
+      "league": "Turkish Super Lig",
+      "league_slug": "tur.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-13T10:30:00Z",
+      "home_team": "Kocaelispor",
+      "away_team": "Genclerbirligi",
+      "home_id": "995",
+      "away_id": "996",
+      "score": 3.5,
+      "ref_exp": 8.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.0,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 8.67,
+        "away_l3_chaos": 5.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 4.0,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Erzurum",
+            "cr": 6,
+            "con": 5
+          },
+          {
+            "date": "29 Nov",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Çorum FK",
+            "cr": 2,
+            "con": 7
+          },
+          {
+            "date": "21 Nov",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Fenerbahce",
+            "cr": 4,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "06 Dec",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Eyupspor",
+            "cr": 10,
+            "con": 4
+          },
+          {
+            "date": "28 Nov",
+            "comp": "TUR",
+            "ha": "A",
+            "opp": "Samsunspor",
+            "cr": 1,
+            "con": 5
+          },
+          {
+            "date": "21 Nov",
+            "comp": "TUR",
+            "ha": "H",
+            "opp": "Gaziantep",
+            "cr": 1,
+            "con": 3
           }
         ]
       }
