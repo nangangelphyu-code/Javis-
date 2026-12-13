@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:07:39Z",
+  "generated_at": "2026-12-13T01:52:04Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -304,10 +304,10 @@
       "away_id": "21300",
       "score": 2.5,
       "ref_exp": 8.4,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 2,
+      "actual_away_corners": 6,
+      "actual_corners": 8,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -389,11 +389,11 @@
       "away_id": "16",
       "score": 3.0,
       "ref_exp": 7.5,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
-      "extra_time": false,
+      "actual_home_corners": 2,
+      "actual_away_corners": 7,
+      "actual_corners": 9,
+      "status": "LOSE",
+      "extra_time": true,
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
