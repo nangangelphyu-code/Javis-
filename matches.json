@@ -1,8 +1,8 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-14T13:48:34.796494+00:00",
-  "updatedAtMMT": "14 Dec 2026, 08:18 PM",
+  "updatedAtUTC": "2026-12-14T15:51:44.645106+00:00",
+  "updatedAtMMT": "14 Dec 2026, 10:21 PM",
   "leagueCount": 28,
   "matchCount": 30,
   "goldenCount": 2,
@@ -614,157 +614,6 @@
       }
     },
     {
-      "id": "401879205",
-      "leagueSlug": "eng.1",
-      "leagueCode": "EPL",
-      "leagueName": "Premier League",
-      "leagueGroup": "top5",
-      "homeId": "306",
-      "awayId": "367",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "kickoffUTC": "2026-12-14T20:00Z",
-      "kickoffMMT": "15 Dec, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 6.67,
-        "l3_sot": 5.0,
-        "l3_total_shots": 11.33,
-        "l3_blocked": 2.33,
-        "recent_corners": [
-          2,
-          8,
-          5
-        ],
-        "recent_conceded": [
-          13,
-          2,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401879216",
-            "date": "05 Dec",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Bournemouth",
-            "cornersWon": 2,
-            "cornersConceded": 13
-          },
-          {
-            "id": "401879220",
-            "date": "03 Dec",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Nottm Forest",
-            "cornersWon": 8,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401879230",
-            "date": "29 Nov",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "C Palace",
-            "cornersWon": 5,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 1.67,
-        "l3_sot": 3.0,
-        "l3_total_shots": 11.67,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          3,
-          5,
-          6
-        ],
-        "recent_conceded": [
-          3,
-          1,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401879209",
-            "date": "06 Dec",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Arsenal",
-            "cornersWon": 3,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401878749",
-            "date": "04 Dec",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Fulham",
-            "cornersWon": 5,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401879224",
-            "date": "29 Nov",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Sunderland",
-            "cornersWon": 6,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 2.5,
-        "maxScore": 7.0,
-        "tier": "NO_BET",
-        "verdict": "NO BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 5.0,
-          "away": 4.67,
-          "total": 9.67
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 7.33,
-          "away": 7.0,
-          "total": 14.33
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 6.67,
-          "away": 1.67,
-          "homePts": 1.0,
-          "awayPts": -0.5
-        },
-        "refExpHome": 3.3,
-        "refExpAway": 5.7,
-        "refTotal": 9.0,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 2.5/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.67 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 14.33 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (6.67 / 1.67, +0.5)"
-        ]
-      }
-    },
-    {
       "id": "401882772",
       "leagueSlug": "esp.1",
       "leagueCode": "LAL",
@@ -912,6 +761,157 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 9.33 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
           "SOT+Blocked စုစုပေါင်း 14.66 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
           "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (7.0 / 2.0, +0.5)"
+        ]
+      }
+    },
+    {
+      "id": "401879205",
+      "leagueSlug": "eng.1",
+      "leagueCode": "EPL",
+      "leagueName": "Premier League",
+      "leagueGroup": "top5",
+      "homeId": "306",
+      "awayId": "367",
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "kickoffUTC": "2026-12-14T20:00Z",
+      "kickoffMMT": "15 Dec, 02:30 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 5.0,
+        "l3_conceded": 6.67,
+        "l3_sot": 5.0,
+        "l3_total_shots": 11.33,
+        "l3_blocked": 2.33,
+        "recent_corners": [
+          2,
+          8,
+          5
+        ],
+        "recent_conceded": [
+          13,
+          2,
+          5
+        ],
+        "recent_matches": [
+          {
+            "id": "401879216",
+            "date": "05 Dec",
+            "leagueCode": "EPL",
+            "venue": "A",
+            "opponent": "Bournemouth",
+            "cornersWon": 2,
+            "cornersConceded": 13
+          },
+          {
+            "id": "401879220",
+            "date": "03 Dec",
+            "leagueCode": "EPL",
+            "venue": "H",
+            "opponent": "Nottm Forest",
+            "cornersWon": 8,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401879230",
+            "date": "29 Nov",
+            "leagueCode": "EPL",
+            "venue": "A",
+            "opponent": "C Palace",
+            "cornersWon": 5,
+            "cornersConceded": 5
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 4.67,
+        "l3_conceded": 1.67,
+        "l3_sot": 3.0,
+        "l3_total_shots": 11.67,
+        "l3_blocked": 4.0,
+        "recent_corners": [
+          3,
+          5,
+          6
+        ],
+        "recent_conceded": [
+          3,
+          1,
+          1
+        ],
+        "recent_matches": [
+          {
+            "id": "401879209",
+            "date": "06 Dec",
+            "leagueCode": "EPL",
+            "venue": "H",
+            "opponent": "Arsenal",
+            "cornersWon": 3,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401878749",
+            "date": "04 Dec",
+            "leagueCode": "EPL",
+            "venue": "H",
+            "opponent": "Fulham",
+            "cornersWon": 5,
+            "cornersConceded": 1
+          },
+          {
+            "id": "401879224",
+            "date": "29 Nov",
+            "leagueCode": "EPL",
+            "venue": "A",
+            "opponent": "Sunderland",
+            "cornersWon": 6,
+            "cornersConceded": 1
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 2.5,
+        "maxScore": 7.0,
+        "tier": "NO_BET",
+        "verdict": "NO BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 5.0,
+          "away": 4.67,
+          "total": 9.67
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 7.33,
+          "away": 7.0,
+          "total": 14.33
+        },
+        "l3": {
+          "pts": 0.5,
+          "max": 2.0,
+          "home": 6.67,
+          "away": 1.67,
+          "homePts": 1.0,
+          "awayPts": -0.5
+        },
+        "refExpHome": 3.3,
+        "refExpAway": 5.7,
+        "refTotal": 9.0,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 2.5/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.67 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 14.33 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (6.67 / 1.67, +0.5)"
         ]
       }
     },
