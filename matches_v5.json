@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:20:25Z",
+  "generated_at": "2026-12-14T23:33:09Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -688,17 +688,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 9.33,
+        "home_l3_corners": 6.67,
         "away_l3_corners": 7.0,
-        "home_l3_chaos": 9.66,
+        "home_l3_chaos": 10.0,
         "away_l3_chaos": 7.67,
         "chaos_mode": "exact",
-        "home_l3_conceded": 2.67,
+        "home_l3_conceded": 4.67,
         "away_l3_conceded": 3.0,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
         "home_audit": [
+          {
+            "date": "15 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Benfica",
+            "cr": 4,
+            "con": 8
+          },
           {
             "date": "11 Dec",
             "comp": "UECL",
@@ -714,14 +722,6 @@
             "opp": "Arouca",
             "cr": 7,
             "con": 3
-          },
-          {
-            "date": "01 Dec",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Casa Pia",
-            "cr": 12,
-            "con": 2
           }
         ],
         "away_audit": [
