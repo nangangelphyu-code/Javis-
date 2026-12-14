@@ -1,316 +1,14 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-14T15:51:44.645106+00:00",
-  "updatedAtMMT": "14 Dec 2026, 10:21 PM",
+  "updatedAtUTC": "2026-12-14T17:32:11.713087+00:00",
+  "updatedAtMMT": "15 Dec 2026, 12:02 AM",
   "leagueCount": 28,
-  "matchCount": 30,
+  "matchCount": 28,
   "goldenCount": 2,
   "valueCount": 3,
   "filteredLowDataCount": 0,
   "matches": [
-    {
-      "id": "401888228",
-      "leagueSlug": "tur.1",
-      "leagueCode": "TUR",
-      "leagueName": "Turkish Super Lig",
-      "leagueGroup": "global",
-      "homeId": "20070",
-      "awayId": "1895",
-      "home": "Gaziantep FK",
-      "away": "Besiktas",
-      "kickoffUTC": "2026-12-14T17:00Z",
-      "kickoffMMT": "14 Dec, 11:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 3.33,
-        "l3_sot": 3.0,
-        "l3_total_shots": 17.67,
-        "l3_blocked": 5.67,
-        "recent_corners": [
-          8,
-          4,
-          3
-        ],
-        "recent_conceded": [
-          3,
-          6,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401888232",
-            "date": "05 Dec",
-            "leagueCode": "TUR",
-            "venue": "A",
-            "opponent": "Konyaspor",
-            "cornersWon": 8,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401888368",
-            "date": "28 Nov",
-            "leagueCode": "TUR",
-            "venue": "H",
-            "opponent": "Amed SFK",
-            "cornersWon": 4,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401888247",
-            "date": "21 Nov",
-            "leagueCode": "TUR",
-            "venue": "A",
-            "opponent": "Genclerbirli",
-            "cornersWon": 3,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.33,
-        "l3_conceded": 5.0,
-        "l3_sot": 8.33,
-        "l3_total_shots": 17.67,
-        "l3_blocked": 3.33,
-        "recent_corners": [
-          5,
-          11,
-          3
-        ],
-        "recent_conceded": [
-          12,
-          2,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401915492",
-            "date": "11 Dec",
-            "leagueCode": "UEL",
-            "venue": "A",
-            "opponent": "Leverkusen",
-            "cornersWon": 5,
-            "cornersConceded": 12
-          },
-          {
-            "id": "401888230",
-            "date": "06 Dec",
-            "leagueCode": "TUR",
-            "venue": "H",
-            "opponent": "Samsunspor",
-            "cornersWon": 11,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401888237",
-            "date": "01 Dec",
-            "leagueCode": "TUR",
-            "venue": "H",
-            "opponent": "Galatasaray",
-            "cornersWon": 3,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 4.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 5.0,
-          "away": 6.33,
-          "total": 11.33
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 8.67,
-          "away": 11.66,
-          "total": 20.33
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 3.33,
-          "away": 5.0,
-          "homePts": -0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 5.0,
-        "refExpAway": 4.8,
-        "refTotal": 9.8,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Besiktas ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 11.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 20.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "Gaziantep FK (3.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
-    {
-      "id": "401875032",
-      "leagueSlug": "ita.1",
-      "leagueCode": "SER",
-      "leagueName": "Serie A",
-      "leagueGroup": "top5",
-      "homeId": "105",
-      "awayId": "3263",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "kickoffUTC": "2026-12-14T17:30Z",
-      "kickoffMMT": "15 Dec, 12:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 3.33,
-        "l3_conceded": 7.0,
-        "l3_sot": 7.33,
-        "l3_total_shots": 13.33,
-        "l3_blocked": 2.0,
-        "recent_corners": [
-          5,
-          3,
-          2
-        ],
-        "recent_conceded": [
-          3,
-          8,
-          10
-        ],
-        "recent_matches": [
-          {
-            "id": "401915734",
-            "date": "11 Dec",
-            "leagueCode": "UECL",
-            "venue": "A",
-            "opponent": "Riga FC",
-            "cornersWon": 5,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401875029",
-            "date": "06 Dec",
-            "leagueCode": "SER",
-            "venue": "A",
-            "opponent": "Lazio",
-            "cornersWon": 3,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401875095",
-            "date": "01 Dec",
-            "leagueCode": "SER",
-            "venue": "A",
-            "opponent": "Lecce",
-            "cornersWon": 2,
-            "cornersConceded": 10
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 5.33,
-        "l3_conceded": 3.67,
-        "l3_sot": 3.0,
-        "l3_total_shots": 11.0,
-        "l3_blocked": 3.0,
-        "recent_corners": [
-          5,
-          4,
-          7
-        ],
-        "recent_conceded": [
-          2,
-          5,
-          4
-        ],
-        "recent_matches": [
-          {
-            "id": "401875017",
-            "date": "06 Dec",
-            "leagueCode": "SER",
-            "venue": "H",
-            "opponent": "Torino",
-            "cornersWon": 5,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401912257",
-            "date": "02 Dec",
-            "leagueCode": "CIT",
-            "venue": "A",
-            "opponent": "Inter Milan",
-            "cornersWon": 4,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401874977",
-            "date": "29 Nov",
-            "leagueCode": "SER",
-            "venue": "A",
-            "opponent": "Inter Milan",
-            "cornersWon": 7,
-            "cornersConceded": 4
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 3.5,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 3.33,
-          "away": 5.33,
-          "total": 8.66
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 9.33,
-          "away": 6.0,
-          "total": 15.33
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 7.0,
-          "away": 3.67,
-          "homePts": 1.0,
-          "awayPts": -0.5
-        },
-        "refExpHome": 3.5,
-        "refExpAway": 6.2,
-        "refTotal": 9.7,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 3.5/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 8.66 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 15.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (7.0 / 3.67, +0.5)"
-        ]
-      }
-    },
     {
       "id": "401882289",
       "leagueSlug": "esp.2",
@@ -614,157 +312,6 @@
       }
     },
     {
-      "id": "401882772",
-      "leagueSlug": "esp.1",
-      "leagueCode": "LAL",
-      "leagueName": "La Liga",
-      "leagueGroup": "top5",
-      "homeId": "88",
-      "awayId": "85",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "kickoffUTC": "2026-12-14T20:00Z",
-      "kickoffMMT": "15 Dec, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.33,
-        "l3_conceded": 7.0,
-        "l3_sot": 3.33,
-        "l3_total_shots": 11.0,
-        "l3_blocked": 3.33,
-        "recent_corners": [
-          7,
-          4,
-          2
-        ],
-        "recent_conceded": [
-          9,
-          3,
-          9
-        ],
-        "recent_matches": [
-          {
-            "id": "401882786",
-            "date": "05 Dec",
-            "leagueCode": "LAL",
-            "venue": "A",
-            "opponent": "Alavés",
-            "cornersWon": 7,
-            "cornersConceded": 9
-          },
-          {
-            "id": "401882792",
-            "date": "01 Dec",
-            "leagueCode": "LAL",
-            "venue": "H",
-            "opponent": "Getafe",
-            "cornersWon": 4,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401882805",
-            "date": "21 Nov",
-            "leagueCode": "LAL",
-            "venue": "A",
-            "opponent": "Athletic",
-            "cornersWon": 2,
-            "cornersConceded": 9
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 2.0,
-        "l3_sot": 5.33,
-        "l3_total_shots": 12.67,
-        "l3_blocked": 2.67,
-        "recent_corners": [
-          3,
-          3,
-          9
-        ],
-        "recent_conceded": [
-          3,
-          2,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401915495",
-            "date": "11 Dec",
-            "leagueCode": "UEL",
-            "venue": "A",
-            "opponent": "Marseille",
-            "cornersWon": 3,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401882783",
-            "date": "06 Dec",
-            "leagueCode": "LAL",
-            "venue": "A",
-            "opponent": "Barcelona",
-            "cornersWon": 3,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401936416",
-            "date": "03 Dec",
-            "leagueCode": "CDR",
-            "venue": "A",
-            "opponent": "Arosa",
-            "cornersWon": 9,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 2.5,
-        "maxScore": 7.0,
-        "tier": "NO_BET",
-        "verdict": "NO BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 4.33,
-          "away": 5.0,
-          "total": 9.33
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.66,
-          "away": 8.0,
-          "total": 14.66
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 7.0,
-          "away": 2.0,
-          "homePts": 1.0,
-          "awayPts": -0.5
-        },
-        "refExpHome": 3.2,
-        "refExpAway": 6.0,
-        "refTotal": 9.2,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 2.5/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.33 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 14.66 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (7.0 / 2.0, +0.5)"
-        ]
-      }
-    },
-    {
       "id": "401879205",
       "leagueSlug": "eng.1",
       "leagueCode": "EPL",
@@ -912,6 +459,157 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 9.67 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
           "SOT+Blocked စုစုပေါင်း 14.33 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
           "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (6.67 / 1.67, +0.5)"
+        ]
+      }
+    },
+    {
+      "id": "401882772",
+      "leagueSlug": "esp.1",
+      "leagueCode": "LAL",
+      "leagueName": "La Liga",
+      "leagueGroup": "top5",
+      "homeId": "88",
+      "awayId": "85",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "kickoffUTC": "2026-12-14T20:00Z",
+      "kickoffMMT": "15 Dec, 02:30 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.33,
+        "l3_conceded": 7.0,
+        "l3_sot": 3.33,
+        "l3_total_shots": 11.0,
+        "l3_blocked": 3.33,
+        "recent_corners": [
+          7,
+          4,
+          2
+        ],
+        "recent_conceded": [
+          9,
+          3,
+          9
+        ],
+        "recent_matches": [
+          {
+            "id": "401882786",
+            "date": "05 Dec",
+            "leagueCode": "LAL",
+            "venue": "A",
+            "opponent": "Alavés",
+            "cornersWon": 7,
+            "cornersConceded": 9
+          },
+          {
+            "id": "401882792",
+            "date": "01 Dec",
+            "leagueCode": "LAL",
+            "venue": "H",
+            "opponent": "Getafe",
+            "cornersWon": 4,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401882805",
+            "date": "21 Nov",
+            "leagueCode": "LAL",
+            "venue": "A",
+            "opponent": "Athletic",
+            "cornersWon": 2,
+            "cornersConceded": 9
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 5.0,
+        "l3_conceded": 2.0,
+        "l3_sot": 5.33,
+        "l3_total_shots": 12.67,
+        "l3_blocked": 2.67,
+        "recent_corners": [
+          3,
+          3,
+          9
+        ],
+        "recent_conceded": [
+          3,
+          2,
+          1
+        ],
+        "recent_matches": [
+          {
+            "id": "401915495",
+            "date": "11 Dec",
+            "leagueCode": "UEL",
+            "venue": "A",
+            "opponent": "Marseille",
+            "cornersWon": 3,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401882783",
+            "date": "06 Dec",
+            "leagueCode": "LAL",
+            "venue": "A",
+            "opponent": "Barcelona",
+            "cornersWon": 3,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401936416",
+            "date": "03 Dec",
+            "leagueCode": "CDR",
+            "venue": "A",
+            "opponent": "Arosa",
+            "cornersWon": 9,
+            "cornersConceded": 1
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 2.5,
+        "maxScore": 7.0,
+        "tier": "NO_BET",
+        "verdict": "NO BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 4.33,
+          "away": 5.0,
+          "total": 9.33
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 6.66,
+          "away": 8.0,
+          "total": 14.66
+        },
+        "l3": {
+          "pts": 0.5,
+          "max": 2.0,
+          "home": 7.0,
+          "away": 2.0,
+          "homePts": 1.0,
+          "awayPts": -0.5
+        },
+        "refExpHome": 3.2,
+        "refExpAway": 6.0,
+        "refTotal": 9.2,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 2.5/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.33 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 14.66 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (7.0 / 2.0, +0.5)"
         ]
       }
     },
