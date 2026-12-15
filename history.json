@@ -1,40 +1,40 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "16 Dec 2026, 03:32 AM",
+  "updatedAtMMT": "16 Dec 2026, 05:41 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 720,
-    "pendingCount": 34,
+    "totalGraded": 724,
+    "pendingCount": 30,
     "picksSummary": {
-      "hits": 179,
-      "misses": 124,
-      "total": 303,
-      "hitRate": 59.1
+      "hits": 180,
+      "misses": 126,
+      "total": 306,
+      "hitRate": 58.8
     },
     "allSummary": {
-      "hits": 391,
-      "misses": 329,
-      "total": 720,
+      "hits": 393,
+      "misses": 331,
+      "total": 724,
       "hitRate": 54.3
     },
     "byTier": {
       "GOLDEN": {
-        "hits": 39,
+        "hits": 40,
         "misses": 18,
-        "total": 57,
-        "hitRate": 68.4
+        "total": 58,
+        "hitRate": 69.0
       },
       "VALUE": {
         "hits": 140,
-        "misses": 106,
-        "total": 246,
-        "hitRate": 56.9
+        "misses": 108,
+        "total": 248,
+        "hitRate": 56.5
       },
       "RISKY": {
-        "hits": 139,
+        "hits": 140,
         "misses": 130,
-        "total": 269,
-        "hitRate": 51.7
+        "total": 270,
+        "hitRate": 51.9
       },
       "NO_BET": {
         "hits": 73,
@@ -44,10 +44,10 @@
       }
     },
     "exactMode": {
-      "hits": 179,
-      "misses": 124,
-      "total": 303,
-      "hitRate": 59.1
+      "hits": 180,
+      "misses": 126,
+      "total": 306,
+      "hitRate": 58.8
     },
     "fallbackMode": {
       "hits": 0,
@@ -139,10 +139,10 @@
       {
         "code": "EFL1",
         "name": "England League One",
-        "hits": 10,
-        "misses": 7,
-        "total": 17,
-        "hitRate": 58.8
+        "hits": 11,
+        "misses": 8,
+        "total": 19,
+        "hitRate": 57.9
       },
       {
         "code": "EPL",
@@ -247,6 +247,14 @@
         "misses": 8,
         "total": 12,
         "hitRate": 33.3
+      },
+      {
+        "code": "EFL",
+        "name": "Carabao Cup",
+        "hits": 0,
+        "misses": 1,
+        "total": 1,
+        "hitRate": 0.0
       }
     ]
   },
@@ -1081,12 +1089,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 1,
+      "actualTotal": 8,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "16 Dec, 05:41 AM"
     },
     {
       "id": "401880825",
@@ -1108,12 +1117,13 @@
       "targetLine": 9.5,
       "dominanceSide": "HOME",
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 6,
+      "actualTotal": 13,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "16 Dec, 05:41 AM"
     },
     {
       "id": "401880836",
@@ -1135,12 +1145,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 5,
+      "actualAwayCorners": 6,
+      "actualTotal": 11,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "16 Dec, 05:41 AM"
     },
     {
       "id": "401880818",
@@ -1162,12 +1173,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 3,
+      "actualAwayCorners": 6,
+      "actualTotal": 9,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "16 Dec, 05:41 AM"
     },
     {
       "id": "401892157",
