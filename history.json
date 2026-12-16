@@ -1,20 +1,20 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "17 Dec 2026, 03:05 AM",
+  "updatedAtMMT": "17 Dec 2026, 05:00 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 724,
-    "pendingCount": 55,
+    "totalGraded": 726,
+    "pendingCount": 53,
     "picksSummary": {
       "hits": 180,
-      "misses": 126,
-      "total": 306,
-      "hitRate": 58.8
+      "misses": 127,
+      "total": 307,
+      "hitRate": 58.6
     },
     "allSummary": {
-      "hits": 393,
-      "misses": 331,
-      "total": 724,
+      "hits": 394,
+      "misses": 332,
+      "total": 726,
       "hitRate": 54.3
     },
     "byTier": {
@@ -26,15 +26,15 @@
       },
       "VALUE": {
         "hits": 140,
-        "misses": 108,
-        "total": 248,
-        "hitRate": 56.5
+        "misses": 109,
+        "total": 249,
+        "hitRate": 56.2
       },
       "RISKY": {
-        "hits": 140,
+        "hits": 141,
         "misses": 130,
-        "total": 270,
-        "hitRate": 51.9
+        "total": 271,
+        "hitRate": 52.0
       },
       "NO_BET": {
         "hits": 73,
@@ -45,9 +45,9 @@
     },
     "exactMode": {
       "hits": 180,
-      "misses": 126,
-      "total": 306,
-      "hitRate": 58.8
+      "misses": 127,
+      "total": 307,
+      "hitRate": 58.6
     },
     "fallbackMode": {
       "hits": 0,
@@ -252,8 +252,8 @@
         "code": "EFL",
         "name": "Carabao Cup",
         "hits": 0,
-        "misses": 1,
-        "total": 1,
+        "misses": 2,
+        "total": 2,
         "hitRate": 0.0
       }
     ]
@@ -1710,12 +1710,13 @@
       "targetLine": 9.5,
       "dominanceSide": "AWAY",
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 3,
+      "actualAwayCorners": 6,
+      "actualTotal": 9,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "17 Dec, 05:00 AM"
     },
     {
       "id": "401932163",
@@ -1737,12 +1738,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 8,
+      "actualAwayCorners": 5,
+      "actualTotal": 13,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "17 Dec, 05:00 AM"
     },
     {
       "id": "401932185",
