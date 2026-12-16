@@ -1,157 +1,7 @@
 {
-  "generated_at": "2026-12-16T18:52:14Z",
+  "generated_at": "2026-12-16T20:50:07Z",
   "engine_version": "5.0-v42sync",
   "matches": [
-    {
-      "id": "401932163",
-      "league": "Carabao Cup",
-      "league_slug": "eng.league_cup",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-16T19:30:00Z",
-      "home_team": "Crystal Palace",
-      "away_team": "Sunderland",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 0.67,
-        "away_l3_corners": 2.33,
-        "home_l3_chaos": 5.67,
-        "away_l3_chaos": 4.66,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 8.33,
-        "away_l3_conceded": 6.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "14 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Man Utd",
-            "cr": 0,
-            "con": 10
-          },
-          {
-            "date": "11 Dec",
-            "comp": "UEL",
-            "ha": "A",
-            "opp": "Jagiellonia ",
-            "cr": 2,
-            "con": 3
-          },
-          {
-            "date": "05 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Aston Villa",
-            "cr": 0,
-            "con": 12
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "13 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Nottm Forest",
-            "cr": 3,
-            "con": 2
-          },
-          {
-            "date": "11 Dec",
-            "comp": "UEL",
-            "ha": "A",
-            "opp": "Milan",
-            "cr": 4,
-            "con": 2
-          },
-          {
-            "date": "06 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Newcastle",
-            "cr": 0,
-            "con": 16
-          }
-        ]
-      }
-    },
-    {
-      "id": "401932187",
-      "league": "Carabao Cup",
-      "league_slug": "eng.league_cup",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-16T20:00:00Z",
-      "home_team": "Liverpool",
-      "away_team": "AFC Bournemouth",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 6.67,
-        "away_l3_corners": 9.67,
-        "home_l3_chaos": 10.66,
-        "away_l3_chaos": 10.67,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.33,
-        "away_l3_conceded": 3.0,
-        "home_spike": false,
-        "away_spike": true,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "12 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Leeds",
-            "cr": 9,
-            "con": 3
-          },
-          {
-            "date": "10 Dec",
-            "comp": "UCL",
-            "ha": "H",
-            "opp": "FC Porto",
-            "cr": 8,
-            "con": 3
-          },
-          {
-            "date": "05 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Chelsea",
-            "cr": 3,
-            "con": 7
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "13 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Arsenal",
-            "cr": 6,
-            "con": 5
-          },
-          {
-            "date": "11 Dec",
-            "comp": "UEL",
-            "ha": "H",
-            "opp": "Viktoria Plzen",
-            "cr": 10,
-            "con": 2
-          },
-          {
-            "date": "05 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Hull",
-            "cr": 13,
-            "con": 2
-          }
-        ]
-      }
-    },
     {
       "id": "401915731",
       "league": "Conference League",
@@ -3689,14 +3539,14 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 4.0,
-        "away_l3_corners": 3.67,
+        "away_l3_corners": 4.67,
         "home_l3_chaos": 8.34,
-        "away_l3_chaos": 3.67,
+        "away_l3_chaos": 4.67,
         "chaos_mode": "exact",
         "home_l3_conceded": 2.67,
         "away_l3_conceded": 5.33,
         "home_spike": true,
-        "away_spike": true,
+        "away_spike": false,
         "spike_flag": true,
         "home_audit": [
           {
@@ -3726,6 +3576,14 @@
         ],
         "away_audit": [
           {
+            "date": "17 Dec",
+            "comp": "CDR",
+            "ha": "H",
+            "opp": "Alavés",
+            "cr": 3,
+            "con": 0
+          },
+          {
             "date": "13 Dec",
             "comp": "LL2",
             "ha": "A",
@@ -3740,14 +3598,6 @@
             "opp": "Valladolid",
             "cr": 8,
             "con": 10
-          },
-          {
-            "date": "02 Dec",
-            "comp": "CDR",
-            "ha": "A",
-            "opp": "Huesca",
-            "cr": 0,
-            "con": 0
           }
         ]
       }
@@ -3914,12 +3764,12 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 5.0,
-        "away_l3_corners": 9.0,
+        "away_l3_corners": 8.67,
         "home_l3_chaos": 10.67,
-        "away_l3_chaos": 11.0,
+        "away_l3_chaos": 14.33,
         "chaos_mode": "exact",
         "home_l3_conceded": 4.33,
-        "away_l3_conceded": 4.33,
+        "away_l3_conceded": 2.67,
         "home_spike": false,
         "away_spike": false,
         "spike_flag": false,
@@ -3951,6 +3801,14 @@
         ],
         "away_audit": [
           {
+            "date": "17 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Reus FCR",
+            "cr": 5,
+            "con": 3
+          },
+          {
             "date": "14 Dec",
             "comp": "LAL",
             "ha": "H",
@@ -3965,14 +3823,6 @@
             "opp": "Torreense",
             "cr": 11,
             "con": 2
-          },
-          {
-            "date": "06 Dec",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Villarreal",
-            "cr": 6,
-            "con": 8
           }
         ]
       }
