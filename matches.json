@@ -1,12 +1,12 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-16T01:01:51.356389+00:00",
-  "updatedAtMMT": "16 Dec 2026, 07:31 AM",
+  "updatedAtUTC": "2026-12-16T02:39:41.324278+00:00",
+  "updatedAtMMT": "16 Dec 2026, 09:09 AM",
   "leagueCount": 28,
-  "matchCount": 28,
+  "matchCount": 30,
   "goldenCount": 3,
-  "valueCount": 6,
+  "valueCount": 7,
   "filteredLowDataCount": 0,
   "matches": [
     {
@@ -3193,6 +3193,316 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 13.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
           "SOT+Blocked စုစုပေါင်း 20.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (6.0 / 6.33, +2)"
+        ]
+      }
+    },
+    {
+      "id": "401885015",
+      "leagueSlug": "ger.2",
+      "leagueCode": "BL2",
+      "leagueName": "2. Bundesliga",
+      "leagueGroup": "global",
+      "homeId": "269",
+      "awayId": "7013",
+      "home": "1. FC Nürnberg",
+      "away": "VfL Osnabruck",
+      "kickoffUTC": "2026-12-18T17:30Z",
+      "kickoffMMT": "19 Dec, 12:00 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 6.33,
+        "l3_conceded": 2.67,
+        "l3_sot": 3.67,
+        "l3_total_shots": 14.33,
+        "l3_blocked": 4.33,
+        "recent_corners": [
+          6,
+          8,
+          5
+        ],
+        "recent_conceded": [
+          2,
+          2,
+          4
+        ],
+        "recent_matches": [
+          {
+            "id": "401885024",
+            "date": "12 Dec",
+            "leagueCode": "BL2",
+            "venue": "A",
+            "opponent": "Magdeburg",
+            "cornersWon": 6,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401885033",
+            "date": "05 Dec",
+            "leagueCode": "BL2",
+            "venue": "H",
+            "opponent": "Bochum",
+            "cornersWon": 8,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401885047",
+            "date": "28 Nov",
+            "leagueCode": "BL2",
+            "venue": "A",
+            "opponent": "Heidenheim",
+            "cornersWon": 5,
+            "cornersConceded": 4
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 9.67,
+        "l3_conceded": 3.33,
+        "l3_sot": 3.67,
+        "l3_total_shots": 18.0,
+        "l3_blocked": 7.67,
+        "recent_corners": [
+          12,
+          9,
+          8
+        ],
+        "recent_conceded": [
+          3,
+          5,
+          2
+        ],
+        "recent_matches": [
+          {
+            "id": "401885021",
+            "date": "13 Dec",
+            "leagueCode": "BL2",
+            "venue": "H",
+            "opponent": "St. Pauli",
+            "cornersWon": 12,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401885030",
+            "date": "05 Dec",
+            "leagueCode": "BL2",
+            "venue": "A",
+            "opponent": "Cottbus",
+            "cornersWon": 9,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401885039",
+            "date": "29 Nov",
+            "leagueCode": "BL2",
+            "venue": "H",
+            "opponent": "Hannover",
+            "cornersWon": 8,
+            "cornersConceded": 2
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 4.0,
+        "maxScore": 7.0,
+        "tier": "RISKY",
+        "verdict": "RISKY",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 3.0,
+          "max": 3.0,
+          "home": 6.33,
+          "away": 9.67,
+          "total": 16.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 8.0,
+          "away": 11.34,
+          "total": 19.34
+        },
+        "l3": {
+          "pts": -1.0,
+          "max": 2.0,
+          "home": 2.67,
+          "away": 3.33,
+          "homePts": -0.5,
+          "awayPts": -0.5
+        },
+        "refExpHome": 4.8,
+        "refExpAway": 6.2,
+        "refTotal": 11.0,
+        "dominance": {
+          "side": "AWAY",
+          "team": "VfL Osnabruck",
+          "teamAvg": 9.67,
+          "oppConceded": 2.67,
+          "gap": 3.3,
+          "expTeam": 6.2,
+          "note": "VfL Osnabruck တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 9.67 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 2.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+        },
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 16.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 19.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "1. FC Nürnberg (2.67) နှင့် VfL Osnabruck (3.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (-1)"
+        ]
+      }
+    },
+    {
+      "id": "401885012",
+      "leagueSlug": "ger.2",
+      "leagueCode": "BL2",
+      "leagueName": "2. Bundesliga",
+      "leagueGroup": "global",
+      "homeId": "123",
+      "awayId": "7884",
+      "home": "Energie Cottbus",
+      "away": "Holstein Kiel",
+      "kickoffUTC": "2026-12-18T17:30Z",
+      "kickoffMMT": "19 Dec, 12:00 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 3.67,
+        "l3_conceded": 5.0,
+        "l3_sot": 5.0,
+        "l3_total_shots": 15.33,
+        "l3_blocked": 3.67,
+        "recent_corners": [
+          1,
+          5,
+          5
+        ],
+        "recent_conceded": [
+          2,
+          9,
+          4
+        ],
+        "recent_matches": [
+          {
+            "id": "401885027",
+            "date": "13 Dec",
+            "leagueCode": "BL2",
+            "venue": "A",
+            "opponent": "D Dresden",
+            "cornersWon": 1,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401885030",
+            "date": "05 Dec",
+            "leagueCode": "BL2",
+            "venue": "H",
+            "opponent": "Osnabruck",
+            "cornersWon": 5,
+            "cornersConceded": 9
+          },
+          {
+            "id": "401885042",
+            "date": "29 Nov",
+            "leagueCode": "BL2",
+            "venue": "A",
+            "opponent": "Magdeburg",
+            "cornersWon": 5,
+            "cornersConceded": 4
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 5.67,
+        "l3_conceded": 7.0,
+        "l3_sot": 8.33,
+        "l3_total_shots": 22.0,
+        "l3_blocked": 5.67,
+        "recent_corners": [
+          9,
+          4,
+          4
+        ],
+        "recent_conceded": [
+          6,
+          6,
+          9
+        ],
+        "recent_matches": [
+          {
+            "id": "401885026",
+            "date": "12 Dec",
+            "leagueCode": "BL2",
+            "venue": "H",
+            "opponent": "Hannover",
+            "cornersWon": 9,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401885032",
+            "date": "05 Dec",
+            "leagueCode": "BL2",
+            "venue": "A",
+            "opponent": "Karlsruher",
+            "cornersWon": 4,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401932919",
+            "date": "01 Dec",
+            "leagueCode": "DFB",
+            "venue": "H",
+            "opponent": "Cologne",
+            "cornersWon": 4,
+            "cornersConceded": 9
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 4.5,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 3.67,
+          "away": 5.67,
+          "total": 9.34
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 8.67,
+          "away": 14.0,
+          "total": 22.67
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 5.0,
+          "away": 7.0,
+          "homePts": 0.5,
+          "awayPts": 1.0
+        },
+        "refExpHome": 5.3,
+        "refExpAway": 5.3,
+        "refTotal": 10.6,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.34 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 22.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.0 / 7.0, +1.5)"
         ]
       }
     },
