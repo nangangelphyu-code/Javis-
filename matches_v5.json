@@ -1,7 +1,82 @@
 {
-  "generated_at": "2026-12-17T07:04:04Z",
+  "generated_at": "2026-12-17T08:57:57Z",
   "engine_version": "5.0-v42sync",
   "matches": [
+    {
+      "id": "401932186",
+      "league": "Carabao Cup",
+      "league_slug": "eng.league_cup",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-17T20:00:00Z",
+      "home_team": "Fleetwood Town",
+      "away_team": "Everton",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.67,
+        "away_l3_corners": 7.67,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 11.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.0,
+        "away_l3_conceded": 5.0,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "12 Dec",
+            "comp": "EFL LEAGUE TWO",
+            "ha": "H",
+            "opp": "Swindon",
+            "cr": 4,
+            "con": 8
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL LEAGUE TWO",
+            "ha": "A",
+            "opp": "Northampton",
+            "cr": 11,
+            "con": 0
+          },
+          {
+            "date": "28 Nov",
+            "comp": "EFL LEAGUE TWO",
+            "ha": "H",
+            "opp": "Accrington",
+            "cr": 11,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "13 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Brighton",
+            "cr": 6,
+            "con": 1
+          },
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Fulham",
+            "cr": 11,
+            "con": 5
+          },
+          {
+            "date": "03 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Aston Villa",
+            "cr": 6,
+            "con": 9
+          }
+        ]
+      }
+    },
     {
       "id": "401915731",
       "league": "Conference League",
@@ -2103,81 +2178,6 @@
       }
     },
     {
-      "id": "401880057",
-      "league": "England League One",
-      "league_slug": "eng.3",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "home_team": "Cambridge United",
-      "away_team": "Stevenage",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 7.0,
-        "away_l3_corners": 6.33,
-        "home_l3_chaos": 11.33,
-        "away_l3_chaos": 8.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 2.67,
-        "away_l3_conceded": 5.33,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "12 Dec",
-            "comp": "EFL1",
-            "ha": "A",
-            "opp": "MK Dons",
-            "cr": 7,
-            "con": 1
-          },
-          {
-            "date": "09 Dec",
-            "comp": "EFL TROPHY",
-            "ha": "H",
-            "opp": "Exeter",
-            "cr": 9,
-            "con": 4
-          },
-          {
-            "date": "02 Dec",
-            "comp": "EFL1",
-            "ha": "H",
-            "opp": "Leicester",
-            "cr": 5,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "12 Dec",
-            "comp": "EFL1",
-            "ha": "H",
-            "opp": "Stockport",
-            "cr": 6,
-            "con": 5
-          },
-          {
-            "date": "09 Dec",
-            "comp": "EFL TROPHY",
-            "ha": "H",
-            "opp": "Gillingham",
-            "cr": 9,
-            "con": 4
-          },
-          {
-            "date": "05 Dec",
-            "comp": "FAC",
-            "ha": "A",
-            "opp": "Exeter",
-            "cr": 4,
-            "con": 7
-          }
-        ]
-      }
-    },
-    {
       "id": "401878914",
       "league": "Belgian Pro League",
       "league_slug": "bel.1",
@@ -2248,6 +2248,81 @@
             "opp": "Anderlecht",
             "cr": 4,
             "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880057",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-18T19:45:00Z",
+      "home_team": "Cambridge United",
+      "away_team": "Stevenage",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 7.0,
+        "away_l3_corners": 6.33,
+        "home_l3_chaos": 11.33,
+        "away_l3_chaos": 8.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.67,
+        "away_l3_conceded": 5.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "12 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "MK Dons",
+            "cr": 7,
+            "con": 1
+          },
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Exeter",
+            "cr": 9,
+            "con": 4
+          },
+          {
+            "date": "02 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Leicester",
+            "cr": 5,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "12 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Stockport",
+            "cr": 6,
+            "con": 5
+          },
+          {
+            "date": "09 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "Gillingham",
+            "cr": 9,
+            "con": 4
+          },
+          {
+            "date": "05 Dec",
+            "comp": "FAC",
+            "ha": "A",
+            "opp": "Exeter",
+            "cr": 4,
+            "con": 7
           }
         ]
       }
