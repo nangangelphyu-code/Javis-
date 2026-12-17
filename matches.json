@@ -1,165 +1,14 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-17T14:43:18.606920+00:00",
-  "updatedAtMMT": "17 Dec 2026, 09:13 PM",
+  "updatedAtUTC": "2026-12-17T16:37:19.029108+00:00",
+  "updatedAtMMT": "17 Dec 2026, 11:07 PM",
   "leagueCount": 28,
   "matchCount": 54,
   "goldenCount": 4,
   "valueCount": 19,
   "filteredLowDataCount": 0,
   "matches": [
-    {
-      "id": "401932186",
-      "leagueSlug": "eng.league_cup",
-      "leagueCode": "EFL",
-      "leagueName": "Carabao Cup",
-      "leagueGroup": "cups",
-      "homeId": "3891",
-      "awayId": "368",
-      "home": "Fleetwood Town",
-      "away": "Everton",
-      "kickoffUTC": "2026-12-17T20:00Z",
-      "kickoffMMT": "18 Dec, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 8.67,
-        "l3_conceded": 3.0,
-        "l3_sot": 5.0,
-        "l3_total_shots": 14.67,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          4,
-          11,
-          11
-        ],
-        "recent_conceded": [
-          8,
-          0,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401881222",
-            "date": "12 Dec",
-            "leagueCode": "EFL LEAGUE TWO",
-            "venue": "H",
-            "opponent": "Swindon",
-            "cornersWon": 4,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401881232",
-            "date": "02 Dec",
-            "leagueCode": "EFL LEAGUE TWO",
-            "venue": "A",
-            "opponent": "Northampton",
-            "cornersWon": 11,
-            "cornersConceded": 0
-          },
-          {
-            "id": "401881248",
-            "date": "28 Nov",
-            "leagueCode": "EFL LEAGUE TWO",
-            "venue": "H",
-            "opponent": "Accrington",
-            "cornersWon": 11,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": true
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 7.67,
-        "l3_conceded": 5.0,
-        "l3_sot": 4.0,
-        "l3_total_shots": 15.67,
-        "l3_blocked": 7.33,
-        "recent_corners": [
-          6,
-          11,
-          6
-        ],
-        "recent_conceded": [
-          1,
-          5,
-          9
-        ],
-        "recent_matches": [
-          {
-            "id": "401878745",
-            "date": "13 Dec",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Brighton",
-            "cornersWon": 6,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401879212",
-            "date": "06 Dec",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Fulham",
-            "cornersWon": 11,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401878751",
-            "date": "03 Dec",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Aston Villa",
-            "cornersWon": 6,
-            "cornersConceded": 9
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 5.0,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 8.67,
-          "away": 7.67,
-          "total": 16.34
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 9.0,
-          "away": 11.33,
-          "total": 20.33
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 3.0,
-          "away": 5.0,
-          "homePts": -0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 6.8,
-        "refExpAway": 5.3,
-        "refTotal": 12.1,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Fleetwood Town နှင့် Everton ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 16.34 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 20.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "Fleetwood Town (3.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
     {
       "id": "401915731",
       "leagueSlug": "uefa.europa.conf",
@@ -2883,6 +2732,157 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 7.0 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
           "SOT+Blocked စုစုပေါင်း 19.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (6.33 / 3.0, +0.5)"
+        ]
+      }
+    },
+    {
+      "id": "401932186",
+      "leagueSlug": "eng.league_cup",
+      "leagueCode": "EFL",
+      "leagueName": "Carabao Cup",
+      "leagueGroup": "cups",
+      "homeId": "3891",
+      "awayId": "368",
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "kickoffUTC": "2026-12-17T20:00Z",
+      "kickoffMMT": "18 Dec, 02:30 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 8.67,
+        "l3_conceded": 3.0,
+        "l3_sot": 5.0,
+        "l3_total_shots": 14.67,
+        "l3_blocked": 4.0,
+        "recent_corners": [
+          4,
+          11,
+          11
+        ],
+        "recent_conceded": [
+          8,
+          0,
+          1
+        ],
+        "recent_matches": [
+          {
+            "id": "401881222",
+            "date": "12 Dec",
+            "leagueCode": "EFL LEAGUE TWO",
+            "venue": "H",
+            "opponent": "Swindon",
+            "cornersWon": 4,
+            "cornersConceded": 8
+          },
+          {
+            "id": "401881232",
+            "date": "02 Dec",
+            "leagueCode": "EFL LEAGUE TWO",
+            "venue": "A",
+            "opponent": "Northampton",
+            "cornersWon": 11,
+            "cornersConceded": 0
+          },
+          {
+            "id": "401881248",
+            "date": "28 Nov",
+            "leagueCode": "EFL LEAGUE TWO",
+            "venue": "H",
+            "opponent": "Accrington",
+            "cornersWon": 11,
+            "cornersConceded": 1
+          }
+        ],
+        "has_spike": true
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 7.67,
+        "l3_conceded": 5.0,
+        "l3_sot": 4.0,
+        "l3_total_shots": 15.67,
+        "l3_blocked": 7.33,
+        "recent_corners": [
+          6,
+          11,
+          6
+        ],
+        "recent_conceded": [
+          1,
+          5,
+          9
+        ],
+        "recent_matches": [
+          {
+            "id": "401878745",
+            "date": "13 Dec",
+            "leagueCode": "EPL",
+            "venue": "A",
+            "opponent": "Brighton",
+            "cornersWon": 6,
+            "cornersConceded": 1
+          },
+          {
+            "id": "401879212",
+            "date": "06 Dec",
+            "leagueCode": "EPL",
+            "venue": "H",
+            "opponent": "Fulham",
+            "cornersWon": 11,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401878751",
+            "date": "03 Dec",
+            "leagueCode": "EPL",
+            "venue": "A",
+            "opponent": "Aston Villa",
+            "cornersWon": 6,
+            "cornersConceded": 9
+          }
+        ],
+        "has_spike": true
+      },
+      "cn": {
+        "score": 5.0,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 3.0,
+          "max": 3.0,
+          "home": 8.67,
+          "away": 7.67,
+          "total": 16.34
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 9.0,
+          "away": 11.33,
+          "total": 20.33
+        },
+        "l3": {
+          "pts": 0.0,
+          "max": 2.0,
+          "home": 3.0,
+          "away": 5.0,
+          "homePts": -0.5,
+          "awayPts": 0.5
+        },
+        "refExpHome": 6.8,
+        "refExpAway": 5.3,
+        "refTotal": 12.1,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "Fleetwood Town နှင့် Everton ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 16.34 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 20.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "Fleetwood Town (3.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
         ]
       }
     },
