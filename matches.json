@@ -1,8 +1,8 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-17T10:38:51.541227+00:00",
-  "updatedAtMMT": "17 Dec 2026, 05:08 PM",
+  "updatedAtUTC": "2026-12-17T12:42:49.328576+00:00",
+  "updatedAtMMT": "17 Dec 2026, 07:12 PM",
   "leagueCount": 28,
   "matchCount": 54,
   "goldenCount": 4,
@@ -7036,6 +7036,157 @@
       }
     },
     {
+      "id": "401879200",
+      "leagueSlug": "eng.1",
+      "leagueCode": "EPL",
+      "leagueName": "Premier League",
+      "leagueGroup": "top5",
+      "homeId": "364",
+      "awayId": "367",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "kickoffUTC": "2026-12-19T17:30Z",
+      "kickoffMMT": "20 Dec, 12:00 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 6.67,
+        "l3_conceded": 4.0,
+        "l3_sot": 6.33,
+        "l3_total_shots": 18.67,
+        "l3_blocked": 6.0,
+        "recent_corners": [
+          3,
+          9,
+          8
+        ],
+        "recent_conceded": [
+          6,
+          3,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401932187",
+            "date": "17 Dec",
+            "leagueCode": "EFL",
+            "venue": "H",
+            "opponent": "Bournemouth",
+            "cornersWon": 3,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401878743",
+            "date": "12 Dec",
+            "leagueCode": "EPL",
+            "venue": "H",
+            "opponent": "Leeds",
+            "cornersWon": 9,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401915369",
+            "date": "10 Dec",
+            "leagueCode": "UCL",
+            "venue": "H",
+            "opponent": "FC Porto",
+            "cornersWon": 8,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 6.67,
+        "l3_conceded": 3.0,
+        "l3_sot": 3.67,
+        "l3_total_shots": 15.33,
+        "l3_blocked": 6.33,
+        "recent_corners": [
+          12,
+          3,
+          5
+        ],
+        "recent_conceded": [
+          5,
+          3,
+          1
+        ],
+        "recent_matches": [
+          {
+            "id": "401879205",
+            "date": "15 Dec",
+            "leagueCode": "EPL",
+            "venue": "A",
+            "opponent": "Hull",
+            "cornersWon": 12,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401879209",
+            "date": "06 Dec",
+            "leagueCode": "EPL",
+            "venue": "H",
+            "opponent": "Arsenal",
+            "cornersWon": 3,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401878749",
+            "date": "04 Dec",
+            "leagueCode": "EPL",
+            "venue": "H",
+            "opponent": "Fulham",
+            "cornersWon": 5,
+            "cornersConceded": 1
+          }
+        ],
+        "has_spike": true
+      },
+      "cn": {
+        "score": 5.0,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 3.0,
+          "max": 3.0,
+          "home": 6.67,
+          "away": 6.67,
+          "total": 13.34
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 12.33,
+          "away": 10.0,
+          "total": 22.33
+        },
+        "l3": {
+          "pts": 0.0,
+          "max": 2.0,
+          "home": 4.0,
+          "away": 3.0,
+          "homePts": 0.5,
+          "awayPts": -0.5
+        },
+        "refExpHome": 4.8,
+        "refExpAway": 5.3,
+        "refTotal": 10.1,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "Tottenham Hotspur ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 13.34 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 22.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "Tottenham Hotspur (3.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
+        ]
+      }
+    },
+    {
       "id": "401882760",
       "leagueSlug": "esp.1",
       "leagueCode": "LAL",
@@ -7191,157 +7342,6 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 9.33 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
           "SOT+Blocked စုစုပေါင်း 20.01 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (8.0 / 4.67, +1.5)"
-        ]
-      }
-    },
-    {
-      "id": "401879200",
-      "leagueSlug": "eng.1",
-      "leagueCode": "EPL",
-      "leagueName": "Premier League",
-      "leagueGroup": "top5",
-      "homeId": "364",
-      "awayId": "367",
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "kickoffUTC": "2026-12-19T17:30Z",
-      "kickoffMMT": "20 Dec, 12:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 6.67,
-        "l3_conceded": 4.0,
-        "l3_sot": 6.33,
-        "l3_total_shots": 18.67,
-        "l3_blocked": 6.0,
-        "recent_corners": [
-          3,
-          9,
-          8
-        ],
-        "recent_conceded": [
-          6,
-          3,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401932187",
-            "date": "17 Dec",
-            "leagueCode": "EFL",
-            "venue": "H",
-            "opponent": "Bournemouth",
-            "cornersWon": 3,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401878743",
-            "date": "12 Dec",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Leeds",
-            "cornersWon": 9,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401915369",
-            "date": "10 Dec",
-            "leagueCode": "UCL",
-            "venue": "H",
-            "opponent": "FC Porto",
-            "cornersWon": 8,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.67,
-        "l3_conceded": 3.0,
-        "l3_sot": 3.67,
-        "l3_total_shots": 15.33,
-        "l3_blocked": 6.33,
-        "recent_corners": [
-          12,
-          3,
-          5
-        ],
-        "recent_conceded": [
-          5,
-          3,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401879205",
-            "date": "15 Dec",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Hull",
-            "cornersWon": 12,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401879209",
-            "date": "06 Dec",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Arsenal",
-            "cornersWon": 3,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401878749",
-            "date": "04 Dec",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Fulham",
-            "cornersWon": 5,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 5.0,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 6.67,
-          "away": 6.67,
-          "total": 13.34
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 12.33,
-          "away": 10.0,
-          "total": 22.33
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 4.0,
-          "away": 3.0,
-          "homePts": 0.5,
-          "awayPts": -0.5
-        },
-        "refExpHome": 4.8,
-        "refExpAway": 5.3,
-        "refTotal": 10.1,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Tottenham Hotspur ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 13.34 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 22.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "Tottenham Hotspur (3.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
         ]
       }
     },
