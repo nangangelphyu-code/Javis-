@@ -1,165 +1,14 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-18T06:48:20.981179+00:00",
-  "updatedAtMMT": "18 Dec 2026, 01:18 PM",
+  "updatedAtUTC": "2026-12-18T08:45:21.379989+00:00",
+  "updatedAtMMT": "18 Dec 2026, 03:15 PM",
   "leagueCount": 28,
-  "matchCount": 35,
+  "matchCount": 34,
   "goldenCount": 4,
   "valueCount": 15,
   "filteredLowDataCount": 0,
   "matches": [
-    {
-      "id": "401892122",
-      "leagueSlug": "aus.1",
-      "leagueCode": "ALE",
-      "leagueName": "A-League",
-      "leagueGroup": "high5",
-      "homeId": "5327",
-      "awayId": "5322",
-      "home": "Sydney FC",
-      "away": "Perth Glory FC",
-      "kickoffUTC": "2026-12-18T08:40Z",
-      "kickoffMMT": "18 Dec, 03:10 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 3.0,
-        "l3_sot": 4.0,
-        "l3_total_shots": 14.0,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          3,
-          5,
-          7
-        ],
-        "recent_conceded": [
-          5,
-          1,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401892126",
-            "date": "12 Dec",
-            "leagueCode": "ALE",
-            "venue": "A",
-            "opponent": "Auckland",
-            "cornersWon": 3,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401892129",
-            "date": "06 Dec",
-            "leagueCode": "ALE",
-            "venue": "H",
-            "opponent": "Melbourne V",
-            "cornersWon": 5,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401892135",
-            "date": "21 Nov",
-            "leagueCode": "ALE",
-            "venue": "A",
-            "opponent": "Brisbane",
-            "cornersWon": 7,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 5.67,
-        "l3_conceded": 4.67,
-        "l3_sot": 4.0,
-        "l3_total_shots": 11.67,
-        "l3_blocked": 2.0,
-        "recent_corners": [
-          5,
-          5,
-          7
-        ],
-        "recent_conceded": [
-          2,
-          9,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401892127",
-            "date": "11 Dec",
-            "leagueCode": "ALE",
-            "venue": "H",
-            "opponent": "Melbourne C",
-            "cornersWon": 5,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401892130",
-            "date": "05 Dec",
-            "leagueCode": "ALE",
-            "venue": "A",
-            "opponent": "Western Sydney",
-            "cornersWon": 5,
-            "cornersConceded": 9
-          },
-          {
-            "id": "401892136",
-            "date": "21 Nov",
-            "leagueCode": "ALE",
-            "venue": "A",
-            "opponent": "CC Mariners",
-            "cornersWon": 7,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 3.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 5.0,
-          "away": 5.67,
-          "total": 10.67
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 7.67,
-          "away": 6.0,
-          "total": 13.67
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 3.0,
-          "away": 4.67,
-          "homePts": -0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 4.8,
-        "refExpAway": 4.3,
-        "refTotal": 9.1,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 3.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 10.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 13.67 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "Sydney FC (3.0) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
     {
       "id": "401888363",
       "leagueSlug": "tur.1",
@@ -842,20 +691,20 @@
       },
       "awayStats": {
         "sample_size": 3,
-        "l3_corners": 5.67,
-        "l3_conceded": 7.0,
-        "l3_sot": 8.33,
-        "l3_total_shots": 22.0,
-        "l3_blocked": 5.67,
+        "l3_corners": 6.33,
+        "l3_conceded": 5.0,
+        "l3_sot": 8.67,
+        "l3_total_shots": 22.67,
+        "l3_blocked": 5.33,
         "recent_corners": [
           9,
           4,
-          4
+          6
         ],
         "recent_conceded": [
           6,
           6,
-          9
+          3
         ],
         "recent_matches": [
           {
@@ -877,29 +726,29 @@
             "cornersConceded": 6
           },
           {
-            "id": "401932919",
-            "date": "01 Dec",
-            "leagueCode": "DFB",
+            "id": "401885043",
+            "date": "28 Nov",
+            "leagueCode": "BL2",
             "venue": "H",
-            "opponent": "Cologne",
-            "cornersWon": 4,
-            "cornersConceded": 9
+            "opponent": "Kaiserslautern",
+            "cornersWon": 6,
+            "cornersConceded": 3
           }
         ],
         "has_spike": false
       },
       "cn": {
-        "score": 4.5,
+        "score": 5.0,
         "maxScore": 7.0,
         "tier": "VALUE",
         "verdict": "VALUE BET",
         "targetLine": 9.5,
         "l1": {
-          "pts": 1.0,
+          "pts": 2.0,
           "max": 3.0,
           "home": 3.67,
-          "away": 5.67,
-          "total": 9.34
+          "away": 6.33,
+          "total": 10.0
         },
         "l2": {
           "pts": 2.0,
@@ -910,24 +759,24 @@
           "total": 22.67
         },
         "l3": {
-          "pts": 1.5,
+          "pts": 1.0,
           "max": 2.0,
           "home": 5.0,
-          "away": 7.0,
+          "away": 5.0,
           "homePts": 0.5,
-          "awayPts": 1.0
+          "awayPts": 0.5
         },
-        "refExpHome": 5.3,
-        "refExpAway": 5.3,
-        "refTotal": 10.6,
+        "refExpHome": 4.3,
+        "refExpAway": 5.7,
+        "refTotal": 10.0,
         "dominance": null,
         "hasSpike": false,
         "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
         "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.34 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "L3 ထောင့်ကန်ဘောပေါင်း 10.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
           "SOT+Blocked စုစုပေါင်း 22.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.0 / 7.0, +1.5)"
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (5.0 / 5.0, +1)"
         ]
       }
     },
