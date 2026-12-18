@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:51:18Z",
+  "generated_at": "2026-12-18T12:59:05Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -2939,10 +2939,10 @@
       "away_id": "5322",
       "score": 3.0,
       "ref_exp": 9.1,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 11,
+      "actual_away_corners": 3,
+      "actual_corners": 14,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
