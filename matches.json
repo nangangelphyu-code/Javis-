@@ -1,14 +1,165 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-19T04:34:52.445756+00:00",
-  "updatedAtMMT": "19 Dec 2026, 11:04 AM",
+  "updatedAtUTC": "2026-12-19T06:41:55.451842+00:00",
+  "updatedAtMMT": "19 Dec 2026, 01:11 PM",
   "leagueCount": 28,
-  "matchCount": 20,
+  "matchCount": 21,
   "goldenCount": 1,
   "valueCount": 10,
   "filteredLowDataCount": 0,
   "matches": [
+    {
+      "id": "401892119",
+      "leagueSlug": "aus.1",
+      "leagueCode": "ALE",
+      "leagueName": "A-League",
+      "leagueGroup": "high5",
+      "homeId": "11143",
+      "awayId": "5328",
+      "home": "Melbourne City FC",
+      "away": "Melbourne Victory",
+      "kickoffUTC": "2026-12-19T08:40Z",
+      "kickoffMMT": "19 Dec, 03:10 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.0,
+        "l3_conceded": 8.0,
+        "l3_sot": 2.33,
+        "l3_total_shots": 9.67,
+        "l3_blocked": 0.67,
+        "recent_corners": [
+          2,
+          7,
+          3
+        ],
+        "recent_conceded": [
+          5,
+          7,
+          12
+        ],
+        "recent_matches": [
+          {
+            "id": "401892127",
+            "date": "11 Dec",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Perth Glory",
+            "cornersWon": 2,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401892133",
+            "date": "27 Nov",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Macarthur",
+            "cornersWon": 7,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401892142",
+            "date": "07 Nov",
+            "leagueCode": "ALE",
+            "venue": "H",
+            "opponent": "Western Sydney",
+            "cornersWon": 3,
+            "cornersConceded": 12
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 5.67,
+        "l3_conceded": 5.0,
+        "l3_sot": 5.33,
+        "l3_total_shots": 14.67,
+        "l3_blocked": 4.67,
+        "recent_corners": [
+          7,
+          1,
+          9
+        ],
+        "recent_conceded": [
+          7,
+          5,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401892124",
+            "date": "12 Dec",
+            "leagueCode": "ALE",
+            "venue": "H",
+            "opponent": "Newcastle Jets",
+            "cornersWon": 7,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401892129",
+            "date": "06 Dec",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Sydney FC",
+            "cornersWon": 1,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401912738",
+            "date": "02 Dec",
+            "leagueCode": "AFC CHAMPIONS LEAGUE TWO",
+            "venue": "A",
+            "opponent": "FC Seoul",
+            "cornersWon": 9,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": true
+      },
+      "cn": {
+        "score": 3.5,
+        "maxScore": 7.0,
+        "tier": "RISKY",
+        "verdict": "RISKY",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 4.0,
+          "away": 5.67,
+          "total": 9.67
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 3.0,
+          "away": 10.0,
+          "total": 13.0
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 8.0,
+          "away": 5.0,
+          "homePts": 1.0,
+          "awayPts": 0.5
+        },
+        "refExpHome": 4.5,
+        "refExpAway": 6.8,
+        "refTotal": 11.3,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "Melbourne Victory ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 3.5/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.67 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 13.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (8.0 / 5.0, +1.5)"
+        ]
+      }
+    },
     {
       "id": "401879203",
       "leagueSlug": "eng.1",

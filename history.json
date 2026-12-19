@@ -1,9 +1,9 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "19 Dec 2026, 11:04 AM",
+  "updatedAtMMT": "19 Dec 2026, 01:11 PM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 759,
+    "totalGraded": 760,
     "pendingCount": 21,
     "picksSummary": {
       "hits": 183,
@@ -12,9 +12,9 @@
       "hitRate": 57.5
     },
     "allSummary": {
-      "hits": 411,
+      "hits": 412,
       "misses": 348,
-      "total": 759,
+      "total": 760,
       "hitRate": 54.2
     },
     "byTier": {
@@ -37,10 +37,10 @@
         "hitRate": 53.1
       },
       "NO_BET": {
-        "hits": 76,
+        "hits": 77,
         "misses": 79,
-        "total": 155,
-        "hitRate": 49.0
+        "total": 156,
+        "hitRate": 49.4
       }
     },
     "exactMode": {
@@ -800,6 +800,33 @@
       "isExtraTime": false
     },
     {
+      "id": "401892119",
+      "engineVersion": "4.1-cn-ultra-3L",
+      "leagueSlug": "aus.1",
+      "leagueCode": "ALE",
+      "leagueName": "A-League",
+      "homeId": "11143",
+      "awayId": "5328",
+      "home": "Melbourne City FC",
+      "away": "Melbourne Victory",
+      "kickoffUTC": "2026-12-19T08:40Z",
+      "kickoffMMT": "19 Dec, 03:10 PM",
+      "score": 3.5,
+      "tier": "RISKY",
+      "verdict": "RISKY",
+      "l2Mode": "exact",
+      "refTotal": 11.3,
+      "targetLine": 9.5,
+      "dominanceSide": null,
+      "hasSpike": true,
+      "status": "PENDING",
+      "actualHomeCorners": null,
+      "actualAwayCorners": null,
+      "actualTotal": null,
+      "grade": null,
+      "isExtraTime": false
+    },
+    {
       "id": "401892121",
       "engineVersion": "4.1-cn-ultra-3L",
       "leagueSlug": "aus.1",
@@ -819,12 +846,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 4,
+      "actualTotal": 11,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "19 Dec, 01:11 PM"
     },
     {
       "id": "401938809",
