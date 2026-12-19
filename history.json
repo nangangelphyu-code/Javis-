@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "19 Dec 2026, 09:08 AM",
+  "updatedAtMMT": "19 Dec 2026, 11:04 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 758,
-    "pendingCount": 22,
+    "totalGraded": 759,
+    "pendingCount": 21,
     "picksSummary": {
-      "hits": 182,
+      "hits": 183,
       "misses": 135,
-      "total": 317,
-      "hitRate": 57.4
+      "total": 318,
+      "hitRate": 57.5
     },
     "allSummary": {
-      "hits": 410,
+      "hits": 411,
       "misses": 348,
-      "total": 758,
-      "hitRate": 54.1
+      "total": 759,
+      "hitRate": 54.2
     },
     "byTier": {
       "GOLDEN": {
@@ -25,10 +25,10 @@
         "hitRate": 65.6
       },
       "VALUE": {
-        "hits": 142,
+        "hits": 143,
         "misses": 114,
-        "total": 256,
-        "hitRate": 55.5
+        "total": 257,
+        "hitRate": 55.6
       },
       "RISKY": {
         "hits": 152,
@@ -44,10 +44,10 @@
       }
     },
     "exactMode": {
-      "hits": 182,
+      "hits": 183,
       "misses": 135,
-      "total": 317,
-      "hitRate": 57.4
+      "total": 318,
+      "hitRate": 57.5
     },
     "fallbackMode": {
       "hits": 0,
@@ -225,20 +225,20 @@
         "hitRate": 50.0
       },
       {
+        "code": "MLS",
+        "name": "USA MLS",
+        "hits": 6,
+        "misses": 7,
+        "total": 13,
+        "hitRate": 46.2
+      },
+      {
         "code": "LG1",
         "name": "Ligue 1",
         "hits": 4,
         "misses": 5,
         "total": 9,
         "hitRate": 44.4
-      },
-      {
-        "code": "MLS",
-        "name": "USA MLS",
-        "hits": 5,
-        "misses": 7,
-        "total": 12,
-        "hitRate": 41.7
       },
       {
         "code": "ERE",
@@ -846,12 +846,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 10,
+      "actualAwayCorners": 3,
+      "actualTotal": 13,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "19 Dec, 11:04 AM"
     },
     {
       "id": "401880078",
