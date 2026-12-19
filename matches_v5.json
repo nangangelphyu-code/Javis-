@@ -1,157 +1,7 @@
 {
-  "generated_at": "2026-12-19T08:46:42Z",
+  "generated_at": "2026-12-19T10:40:01Z",
   "engine_version": "5.0-v42sync",
   "matches": [
-    {
-      "id": "401892119",
-      "league": "A-League",
-      "league_slug": "aus.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-19T08:40:00Z",
-      "home_team": "Melbourne City FC",
-      "away_team": "Melbourne Victory",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.0,
-        "away_l3_corners": 5.67,
-        "home_l3_chaos": 3.0,
-        "away_l3_chaos": 10.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 8.0,
-        "away_l3_conceded": 5.0,
-        "home_spike": false,
-        "away_spike": true,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "11 Dec",
-            "comp": "ALE",
-            "ha": "A",
-            "opp": "Perth Glory",
-            "cr": 2,
-            "con": 5
-          },
-          {
-            "date": "27 Nov",
-            "comp": "ALE",
-            "ha": "A",
-            "opp": "Macarthur",
-            "cr": 7,
-            "con": 7
-          },
-          {
-            "date": "07 Nov",
-            "comp": "ALE",
-            "ha": "H",
-            "opp": "Western Sydney",
-            "cr": 3,
-            "con": 12
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "12 Dec",
-            "comp": "ALE",
-            "ha": "H",
-            "opp": "Newcastle Jets",
-            "cr": 7,
-            "con": 7
-          },
-          {
-            "date": "06 Dec",
-            "comp": "ALE",
-            "ha": "A",
-            "opp": "Sydney FC",
-            "cr": 1,
-            "con": 5
-          },
-          {
-            "date": "02 Dec",
-            "comp": "AFC CHAMPIONS LEAGUE TWO",
-            "ha": "A",
-            "opp": "FC Seoul",
-            "cr": 9,
-            "con": 3
-          }
-        ]
-      }
-    },
-    {
-      "id": "401888217",
-      "league": "Turkish Super Lig",
-      "league_slug": "tur.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-19T10:30:00Z",
-      "home_team": "Konyaspor",
-      "away_team": "Eyupspor",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 2.33,
-        "away_l3_corners": 3.33,
-        "home_l3_chaos": 5.33,
-        "away_l3_chaos": 4.66,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.67,
-        "away_l3_conceded": 6.33,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "13 Dec",
-            "comp": "TUR",
-            "ha": "A",
-            "opp": "Goztepe",
-            "cr": 1,
-            "con": 3
-          },
-          {
-            "date": "05 Dec",
-            "comp": "TUR",
-            "ha": "H",
-            "opp": "Gaziantep",
-            "cr": 3,
-            "con": 8
-          },
-          {
-            "date": "27 Nov",
-            "comp": "TUR",
-            "ha": "A",
-            "opp": "Alanyaspor",
-            "cr": 3,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "12 Dec",
-            "comp": "TUR",
-            "ha": "H",
-            "opp": "Galatasaray",
-            "cr": 1,
-            "con": 2
-          },
-          {
-            "date": "06 Dec",
-            "comp": "TUR",
-            "ha": "A",
-            "opp": "Genclerbirli",
-            "cr": 4,
-            "con": 10
-          },
-          {
-            "date": "29 Nov",
-            "comp": "TUR",
-            "ha": "H",
-            "opp": "Istanbul BB",
-            "cr": 5,
-            "con": 7
-          }
-        ]
-      }
-    },
     {
       "id": "401885013",
       "league": "2. Bundesliga",
@@ -4278,81 +4128,6 @@
       }
     },
     {
-      "id": "401884699",
-      "league": "Bundesliga",
-      "league_slug": "ger.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-19T17:30:00Z",
-      "home_team": "RB Leipzig",
-      "away_team": "Borussia Dortmund",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 8.33,
-        "away_l3_corners": 6.0,
-        "home_l3_chaos": 16.33,
-        "away_l3_chaos": 7.67,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.0,
-        "away_l3_conceded": 5.33,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "12 Dec",
-            "comp": "BUN",
-            "ha": "A",
-            "opp": "Cologne",
-            "cr": 13,
-            "con": 4
-          },
-          {
-            "date": "09 Dec",
-            "comp": "UCL",
-            "ha": "A",
-            "opp": "Man Utd",
-            "cr": 5,
-            "con": 2
-          },
-          {
-            "date": "05 Dec",
-            "comp": "BUN",
-            "ha": "H",
-            "opp": "Mainz",
-            "cr": 7,
-            "con": 6
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "12 Dec",
-            "comp": "BUN",
-            "ha": "H",
-            "opp": "Augsburg",
-            "cr": 10,
-            "con": 8
-          },
-          {
-            "date": "10 Dec",
-            "comp": "UCL",
-            "ha": "H",
-            "opp": "Inter Milan",
-            "cr": 4,
-            "con": 6
-          },
-          {
-            "date": "06 Dec",
-            "comp": "BUN",
-            "ha": "A",
-            "opp": "Schalke",
-            "cr": 4,
-            "con": 2
-          }
-        ]
-      }
-    },
-    {
       "id": "401882760",
       "league": "La Liga",
       "league_slug": "esp.1",
@@ -4423,6 +4198,81 @@
             "opp": "Sabah",
             "cr": 7,
             "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401884699",
+      "league": "Bundesliga",
+      "league_slug": "ger.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "home_team": "RB Leipzig",
+      "away_team": "Borussia Dortmund",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.33,
+        "away_l3_corners": 6.0,
+        "home_l3_chaos": 16.33,
+        "away_l3_chaos": 7.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 5.33,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "12 Dec",
+            "comp": "BUN",
+            "ha": "A",
+            "opp": "Cologne",
+            "cr": 13,
+            "con": 4
+          },
+          {
+            "date": "09 Dec",
+            "comp": "UCL",
+            "ha": "A",
+            "opp": "Man Utd",
+            "cr": 5,
+            "con": 2
+          },
+          {
+            "date": "05 Dec",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Mainz",
+            "cr": 7,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "12 Dec",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Augsburg",
+            "cr": 10,
+            "con": 8
+          },
+          {
+            "date": "10 Dec",
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "Inter Milan",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "06 Dec",
+            "comp": "BUN",
+            "ha": "A",
+            "opp": "Schalke",
+            "cr": 4,
+            "con": 2
           }
         ]
       }
