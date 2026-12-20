@@ -1,12 +1,315 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-20T04:34:56.393507+00:00",
-  "updatedAtMMT": "20 Dec 2026, 11:04 AM",
+  "updatedAtUTC": "2026-12-20T06:43:55.518194+00:00",
+  "updatedAtMMT": "20 Dec 2026, 01:13 PM",
   "leagueCount": 28,
-  "matchCount": 0,
+  "matchCount": 2,
   "goldenCount": 0,
-  "valueCount": 0,
+  "valueCount": 2,
   "filteredLowDataCount": 0,
-  "matches": []
+  "matches": [
+    {
+      "id": "401892118",
+      "leagueSlug": "aus.1",
+      "leagueCode": "ALE",
+      "leagueName": "A-League",
+      "leagueGroup": "high5",
+      "homeId": "5321",
+      "awayId": "5323",
+      "home": "Adelaide United FC",
+      "away": "Newcastle Jets",
+      "kickoffUTC": "2026-12-20T08:00Z",
+      "kickoffMMT": "20 Dec, 02:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 6.33,
+        "l3_conceded": 3.67,
+        "l3_sot": 6.0,
+        "l3_total_shots": 17.33,
+        "l3_blocked": 4.67,
+        "recent_corners": [
+          10,
+          7,
+          2
+        ],
+        "recent_conceded": [
+          2,
+          4,
+          5
+        ],
+        "recent_matches": [
+          {
+            "id": "401892157",
+            "date": "15 Dec",
+            "leagueCode": "ALE",
+            "venue": "H",
+            "opponent": "Brisbane",
+            "cornersWon": 10,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401892128",
+            "date": "11 Dec",
+            "leagueCode": "ALE",
+            "venue": "H",
+            "opponent": "Macarthur",
+            "cornersWon": 7,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401892131",
+            "date": "06 Dec",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Wellington",
+            "cornersWon": 2,
+            "cornersConceded": 5
+          }
+        ],
+        "has_spike": true
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 4.67,
+        "l3_conceded": 6.67,
+        "l3_sot": 2.33,
+        "l3_total_shots": 9.0,
+        "l3_blocked": 2.33,
+        "recent_corners": [
+          7,
+          5,
+          2
+        ],
+        "recent_conceded": [
+          7,
+          6,
+          7
+        ],
+        "recent_matches": [
+          {
+            "id": "401892124",
+            "date": "12 Dec",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Melbourne V",
+            "cornersWon": 7,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401912595",
+            "date": "01 Dec",
+            "leagueCode": "AFC CHAMPIONS LEAGUE ELITE",
+            "venue": "A",
+            "opponent": "Vissel Kobe",
+            "cornersWon": 5,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401912609",
+            "date": "24 Nov",
+            "leagueCode": "AFC CHAMPIONS LEAGUE ELITE",
+            "venue": "H",
+            "opponent": "Kashiwa",
+            "cornersWon": 2,
+            "cornersConceded": 7
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 4.5,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 2.0,
+          "max": 3.0,
+          "home": 6.33,
+          "away": 4.67,
+          "total": 11.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 10.67,
+          "away": 4.66,
+          "total": 15.33
+        },
+        "l3": {
+          "pts": 0.5,
+          "max": 2.0,
+          "home": 3.67,
+          "away": 6.67,
+          "homePts": -0.5,
+          "awayPts": 1.0
+        },
+        "refExpHome": 6.5,
+        "refExpAway": 4.2,
+        "refTotal": 10.7,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "Adelaide United FC ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 11.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "SOT+Blocked စုစုပေါင်း 15.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (3.67 / 6.67, +0.5)"
+        ]
+      }
+    },
+    {
+      "id": "401880833",
+      "leagueSlug": "eng.3",
+      "leagueCode": "EFL1",
+      "leagueName": "England League One",
+      "leagueGroup": "global",
+      "homeId": "304",
+      "awayId": "309",
+      "home": "Mansfield Town",
+      "away": "Leyton Orient",
+      "kickoffUTC": "2026-12-22T19:45Z",
+      "kickoffMMT": "23 Dec, 02:15 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 6.0,
+        "l3_conceded": 4.33,
+        "l3_sot": 3.67,
+        "l3_total_shots": 16.67,
+        "l3_blocked": 5.0,
+        "recent_corners": [
+          4,
+          4,
+          10
+        ],
+        "recent_conceded": [
+          5,
+          3,
+          5
+        ],
+        "recent_matches": [
+          {
+            "id": "401880055",
+            "date": "19 Dec",
+            "leagueCode": "EFL1",
+            "venue": "A",
+            "opponent": "Plymouth",
+            "cornersWon": 4,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401880067",
+            "date": "12 Dec",
+            "leagueCode": "EFL1",
+            "venue": "H",
+            "opponent": "Wycombe",
+            "cornersWon": 4,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401933790",
+            "date": "05 Dec",
+            "leagueCode": "FAC",
+            "venue": "A",
+            "opponent": "Colchester",
+            "cornersWon": 10,
+            "cornersConceded": 5
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 5.67,
+        "l3_conceded": 5.33,
+        "l3_sot": 1.33,
+        "l3_total_shots": 13.67,
+        "l3_blocked": 6.0,
+        "recent_corners": [
+          6,
+          2,
+          9
+        ],
+        "recent_conceded": [
+          3,
+          3,
+          10
+        ],
+        "recent_matches": [
+          {
+            "id": "401880056",
+            "date": "19 Dec",
+            "leagueCode": "EFL1",
+            "venue": "H",
+            "opponent": "Notts County",
+            "cornersWon": 6,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401880703",
+            "date": "12 Dec",
+            "leagueCode": "EFL1",
+            "venue": "A",
+            "opponent": "Huddersfield",
+            "cornersWon": 2,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401933788",
+            "date": "05 Dec",
+            "leagueCode": "FAC",
+            "venue": "A",
+            "opponent": "Port Vale",
+            "cornersWon": 9,
+            "cornersConceded": 10
+          }
+        ],
+        "has_spike": true
+      },
+      "cn": {
+        "score": 5.5,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 2.0,
+          "max": 3.0,
+          "home": 6.0,
+          "away": 5.67,
+          "total": 11.67
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 8.67,
+          "away": 7.33,
+          "total": 16.0
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 4.33,
+          "away": 5.33,
+          "homePts": 0.5,
+          "awayPts": 1.0
+        },
+        "refExpHome": 5.7,
+        "refExpAway": 5.0,
+        "refTotal": 10.7,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "Leyton Orient ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 5.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 11.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "SOT+Blocked စုစုပေါင်း 16.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.33 / 5.33, +1.5)"
+        ]
+      }
+    }
+  ]
 }
