@@ -1,20 +1,20 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "21 Dec 2026, 05:10 AM",
+  "updatedAtMMT": "21 Dec 2026, 07:39 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 876,
-    "pendingCount": 2,
+    "totalGraded": 877,
+    "pendingCount": 1,
     "picksSummary": {
-      "hits": 216,
+      "hits": 217,
       "misses": 154,
-      "total": 370,
-      "hitRate": 58.4
+      "total": 371,
+      "hitRate": 58.5
     },
     "allSummary": {
-      "hits": 477,
+      "hits": 478,
       "misses": 399,
-      "total": 876,
+      "total": 877,
       "hitRate": 54.5
     },
     "byTier": {
@@ -25,10 +25,10 @@
         "hitRate": 64.0
       },
       "VALUE": {
-        "hits": 168,
+        "hits": 169,
         "misses": 127,
-        "total": 295,
-        "hitRate": 56.9
+        "total": 296,
+        "hitRate": 57.1
       },
       "RISKY": {
         "hits": 174,
@@ -44,10 +44,10 @@
       }
     },
     "exactMode": {
-      "hits": 216,
+      "hits": 217,
       "misses": 154,
-      "total": 370,
-      "hitRate": 58.4
+      "total": 371,
+      "hitRate": 58.5
     },
     "fallbackMode": {
       "hits": 0,
@@ -153,6 +153,14 @@
         "hitRate": 57.1
       },
       {
+        "code": "POR",
+        "name": "Primeira Liga",
+        "hits": 4,
+        "misses": 3,
+        "total": 7,
+        "hitRate": 57.1
+      },
+      {
         "code": "TUR",
         "name": "Turkish Super Lig",
         "hits": 4,
@@ -206,14 +214,6 @@
         "hits": 6,
         "misses": 6,
         "total": 12,
-        "hitRate": 50.0
-      },
-      {
-        "code": "POR",
-        "name": "Primeira Liga",
-        "hits": 3,
-        "misses": 3,
-        "total": 6,
         "hitRate": 50.0
       },
       {
@@ -306,12 +306,13 @@
       "targetLine": 9.5,
       "dominanceSide": "AWAY",
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 10,
+      "actualAwayCorners": 7,
+      "actualTotal": 17,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "21 Dec, 07:39 AM"
     },
     {
       "id": "401882763",
