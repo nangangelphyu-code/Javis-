@@ -1,7 +1,82 @@
 {
-  "generated_at": "2026-12-21T02:58:13Z",
+  "generated_at": "2026-12-21T05:04:10Z",
   "engine_version": "5.0-v42sync",
   "matches": [
+    {
+      "id": "401892117",
+      "league": "A-League",
+      "league_slug": "aus.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-21T08:00:00Z",
+      "home_team": "Macarthur FC",
+      "away_team": "Central Coast Mariners FC",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.33,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 7.33,
+        "away_l3_chaos": 7.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.0,
+        "away_l3_conceded": 5.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "11 Dec",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Adelaide Utd",
+            "cr": 4,
+            "con": 7
+          },
+          {
+            "date": "27 Nov",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "Melbourne C",
+            "cr": 7,
+            "con": 7
+          },
+          {
+            "date": "22 Nov",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Wellington",
+            "cr": 2,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "12 Dec",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "Brisbane",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "28 Nov",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "Auckland",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "21 Nov",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "Perth Glory",
+            "cr": 3,
+            "con": 7
+          }
+        ]
+      }
+    },
     {
       "id": "401880833",
       "league": "England League One",
