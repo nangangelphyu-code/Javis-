@@ -1,14 +1,165 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-21T04:54:59.909764+00:00",
-  "updatedAtMMT": "21 Dec 2026, 11:24 AM",
+  "updatedAtUTC": "2026-12-21T07:12:07.486068+00:00",
+  "updatedAtMMT": "21 Dec 2026, 01:42 PM",
   "leagueCount": 28,
-  "matchCount": 1,
+  "matchCount": 2,
   "goldenCount": 0,
   "valueCount": 1,
   "filteredLowDataCount": 0,
   "matches": [
+    {
+      "id": "401892117",
+      "leagueSlug": "aus.1",
+      "leagueCode": "ALE",
+      "leagueName": "A-League",
+      "leagueGroup": "high5",
+      "homeId": "19340",
+      "awayId": "5325",
+      "home": "Macarthur FC",
+      "away": "Central Coast Mariners FC",
+      "kickoffUTC": "2026-12-21T08:00Z",
+      "kickoffMMT": "21 Dec, 02:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.33,
+        "l3_conceded": 7.0,
+        "l3_sot": 4.0,
+        "l3_total_shots": 9.33,
+        "l3_blocked": 3.33,
+        "recent_corners": [
+          4,
+          7,
+          2
+        ],
+        "recent_conceded": [
+          7,
+          7,
+          7
+        ],
+        "recent_matches": [
+          {
+            "id": "401892128",
+            "date": "11 Dec",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Adelaide Utd",
+            "cornersWon": 4,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401892133",
+            "date": "27 Nov",
+            "leagueCode": "ALE",
+            "venue": "H",
+            "opponent": "Melbourne C",
+            "cornersWon": 7,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401892134",
+            "date": "22 Nov",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Wellington",
+            "cornersWon": 2,
+            "cornersConceded": 7
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 4.67,
+        "l3_conceded": 5.0,
+        "l3_sot": 3.0,
+        "l3_total_shots": 14.0,
+        "l3_blocked": 4.0,
+        "recent_corners": [
+          7,
+          4,
+          3
+        ],
+        "recent_conceded": [
+          5,
+          3,
+          7
+        ],
+        "recent_matches": [
+          {
+            "id": "401892125",
+            "date": "12 Dec",
+            "leagueCode": "ALE",
+            "venue": "H",
+            "opponent": "Brisbane",
+            "cornersWon": 7,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401892132",
+            "date": "28 Nov",
+            "leagueCode": "ALE",
+            "venue": "H",
+            "opponent": "Auckland",
+            "cornersWon": 4,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401892136",
+            "date": "21 Nov",
+            "leagueCode": "ALE",
+            "venue": "H",
+            "opponent": "Perth Glory",
+            "cornersWon": 3,
+            "cornersConceded": 7
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 3.5,
+        "maxScore": 7.0,
+        "tier": "RISKY",
+        "verdict": "RISKY",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 4.33,
+          "away": 4.67,
+          "total": 9.0
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 7.33,
+          "away": 7.0,
+          "total": 14.33
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 7.0,
+          "away": 5.0,
+          "homePts": 1.0,
+          "awayPts": 0.5
+        },
+        "refExpHome": 4.7,
+        "refExpAway": 5.8,
+        "refTotal": 10.5,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 3.5/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.0 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 14.33 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.0 / 5.0, +1.5)"
+        ]
+      }
+    },
     {
       "id": "401880833",
       "leagueSlug": "eng.3",
