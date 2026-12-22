@@ -1,21 +1,21 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "23 Dec 2026, 03:08 AM",
+  "updatedAtMMT": "23 Dec 2026, 05:05 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 884,
-    "pendingCount": 3,
+    "totalGraded": 886,
+    "pendingCount": 1,
     "picksSummary": {
-      "hits": 218,
+      "hits": 220,
       "misses": 156,
-      "total": 374,
-      "hitRate": 58.3
+      "total": 376,
+      "hitRate": 58.5
     },
     "allSummary": {
-      "hits": 481,
+      "hits": 483,
       "misses": 403,
-      "total": 884,
-      "hitRate": 54.4
+      "total": 886,
+      "hitRate": 54.5
     },
     "byTier": {
       "GOLDEN": {
@@ -25,10 +25,10 @@
         "hitRate": 64.0
       },
       "VALUE": {
-        "hits": 170,
+        "hits": 172,
         "misses": 129,
-        "total": 299,
-        "hitRate": 56.9
+        "total": 301,
+        "hitRate": 57.1
       },
       "RISKY": {
         "hits": 176,
@@ -44,10 +44,10 @@
       }
     },
     "exactMode": {
-      "hits": 218,
+      "hits": 220,
       "misses": 156,
-      "total": 374,
-      "hitRate": 58.3
+      "total": 376,
+      "hitRate": 58.5
     },
     "fallbackMode": {
       "hits": 0,
@@ -105,6 +105,14 @@
         "hitRate": 66.7
       },
       {
+        "code": "POR",
+        "name": "Primeira Liga",
+        "hits": 6,
+        "misses": 3,
+        "total": 9,
+        "hitRate": 66.7
+      },
+      {
         "code": "LL2",
         "name": "La Liga 2",
         "hits": 4,
@@ -119,14 +127,6 @@
         "misses": 8,
         "total": 23,
         "hitRate": 65.2
-      },
-      {
-        "code": "POR",
-        "name": "Primeira Liga",
-        "hits": 5,
-        "misses": 3,
-        "total": 8,
-        "hitRate": 62.5
       },
       {
         "code": "CHP",
@@ -193,20 +193,20 @@
         "hitRate": 55.6
       },
       {
+        "code": "EFL1",
+        "name": "England League One",
+        "hits": 14,
+        "misses": 12,
+        "total": 26,
+        "hitRate": 53.8
+      },
+      {
         "code": "UCL",
         "name": "Champions League",
         "hits": 11,
         "misses": 10,
         "total": 21,
         "hitRate": 52.4
-      },
-      {
-        "code": "EFL1",
-        "name": "England League One",
-        "hits": 13,
-        "misses": 12,
-        "total": 25,
-        "hitRate": 52.0
       },
       {
         "code": "UECL",
@@ -306,12 +306,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 7,
+      "actualAwayCorners": 8,
+      "actualTotal": 15,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "23 Dec, 05:05 AM"
     },
     {
       "id": "401885363",
@@ -333,12 +334,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 10,
+      "actualAwayCorners": 5,
+      "actualTotal": 15,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "23 Dec, 05:05 AM"
     },
     {
       "id": "401885362",
