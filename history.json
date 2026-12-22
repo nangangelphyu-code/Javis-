@@ -1,20 +1,20 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "22 Dec 2026, 05:05 AM",
+  "updatedAtMMT": "22 Dec 2026, 07:18 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 883,
-    "pendingCount": 2,
+    "totalGraded": 884,
+    "pendingCount": 1,
     "picksSummary": {
-      "hits": 217,
+      "hits": 218,
       "misses": 156,
-      "total": 373,
-      "hitRate": 58.2
+      "total": 374,
+      "hitRate": 58.3
     },
     "allSummary": {
-      "hits": 480,
+      "hits": 481,
       "misses": 403,
-      "total": 883,
+      "total": 884,
       "hitRate": 54.4
     },
     "byTier": {
@@ -25,10 +25,10 @@
         "hitRate": 64.0
       },
       "VALUE": {
-        "hits": 169,
+        "hits": 170,
         "misses": 129,
-        "total": 298,
-        "hitRate": 56.7
+        "total": 299,
+        "hitRate": 56.9
       },
       "RISKY": {
         "hits": 176,
@@ -44,10 +44,10 @@
       }
     },
     "exactMode": {
-      "hits": 217,
+      "hits": 218,
       "misses": 156,
-      "total": 373,
-      "hitRate": 58.2
+      "total": 374,
+      "hitRate": 58.3
     },
     "fallbackMode": {
       "hits": 0,
@@ -121,6 +121,14 @@
         "hitRate": 65.2
       },
       {
+        "code": "POR",
+        "name": "Primeira Liga",
+        "hits": 5,
+        "misses": 3,
+        "total": 8,
+        "hitRate": 62.5
+      },
+      {
         "code": "CHP",
         "name": "Championship",
         "hits": 25,
@@ -142,14 +150,6 @@
         "hits": 12,
         "misses": 9,
         "total": 21,
-        "hitRate": 57.1
-      },
-      {
-        "code": "POR",
-        "name": "Primeira Liga",
-        "hits": 4,
-        "misses": 3,
-        "total": 7,
         "hitRate": 57.1
       },
       {
@@ -306,12 +306,13 @@
       "targetLine": 9.5,
       "dominanceSide": "AWAY",
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 0,
+      "actualAwayCorners": 12,
+      "actualTotal": 12,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "22 Dec, 07:18 AM"
     },
     {
       "id": "401879202",
