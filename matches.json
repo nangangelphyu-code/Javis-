@@ -1,8 +1,8 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-23T20:34:11.509758+00:00",
-  "updatedAtMMT": "24 Dec 2026, 03:04 AM",
+  "updatedAtUTC": "2026-12-23T22:35:35.684821+00:00",
+  "updatedAtMMT": "24 Dec 2026, 05:05 AM",
   "leagueCount": 28,
   "matchCount": 52,
   "goldenCount": 14,
@@ -1365,6 +1365,1532 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 15.34 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
           "SOT+Blocked စုစုပေါင်း 22.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "AFC Bournemouth (3.67) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
+        ]
+      }
+    },
+    {
+      "id": "401880076",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "365",
+      "awayId": "392",
+      "home": "Blackburn Rovers",
+      "away": "Birmingham City",
+      "kickoffUTC": "2026-12-26T15:00Z",
+      "kickoffMMT": "26 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 5.0,
+        "l3_conceded": 4.33,
+        "l3_sot": 4.0,
+        "l3_total_shots": 12.67,
+        "l3_blocked": 5.0,
+        "recent_corners": [
+          5,
+          4,
+          6
+        ],
+        "recent_conceded": [
+          7,
+          5,
+          1
+        ],
+        "recent_matches": [
+          {
+            "id": "401880081",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Southampton",
+            "cornersWon": 5,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401880100",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Derby",
+            "cornersWon": 4,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401880111",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Norwich City",
+            "cornersWon": 6,
+            "cornersConceded": 1
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 4.67,
+        "l3_conceded": 3.33,
+        "l3_sot": 3.0,
+        "l3_total_shots": 12.0,
+        "l3_blocked": 3.0,
+        "recent_corners": [
+          12,
+          2,
+          0
+        ],
+        "recent_conceded": [
+          2,
+          5,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401880088",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "West Ham",
+            "cornersWon": 12,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401880095",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Portsmouth",
+            "cornersWon": 2,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401880112",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Watford",
+            "cornersWon": 0,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": true
+      },
+      "cn": {
+        "score": 2.0,
+        "maxScore": 7.0,
+        "tier": "NO_BET",
+        "verdict": "NO BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 5.0,
+          "away": 4.67,
+          "total": 9.67
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 9.0,
+          "away": 6.0,
+          "total": 15.0
+        },
+        "l3": {
+          "pts": 0.0,
+          "max": 2.0,
+          "home": 4.33,
+          "away": 3.33,
+          "homePts": 0.5,
+          "awayPts": -0.5
+        },
+        "refExpHome": 4.2,
+        "refExpAway": 4.5,
+        "refTotal": 8.7,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "Birmingham City ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 2.0/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.67 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 15.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "Birmingham City (3.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
+        ]
+      }
+    },
+    {
+      "id": "401880074",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "347",
+      "awayId": "391",
+      "home": "Cardiff City",
+      "away": "Millwall",
+      "kickoffUTC": "2026-12-26T15:00Z",
+      "kickoffMMT": "26 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 10.0,
+        "l3_conceded": 4.33,
+        "l3_sot": 9.67,
+        "l3_total_shots": 22.33,
+        "l3_blocked": 7.33,
+        "recent_corners": [
+          6,
+          15,
+          9
+        ],
+        "recent_conceded": [
+          3,
+          4,
+          6
+        ],
+        "recent_matches": [
+          {
+            "id": "401880087",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Bristol City",
+            "cornersWon": 6,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401880098",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Southampton",
+            "cornersWon": 15,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401880107",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "West Brom",
+            "cornersWon": 9,
+            "cornersConceded": 6
+          }
+        ],
+        "has_spike": true
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 8.0,
+        "l3_conceded": 5.67,
+        "l3_sot": 4.33,
+        "l3_total_shots": 15.0,
+        "l3_blocked": 3.33,
+        "recent_corners": [
+          15,
+          4,
+          5
+        ],
+        "recent_conceded": [
+          2,
+          6,
+          9
+        ],
+        "recent_matches": [
+          {
+            "id": "401880083",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Charlton",
+            "cornersWon": 15,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401880089",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Wolves",
+            "cornersWon": 4,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401880110",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Sheffield Utd",
+            "cornersWon": 5,
+            "cornersConceded": 9
+          }
+        ],
+        "has_spike": true
+      },
+      "cn": {
+        "score": 6.5,
+        "maxScore": 7.0,
+        "tier": "GOLDEN",
+        "verdict": "GOLDEN BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 3.0,
+          "max": 3.0,
+          "home": 10.0,
+          "away": 8.0,
+          "total": 18.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 17.0,
+          "away": 7.66,
+          "total": 24.66
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 4.33,
+          "away": 5.67,
+          "homePts": 0.5,
+          "awayPts": 1.0
+        },
+        "refExpHome": 7.8,
+        "refExpAway": 6.2,
+        "refTotal": 14.0,
+        "dominance": {
+          "side": "HOME",
+          "team": "Cardiff City",
+          "teamAvg": 10.0,
+          "oppConceded": 5.67,
+          "gap": 2.0,
+          "expTeam": 7.8,
+          "note": "Cardiff City တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 10.0 လုံးအထိ အားသာနေပြီး ပြိုင်ဘက်ကလည်း ပျမ်းမျှ 5.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Home Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+        },
+        "hasSpike": true,
+        "spikeNote": "Cardiff City နှင့် Millwall ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.5/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 18.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 24.66 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.33 / 5.67, +1.5)"
+        ]
+      }
+    },
+    {
+      "id": "401880073",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "372",
+      "awayId": "376",
+      "home": "Charlton Athletic",
+      "away": "Southampton",
+      "kickoffUTC": "2026-12-26T15:00Z",
+      "kickoffMMT": "26 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 3.0,
+        "l3_conceded": 9.67,
+        "l3_sot": 2.0,
+        "l3_total_shots": 7.0,
+        "l3_blocked": 2.33,
+        "recent_corners": [
+          2,
+          4,
+          3
+        ],
+        "recent_conceded": [
+          15,
+          7,
+          7
+        ],
+        "recent_matches": [
+          {
+            "id": "401880083",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Millwall",
+            "cornersWon": 2,
+            "cornersConceded": 15
+          },
+          {
+            "id": "401880097",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Swansea",
+            "cornersWon": 4,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401880105",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Wrexham",
+            "cornersWon": 3,
+            "cornersConceded": 7
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 6.33,
+        "l3_conceded": 7.67,
+        "l3_sot": 6.0,
+        "l3_total_shots": 19.0,
+        "l3_blocked": 6.0,
+        "recent_corners": [
+          7,
+          4,
+          8
+        ],
+        "recent_conceded": [
+          5,
+          15,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401880081",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Blackburn",
+            "cornersWon": 7,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401880098",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Cardiff",
+            "cornersWon": 4,
+            "cornersConceded": 15
+          },
+          {
+            "id": "401880101",
+            "date": "10 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Burnley",
+            "cornersWon": 8,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 5.0,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 3.0,
+          "away": 6.33,
+          "total": 9.33
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 4.33,
+          "away": 12.0,
+          "total": 16.33
+        },
+        "l3": {
+          "pts": 2.0,
+          "max": 2.0,
+          "home": 9.67,
+          "away": 7.67,
+          "homePts": 1.0,
+          "awayPts": 1.0
+        },
+        "refExpHome": 5.3,
+        "refExpAway": 8.0,
+        "refTotal": 13.3,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.33 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 16.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (9.67 / 7.67, +2)"
+        ]
+      }
+    },
+    {
+      "id": "401880072",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "314",
+      "awayId": "383",
+      "home": "Lincoln City",
+      "away": "West Bromwich Albion",
+      "kickoffUTC": "2026-12-26T15:00Z",
+      "kickoffMMT": "26 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.0,
+        "l3_conceded": 5.67,
+        "l3_sot": 4.67,
+        "l3_total_shots": 11.67,
+        "l3_blocked": 1.67,
+        "recent_corners": [
+          7,
+          3,
+          2
+        ],
+        "recent_conceded": [
+          6,
+          2,
+          9
+        ],
+        "recent_matches": [
+          {
+            "id": "401880085",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Derby",
+            "cornersWon": 7,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401880096",
+            "date": "13 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Norwich City",
+            "cornersWon": 3,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401880103",
+            "date": "10 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Stoke",
+            "cornersWon": 2,
+            "cornersConceded": 9
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 8.33,
+        "l3_conceded": 4.0,
+        "l3_sot": 5.67,
+        "l3_total_shots": 18.67,
+        "l3_blocked": 6.33,
+        "recent_corners": [
+          7,
+          12,
+          6
+        ],
+        "recent_conceded": [
+          1,
+          2,
+          9
+        ],
+        "recent_matches": [
+          {
+            "id": "401880078",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Sheffield Utd",
+            "cornersWon": 7,
+            "cornersConceded": 1
+          },
+          {
+            "id": "401880091",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Stoke",
+            "cornersWon": 12,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401880107",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Cardiff",
+            "cornersWon": 6,
+            "cornersConceded": 9
+          }
+        ],
+        "has_spike": true
+      },
+      "cn": {
+        "score": 6.5,
+        "maxScore": 7.0,
+        "tier": "GOLDEN",
+        "verdict": "GOLDEN BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 3.0,
+          "max": 3.0,
+          "home": 4.0,
+          "away": 8.33,
+          "total": 12.33
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 6.34,
+          "away": 12.0,
+          "total": 18.34
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 5.67,
+          "away": 4.0,
+          "homePts": 1.0,
+          "awayPts": 0.5
+        },
+        "refExpHome": 4.0,
+        "refExpAway": 7.0,
+        "refTotal": 11.0,
+        "dominance": {
+          "side": "AWAY",
+          "team": "West Bromwich Albion",
+          "teamAvg": 8.33,
+          "oppConceded": 5.67,
+          "gap": 4.3,
+          "expTeam": 7.0,
+          "note": "West Bromwich Albion တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 8.33 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 5.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+        },
+        "hasSpike": true,
+        "spikeNote": "West Bromwich Albion ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.5/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 12.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 18.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.67 / 4.0, +1.5)"
+        ]
+      }
+    },
+    {
+      "id": "401880071",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "385",
+      "awayId": "395",
+      "home": "Portsmouth",
+      "away": "Watford",
+      "kickoffUTC": "2026-12-26T15:00Z",
+      "kickoffMMT": "26 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.67,
+        "l3_conceded": 5.33,
+        "l3_sot": 2.0,
+        "l3_total_shots": 12.0,
+        "l3_blocked": 4.0,
+        "recent_corners": [
+          4,
+          5,
+          5
+        ],
+        "recent_conceded": [
+          6,
+          2,
+          8
+        ],
+        "recent_matches": [
+          {
+            "id": "401880084",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Boro",
+            "cornersWon": 4,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401880095",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Birmingham",
+            "cornersWon": 5,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401880102",
+            "date": "10 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Preston",
+            "cornersWon": 5,
+            "cornersConceded": 8
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 4.67,
+        "l3_conceded": 4.67,
+        "l3_sot": 6.33,
+        "l3_total_shots": 17.0,
+        "l3_blocked": 5.0,
+        "recent_corners": [
+          6,
+          5,
+          3
+        ],
+        "recent_conceded": [
+          10,
+          4,
+          0
+        ],
+        "recent_matches": [
+          {
+            "id": "401880079",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Bolton",
+            "cornersWon": 6,
+            "cornersConceded": 10
+          },
+          {
+            "id": "401880093",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "QPR",
+            "cornersWon": 5,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401880112",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Birmingham",
+            "cornersWon": 3,
+            "cornersConceded": 0
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 4.5,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 4.67,
+          "away": 4.67,
+          "total": 9.34
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 6.0,
+          "away": 11.33,
+          "total": 17.33
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 5.33,
+          "away": 4.67,
+          "homePts": 1.0,
+          "awayPts": 0.5
+        },
+        "refExpHome": 4.7,
+        "refExpAway": 5.0,
+        "refTotal": 9.7,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.34 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 17.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.33 / 4.67, +1.5)"
+        ]
+      }
+    },
+    {
+      "id": "401880070",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "394",
+      "awayId": "374",
+      "home": "Preston North End",
+      "away": "Derby County",
+      "kickoffUTC": "2026-12-26T15:00Z",
+      "kickoffMMT": "26 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 7.67,
+        "l3_conceded": 5.0,
+        "l3_sot": 2.67,
+        "l3_total_shots": 9.0,
+        "l3_blocked": 4.0,
+        "recent_corners": [
+          5,
+          10,
+          8
+        ],
+        "recent_conceded": [
+          6,
+          4,
+          5
+        ],
+        "recent_matches": [
+          {
+            "id": "401880080",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Swansea",
+            "cornersWon": 5,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401880094",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Boro",
+            "cornersWon": 10,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401880102",
+            "date": "10 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Portsmouth",
+            "cornersWon": 8,
+            "cornersConceded": 5
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 6.33,
+        "l3_conceded": 4.67,
+        "l3_sot": 4.67,
+        "l3_total_shots": 14.67,
+        "l3_blocked": 4.67,
+        "recent_corners": [
+          6,
+          5,
+          8
+        ],
+        "recent_conceded": [
+          7,
+          4,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401880085",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Lincoln City",
+            "cornersWon": 6,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401880100",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Blackburn",
+            "cornersWon": 5,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401880104",
+            "date": "10 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Bristol City",
+            "cornersWon": 8,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 6.0,
+        "maxScore": 7.0,
+        "tier": "GOLDEN",
+        "verdict": "GOLDEN BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 3.0,
+          "max": 3.0,
+          "home": 7.67,
+          "away": 6.33,
+          "total": 14.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 6.67,
+          "away": 9.34,
+          "total": 16.01
+        },
+        "l3": {
+          "pts": 1.0,
+          "max": 2.0,
+          "home": 5.0,
+          "away": 4.67,
+          "homePts": 0.5,
+          "awayPts": 0.5
+        },
+        "refExpHome": 6.2,
+        "refExpAway": 5.7,
+        "refTotal": 11.9,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.0/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 14.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 16.01 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (5.0 / 4.67, +1)"
+        ]
+      }
+    },
+    {
+      "id": "401880069",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "334",
+      "awayId": "333",
+      "home": "Queens Park Rangers",
+      "away": "Bristol City",
+      "kickoffUTC": "2026-12-26T15:00Z",
+      "kickoffMMT": "26 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 5.0,
+        "l3_conceded": 4.33,
+        "l3_sot": 3.0,
+        "l3_total_shots": 12.67,
+        "l3_blocked": 4.67,
+        "recent_corners": [
+          4,
+          4,
+          7
+        ],
+        "recent_conceded": [
+          3,
+          5,
+          5
+        ],
+        "recent_matches": [
+          {
+            "id": "401880077",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Wrexham",
+            "cornersWon": 4,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401880093",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Watford",
+            "cornersWon": 4,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401880109",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Wolves",
+            "cornersWon": 7,
+            "cornersConceded": 5
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 3.0,
+        "l3_conceded": 6.33,
+        "l3_sot": 4.0,
+        "l3_total_shots": 11.0,
+        "l3_blocked": 3.67,
+        "recent_corners": [
+          3,
+          3,
+          3
+        ],
+        "recent_conceded": [
+          6,
+          5,
+          8
+        ],
+        "recent_matches": [
+          {
+            "id": "401880087",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Cardiff",
+            "cornersWon": 3,
+            "cornersConceded": 6
+          },
+          {
+            "id": "401880090",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "West Ham",
+            "cornersWon": 3,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401880104",
+            "date": "10 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Derby",
+            "cornersWon": 3,
+            "cornersConceded": 8
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 4.5,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 5.0,
+          "away": 3.0,
+          "total": 8.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 7.67,
+          "away": 7.67,
+          "total": 15.34
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 4.33,
+          "away": 6.33,
+          "homePts": 0.5,
+          "awayPts": 1.0
+        },
+        "refExpHome": 5.7,
+        "refExpAway": 3.7,
+        "refTotal": 9.4,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 8.0 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 15.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.33 / 6.33, +1.5)"
+        ]
+      }
+    },
+    {
+      "id": "401879680",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "336",
+      "awayId": "352",
+      "home": "Stoke City",
+      "away": "Wrexham",
+      "kickoffUTC": "2026-12-26T15:00Z",
+      "kickoffMMT": "26 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.67,
+        "l3_conceded": 6.33,
+        "l3_sot": 5.0,
+        "l3_total_shots": 10.67,
+        "l3_blocked": 3.0,
+        "recent_corners": [
+          3,
+          2,
+          9
+        ],
+        "recent_conceded": [
+          5,
+          12,
+          2
+        ],
+        "recent_matches": [
+          {
+            "id": "401880086",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Burnley",
+            "cornersWon": 3,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401880091",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "West Brom",
+            "cornersWon": 2,
+            "cornersConceded": 12
+          },
+          {
+            "id": "401880103",
+            "date": "10 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Lincoln City",
+            "cornersWon": 9,
+            "cornersConceded": 2
+          }
+        ],
+        "has_spike": true
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 5.0,
+        "l3_conceded": 3.0,
+        "l3_sot": 4.0,
+        "l3_total_shots": 11.67,
+        "l3_blocked": 2.67,
+        "recent_corners": [
+          3,
+          5,
+          7
+        ],
+        "recent_conceded": [
+          4,
+          2,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401880077",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "QPR",
+            "cornersWon": 3,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401880099",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Bolton",
+            "cornersWon": 5,
+            "cornersConceded": 2
+          },
+          {
+            "id": "401880105",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Charlton",
+            "cornersWon": 7,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 2.5,
+        "maxScore": 7.0,
+        "tier": "NO_BET",
+        "verdict": "NO BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 1.0,
+          "max": 3.0,
+          "home": 4.67,
+          "away": 5.0,
+          "total": 9.67
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 8.0,
+          "away": 6.67,
+          "total": 14.67
+        },
+        "l3": {
+          "pts": 0.5,
+          "max": 2.0,
+          "home": 6.33,
+          "away": 3.0,
+          "homePts": 1.0,
+          "awayPts": -0.5
+        },
+        "refExpHome": 3.8,
+        "refExpAway": 5.7,
+        "refTotal": 9.5,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "Stoke City ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "စုစုပေါင်း 2.5/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.67 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 14.67 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (6.33 / 3.0, +0.5)"
+        ]
+      }
+    },
+    {
+      "id": "401879679",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "371",
+      "awayId": "381",
+      "home": "West Ham United",
+      "away": "Norwich City",
+      "kickoffUTC": "2026-12-26T15:00Z",
+      "kickoffMMT": "26 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 4.33,
+        "l3_conceded": 5.67,
+        "l3_sot": 4.67,
+        "l3_total_shots": 15.67,
+        "l3_blocked": 4.0,
+        "recent_corners": [
+          2,
+          5,
+          6
+        ],
+        "recent_conceded": [
+          12,
+          3,
+          2
+        ],
+        "recent_matches": [
+          {
+            "id": "401880088",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Birmingham",
+            "cornersWon": 2,
+            "cornersConceded": 12
+          },
+          {
+            "id": "401880090",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Bristol City",
+            "cornersWon": 5,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401880106",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Boro",
+            "cornersWon": 6,
+            "cornersConceded": 2
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 2.0,
+        "l3_conceded": 6.33,
+        "l3_sot": 4.0,
+        "l3_total_shots": 9.67,
+        "l3_blocked": 3.67,
+        "recent_corners": [
+          3,
+          2,
+          1
+        ],
+        "recent_conceded": [
+          10,
+          3,
+          6
+        ],
+        "recent_matches": [
+          {
+            "id": "401880082",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Wolves",
+            "cornersWon": 3,
+            "cornersConceded": 10
+          },
+          {
+            "id": "401880096",
+            "date": "13 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Lincoln City",
+            "cornersWon": 2,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401880111",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Blackburn",
+            "cornersWon": 1,
+            "cornersConceded": 6
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 4.0,
+        "maxScore": 7.0,
+        "tier": "RISKY",
+        "verdict": "RISKY",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 0.0,
+          "max": 3.0,
+          "home": 4.33,
+          "away": 2.0,
+          "total": 6.33
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 8.67,
+          "away": 7.67,
+          "total": 16.34
+        },
+        "l3": {
+          "pts": 2.0,
+          "max": 2.0,
+          "home": 5.67,
+          "away": 6.33,
+          "homePts": 1.0,
+          "awayPts": 1.0
+        },
+        "refExpHome": 5.3,
+        "refExpAway": 3.8,
+        "refTotal": 9.1,
+        "dominance": null,
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 6.33 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
+          "SOT+Blocked စုစုပေါင်း 16.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.67 / 6.33, +2)"
+        ]
+      }
+    },
+    {
+      "id": "401879678",
+      "leagueSlug": "eng.2",
+      "leagueCode": "CHP",
+      "leagueName": "Championship",
+      "leagueGroup": "high5",
+      "homeId": "380",
+      "awayId": "318",
+      "home": "Wolverhampton Wanderers",
+      "away": "Swansea City",
+      "kickoffUTC": "2026-12-26T15:00Z",
+      "kickoffMMT": "26 Dec, 09:30 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 7.0,
+        "l3_conceded": 4.67,
+        "l3_sot": 4.67,
+        "l3_total_shots": 20.67,
+        "l3_blocked": 6.33,
+        "recent_corners": [
+          10,
+          6,
+          5
+        ],
+        "recent_conceded": [
+          3,
+          4,
+          7
+        ],
+        "recent_matches": [
+          {
+            "id": "401880082",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Norwich City",
+            "cornersWon": 10,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401880089",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Millwall",
+            "cornersWon": 6,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401880109",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "QPR",
+            "cornersWon": 5,
+            "cornersConceded": 7
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 9.0,
+        "l3_conceded": 4.0,
+        "l3_sot": 4.67,
+        "l3_total_shots": 16.0,
+        "l3_blocked": 4.33,
+        "recent_corners": [
+          6,
+          7,
+          14
+        ],
+        "recent_conceded": [
+          5,
+          4,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401880080",
+            "date": "19 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Preston",
+            "cornersWon": 6,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401880097",
+            "date": "12 Dec",
+            "leagueCode": "CHP",
+            "venue": "A",
+            "opponent": "Charlton",
+            "cornersWon": 7,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401880108",
+            "date": "09 Dec",
+            "leagueCode": "CHP",
+            "venue": "H",
+            "opponent": "Bolton",
+            "cornersWon": 14,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": true
+      },
+      "cn": {
+        "score": 6.0,
+        "maxScore": 7.0,
+        "tier": "GOLDEN",
+        "verdict": "GOLDEN BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 3.0,
+          "max": 3.0,
+          "home": 7.0,
+          "away": 9.0,
+          "total": 16.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 11.0,
+          "away": 9.0,
+          "total": 20.0
+        },
+        "l3": {
+          "pts": 1.0,
+          "max": 2.0,
+          "home": 4.67,
+          "away": 4.0,
+          "homePts": 0.5,
+          "awayPts": 0.5
+        },
+        "refExpHome": 5.5,
+        "refExpAway": 6.8,
+        "refTotal": 12.3,
+        "dominance": null,
+        "hasSpike": true,
+        "spikeNote": "Swansea City ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.0/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 16.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 20.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (4.67 / 4.0, +1)"
         ]
       }
     },
@@ -3201,1532 +4727,6 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 11.34 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
           "SOT+Blocked စုစုပေါင်း 18.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (4.0 / 4.67, +1)"
-        ]
-      }
-    },
-    {
-      "id": "401880076",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "365",
-      "awayId": "392",
-      "home": "Blackburn Rovers",
-      "away": "Birmingham City",
-      "kickoffUTC": "2026-12-26T15:00Z",
-      "kickoffMMT": "26 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 4.33,
-        "l3_sot": 4.0,
-        "l3_total_shots": 12.67,
-        "l3_blocked": 5.0,
-        "recent_corners": [
-          5,
-          4,
-          6
-        ],
-        "recent_conceded": [
-          7,
-          5,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401880081",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Southampton",
-            "cornersWon": 5,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401880100",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Derby",
-            "cornersWon": 4,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401880111",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Norwich City",
-            "cornersWon": 6,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 3.33,
-        "l3_sot": 3.0,
-        "l3_total_shots": 12.0,
-        "l3_blocked": 3.0,
-        "recent_corners": [
-          12,
-          2,
-          0
-        ],
-        "recent_conceded": [
-          2,
-          5,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401880088",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "West Ham",
-            "cornersWon": 12,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401880095",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Portsmouth",
-            "cornersWon": 2,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401880112",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Watford",
-            "cornersWon": 0,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 2.0,
-        "maxScore": 7.0,
-        "tier": "NO_BET",
-        "verdict": "NO BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 5.0,
-          "away": 4.67,
-          "total": 9.67
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 9.0,
-          "away": 6.0,
-          "total": 15.0
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 4.33,
-          "away": 3.33,
-          "homePts": 0.5,
-          "awayPts": -0.5
-        },
-        "refExpHome": 4.2,
-        "refExpAway": 4.5,
-        "refTotal": 8.7,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Birmingham City ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 2.0/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.67 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 15.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "Birmingham City (3.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
-    {
-      "id": "401880074",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "347",
-      "awayId": "391",
-      "home": "Cardiff City",
-      "away": "Millwall",
-      "kickoffUTC": "2026-12-26T15:00Z",
-      "kickoffMMT": "26 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 10.0,
-        "l3_conceded": 4.33,
-        "l3_sot": 9.67,
-        "l3_total_shots": 22.33,
-        "l3_blocked": 7.33,
-        "recent_corners": [
-          6,
-          15,
-          9
-        ],
-        "recent_conceded": [
-          3,
-          4,
-          6
-        ],
-        "recent_matches": [
-          {
-            "id": "401880087",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Bristol City",
-            "cornersWon": 6,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401880098",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Southampton",
-            "cornersWon": 15,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401880107",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "West Brom",
-            "cornersWon": 9,
-            "cornersConceded": 6
-          }
-        ],
-        "has_spike": true
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 8.0,
-        "l3_conceded": 5.67,
-        "l3_sot": 4.33,
-        "l3_total_shots": 15.0,
-        "l3_blocked": 3.33,
-        "recent_corners": [
-          15,
-          4,
-          5
-        ],
-        "recent_conceded": [
-          2,
-          6,
-          9
-        ],
-        "recent_matches": [
-          {
-            "id": "401880083",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Charlton",
-            "cornersWon": 15,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401880089",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Wolves",
-            "cornersWon": 4,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401880110",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Sheffield Utd",
-            "cornersWon": 5,
-            "cornersConceded": 9
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 6.5,
-        "maxScore": 7.0,
-        "tier": "GOLDEN",
-        "verdict": "GOLDEN BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 10.0,
-          "away": 8.0,
-          "total": 18.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 17.0,
-          "away": 7.66,
-          "total": 24.66
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 4.33,
-          "away": 5.67,
-          "homePts": 0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 7.8,
-        "refExpAway": 6.2,
-        "refTotal": 14.0,
-        "dominance": {
-          "side": "HOME",
-          "team": "Cardiff City",
-          "teamAvg": 10.0,
-          "oppConceded": 5.67,
-          "gap": 2.0,
-          "expTeam": 7.8,
-          "note": "Cardiff City တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 10.0 လုံးအထိ အားသာနေပြီး ပြိုင်ဘက်ကလည်း ပျမ်းမျှ 5.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Home Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": true,
-        "spikeNote": "Cardiff City နှင့် Millwall ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.5/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 18.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 24.66 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.33 / 5.67, +1.5)"
-        ]
-      }
-    },
-    {
-      "id": "401880073",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "372",
-      "awayId": "376",
-      "home": "Charlton Athletic",
-      "away": "Southampton",
-      "kickoffUTC": "2026-12-26T15:00Z",
-      "kickoffMMT": "26 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 3.0,
-        "l3_conceded": 9.67,
-        "l3_sot": 2.0,
-        "l3_total_shots": 7.0,
-        "l3_blocked": 2.33,
-        "recent_corners": [
-          2,
-          4,
-          3
-        ],
-        "recent_conceded": [
-          15,
-          7,
-          7
-        ],
-        "recent_matches": [
-          {
-            "id": "401880083",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Millwall",
-            "cornersWon": 2,
-            "cornersConceded": 15
-          },
-          {
-            "id": "401880097",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Swansea",
-            "cornersWon": 4,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401880105",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Wrexham",
-            "cornersWon": 3,
-            "cornersConceded": 7
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.33,
-        "l3_conceded": 7.67,
-        "l3_sot": 6.0,
-        "l3_total_shots": 19.0,
-        "l3_blocked": 6.0,
-        "recent_corners": [
-          7,
-          4,
-          8
-        ],
-        "recent_conceded": [
-          5,
-          15,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401880081",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Blackburn",
-            "cornersWon": 7,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401880098",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Cardiff",
-            "cornersWon": 4,
-            "cornersConceded": 15
-          },
-          {
-            "id": "401880101",
-            "date": "10 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Burnley",
-            "cornersWon": 8,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 5.0,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 3.0,
-          "away": 6.33,
-          "total": 9.33
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 4.33,
-          "away": 12.0,
-          "total": 16.33
-        },
-        "l3": {
-          "pts": 2.0,
-          "max": 2.0,
-          "home": 9.67,
-          "away": 7.67,
-          "homePts": 1.0,
-          "awayPts": 1.0
-        },
-        "refExpHome": 5.3,
-        "refExpAway": 8.0,
-        "refTotal": 13.3,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.33 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 16.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (9.67 / 7.67, +2)"
-        ]
-      }
-    },
-    {
-      "id": "401880072",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "314",
-      "awayId": "383",
-      "home": "Lincoln City",
-      "away": "West Bromwich Albion",
-      "kickoffUTC": "2026-12-26T15:00Z",
-      "kickoffMMT": "26 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.0,
-        "l3_conceded": 5.67,
-        "l3_sot": 4.67,
-        "l3_total_shots": 11.67,
-        "l3_blocked": 1.67,
-        "recent_corners": [
-          7,
-          3,
-          2
-        ],
-        "recent_conceded": [
-          6,
-          2,
-          9
-        ],
-        "recent_matches": [
-          {
-            "id": "401880085",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Derby",
-            "cornersWon": 7,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401880096",
-            "date": "13 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Norwich City",
-            "cornersWon": 3,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401880103",
-            "date": "10 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Stoke",
-            "cornersWon": 2,
-            "cornersConceded": 9
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 8.33,
-        "l3_conceded": 4.0,
-        "l3_sot": 5.67,
-        "l3_total_shots": 18.67,
-        "l3_blocked": 6.33,
-        "recent_corners": [
-          7,
-          12,
-          6
-        ],
-        "recent_conceded": [
-          1,
-          2,
-          9
-        ],
-        "recent_matches": [
-          {
-            "id": "401880078",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Sheffield Utd",
-            "cornersWon": 7,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401880091",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Stoke",
-            "cornersWon": 12,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401880107",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Cardiff",
-            "cornersWon": 6,
-            "cornersConceded": 9
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 6.5,
-        "maxScore": 7.0,
-        "tier": "GOLDEN",
-        "verdict": "GOLDEN BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 4.0,
-          "away": 8.33,
-          "total": 12.33
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.34,
-          "away": 12.0,
-          "total": 18.34
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 5.67,
-          "away": 4.0,
-          "homePts": 1.0,
-          "awayPts": 0.5
-        },
-        "refExpHome": 4.0,
-        "refExpAway": 7.0,
-        "refTotal": 11.0,
-        "dominance": {
-          "side": "AWAY",
-          "team": "West Bromwich Albion",
-          "teamAvg": 8.33,
-          "oppConceded": 5.67,
-          "gap": 4.3,
-          "expTeam": 7.0,
-          "note": "West Bromwich Albion တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 8.33 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 5.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": true,
-        "spikeNote": "West Bromwich Albion ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.5/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 12.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 18.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.67 / 4.0, +1.5)"
-        ]
-      }
-    },
-    {
-      "id": "401880071",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "385",
-      "awayId": "395",
-      "home": "Portsmouth",
-      "away": "Watford",
-      "kickoffUTC": "2026-12-26T15:00Z",
-      "kickoffMMT": "26 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 5.33,
-        "l3_sot": 2.0,
-        "l3_total_shots": 12.0,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          4,
-          5,
-          5
-        ],
-        "recent_conceded": [
-          6,
-          2,
-          8
-        ],
-        "recent_matches": [
-          {
-            "id": "401880084",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Boro",
-            "cornersWon": 4,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401880095",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Birmingham",
-            "cornersWon": 5,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401880102",
-            "date": "10 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Preston",
-            "cornersWon": 5,
-            "cornersConceded": 8
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 4.67,
-        "l3_sot": 6.33,
-        "l3_total_shots": 17.0,
-        "l3_blocked": 5.0,
-        "recent_corners": [
-          6,
-          5,
-          3
-        ],
-        "recent_conceded": [
-          10,
-          4,
-          0
-        ],
-        "recent_matches": [
-          {
-            "id": "401880079",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Bolton",
-            "cornersWon": 6,
-            "cornersConceded": 10
-          },
-          {
-            "id": "401880093",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "QPR",
-            "cornersWon": 5,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401880112",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Birmingham",
-            "cornersWon": 3,
-            "cornersConceded": 0
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 4.5,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 4.67,
-          "away": 4.67,
-          "total": 9.34
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.0,
-          "away": 11.33,
-          "total": 17.33
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 5.33,
-          "away": 4.67,
-          "homePts": 1.0,
-          "awayPts": 0.5
-        },
-        "refExpHome": 4.7,
-        "refExpAway": 5.0,
-        "refTotal": 9.7,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.34 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 17.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.33 / 4.67, +1.5)"
-        ]
-      }
-    },
-    {
-      "id": "401880070",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "394",
-      "awayId": "374",
-      "home": "Preston North End",
-      "away": "Derby County",
-      "kickoffUTC": "2026-12-26T15:00Z",
-      "kickoffMMT": "26 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 7.67,
-        "l3_conceded": 5.0,
-        "l3_sot": 2.67,
-        "l3_total_shots": 9.0,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          5,
-          10,
-          8
-        ],
-        "recent_conceded": [
-          6,
-          4,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401880080",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Swansea",
-            "cornersWon": 5,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401880094",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Boro",
-            "cornersWon": 10,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401880102",
-            "date": "10 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Portsmouth",
-            "cornersWon": 8,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.33,
-        "l3_conceded": 4.67,
-        "l3_sot": 4.67,
-        "l3_total_shots": 14.67,
-        "l3_blocked": 4.67,
-        "recent_corners": [
-          6,
-          5,
-          8
-        ],
-        "recent_conceded": [
-          7,
-          4,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401880085",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Lincoln City",
-            "cornersWon": 6,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401880100",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Blackburn",
-            "cornersWon": 5,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401880104",
-            "date": "10 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Bristol City",
-            "cornersWon": 8,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 6.0,
-        "maxScore": 7.0,
-        "tier": "GOLDEN",
-        "verdict": "GOLDEN BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 7.67,
-          "away": 6.33,
-          "total": 14.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.67,
-          "away": 9.34,
-          "total": 16.01
-        },
-        "l3": {
-          "pts": 1.0,
-          "max": 2.0,
-          "home": 5.0,
-          "away": 4.67,
-          "homePts": 0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 6.2,
-        "refExpAway": 5.7,
-        "refTotal": 11.9,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.0/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 14.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 16.01 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (5.0 / 4.67, +1)"
-        ]
-      }
-    },
-    {
-      "id": "401880069",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "334",
-      "awayId": "333",
-      "home": "Queens Park Rangers",
-      "away": "Bristol City",
-      "kickoffUTC": "2026-12-26T15:00Z",
-      "kickoffMMT": "26 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 4.33,
-        "l3_sot": 3.0,
-        "l3_total_shots": 12.67,
-        "l3_blocked": 4.67,
-        "recent_corners": [
-          4,
-          4,
-          7
-        ],
-        "recent_conceded": [
-          3,
-          5,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401880077",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Wrexham",
-            "cornersWon": 4,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401880093",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Watford",
-            "cornersWon": 4,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401880109",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Wolves",
-            "cornersWon": 7,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 3.0,
-        "l3_conceded": 6.33,
-        "l3_sot": 4.0,
-        "l3_total_shots": 11.0,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          3,
-          3,
-          3
-        ],
-        "recent_conceded": [
-          6,
-          5,
-          8
-        ],
-        "recent_matches": [
-          {
-            "id": "401880087",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Cardiff",
-            "cornersWon": 3,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401880090",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "West Ham",
-            "cornersWon": 3,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401880104",
-            "date": "10 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Derby",
-            "cornersWon": 3,
-            "cornersConceded": 8
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 4.5,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 5.0,
-          "away": 3.0,
-          "total": 8.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 7.67,
-          "away": 7.67,
-          "total": 15.34
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 4.33,
-          "away": 6.33,
-          "homePts": 0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 5.7,
-        "refExpAway": 3.7,
-        "refTotal": 9.4,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 8.0 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 15.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.33 / 6.33, +1.5)"
-        ]
-      }
-    },
-    {
-      "id": "401879680",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "336",
-      "awayId": "352",
-      "home": "Stoke City",
-      "away": "Wrexham",
-      "kickoffUTC": "2026-12-26T15:00Z",
-      "kickoffMMT": "26 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 6.33,
-        "l3_sot": 5.0,
-        "l3_total_shots": 10.67,
-        "l3_blocked": 3.0,
-        "recent_corners": [
-          3,
-          2,
-          9
-        ],
-        "recent_conceded": [
-          5,
-          12,
-          2
-        ],
-        "recent_matches": [
-          {
-            "id": "401880086",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Burnley",
-            "cornersWon": 3,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401880091",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "West Brom",
-            "cornersWon": 2,
-            "cornersConceded": 12
-          },
-          {
-            "id": "401880103",
-            "date": "10 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Lincoln City",
-            "cornersWon": 9,
-            "cornersConceded": 2
-          }
-        ],
-        "has_spike": true
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 3.0,
-        "l3_sot": 4.0,
-        "l3_total_shots": 11.67,
-        "l3_blocked": 2.67,
-        "recent_corners": [
-          3,
-          5,
-          7
-        ],
-        "recent_conceded": [
-          4,
-          2,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401880077",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "QPR",
-            "cornersWon": 3,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401880099",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Bolton",
-            "cornersWon": 5,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401880105",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Charlton",
-            "cornersWon": 7,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 2.5,
-        "maxScore": 7.0,
-        "tier": "NO_BET",
-        "verdict": "NO BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 4.67,
-          "away": 5.0,
-          "total": 9.67
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 8.0,
-          "away": 6.67,
-          "total": 14.67
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 6.33,
-          "away": 3.0,
-          "homePts": 1.0,
-          "awayPts": -0.5
-        },
-        "refExpHome": 3.8,
-        "refExpAway": 5.7,
-        "refTotal": 9.5,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Stoke City ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 2.5/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.67 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 14.67 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (6.33 / 3.0, +0.5)"
-        ]
-      }
-    },
-    {
-      "id": "401879679",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "371",
-      "awayId": "381",
-      "home": "West Ham United",
-      "away": "Norwich City",
-      "kickoffUTC": "2026-12-26T15:00Z",
-      "kickoffMMT": "26 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.33,
-        "l3_conceded": 5.67,
-        "l3_sot": 4.67,
-        "l3_total_shots": 15.67,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          2,
-          5,
-          6
-        ],
-        "recent_conceded": [
-          12,
-          3,
-          2
-        ],
-        "recent_matches": [
-          {
-            "id": "401880088",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Birmingham",
-            "cornersWon": 2,
-            "cornersConceded": 12
-          },
-          {
-            "id": "401880090",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Bristol City",
-            "cornersWon": 5,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401880106",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Boro",
-            "cornersWon": 6,
-            "cornersConceded": 2
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 2.0,
-        "l3_conceded": 6.33,
-        "l3_sot": 4.0,
-        "l3_total_shots": 9.67,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          3,
-          2,
-          1
-        ],
-        "recent_conceded": [
-          10,
-          3,
-          6
-        ],
-        "recent_matches": [
-          {
-            "id": "401880082",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Wolves",
-            "cornersWon": 3,
-            "cornersConceded": 10
-          },
-          {
-            "id": "401880096",
-            "date": "13 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Lincoln City",
-            "cornersWon": 2,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401880111",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Blackburn",
-            "cornersWon": 1,
-            "cornersConceded": 6
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 4.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 0.0,
-          "max": 3.0,
-          "home": 4.33,
-          "away": 2.0,
-          "total": 6.33
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 8.67,
-          "away": 7.67,
-          "total": 16.34
-        },
-        "l3": {
-          "pts": 2.0,
-          "max": 2.0,
-          "home": 5.67,
-          "away": 6.33,
-          "homePts": 1.0,
-          "awayPts": 1.0
-        },
-        "refExpHome": 5.3,
-        "refExpAway": 3.8,
-        "refTotal": 9.1,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 6.33 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
-          "SOT+Blocked စုစုပေါင်း 16.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.67 / 6.33, +2)"
-        ]
-      }
-    },
-    {
-      "id": "401879678",
-      "leagueSlug": "eng.2",
-      "leagueCode": "CHP",
-      "leagueName": "Championship",
-      "leagueGroup": "high5",
-      "homeId": "380",
-      "awayId": "318",
-      "home": "Wolverhampton Wanderers",
-      "away": "Swansea City",
-      "kickoffUTC": "2026-12-26T15:00Z",
-      "kickoffMMT": "26 Dec, 09:30 PM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 7.0,
-        "l3_conceded": 4.67,
-        "l3_sot": 4.67,
-        "l3_total_shots": 20.67,
-        "l3_blocked": 6.33,
-        "recent_corners": [
-          10,
-          6,
-          5
-        ],
-        "recent_conceded": [
-          3,
-          4,
-          7
-        ],
-        "recent_matches": [
-          {
-            "id": "401880082",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Norwich City",
-            "cornersWon": 10,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401880089",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Millwall",
-            "cornersWon": 6,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401880109",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "QPR",
-            "cornersWon": 5,
-            "cornersConceded": 7
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 9.0,
-        "l3_conceded": 4.0,
-        "l3_sot": 4.67,
-        "l3_total_shots": 16.0,
-        "l3_blocked": 4.33,
-        "recent_corners": [
-          6,
-          7,
-          14
-        ],
-        "recent_conceded": [
-          5,
-          4,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401880080",
-            "date": "19 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Preston",
-            "cornersWon": 6,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401880097",
-            "date": "12 Dec",
-            "leagueCode": "CHP",
-            "venue": "A",
-            "opponent": "Charlton",
-            "cornersWon": 7,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401880108",
-            "date": "09 Dec",
-            "leagueCode": "CHP",
-            "venue": "H",
-            "opponent": "Bolton",
-            "cornersWon": 14,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 6.0,
-        "maxScore": 7.0,
-        "tier": "GOLDEN",
-        "verdict": "GOLDEN BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 7.0,
-          "away": 9.0,
-          "total": 16.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 11.0,
-          "away": 9.0,
-          "total": 20.0
-        },
-        "l3": {
-          "pts": 1.0,
-          "max": 2.0,
-          "home": 4.67,
-          "away": 4.0,
-          "homePts": 0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 5.5,
-        "refExpAway": 6.8,
-        "refTotal": 12.3,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Swansea City ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.0/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 16.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 20.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (4.67 / 4.0, +1)"
         ]
       }
     },
