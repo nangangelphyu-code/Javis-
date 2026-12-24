@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:59:34Z",
+  "generated_at": "2026-12-24T07:11:35Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -797,6 +797,91 @@
             "opp": "Celta Vigo",
             "cr": 3,
             "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401885351",
+      "formula_ver": "v4.2",
+      "league": "Primeira Liga",
+      "league_slug": "por.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-27T15:30:00Z",
+      "home_team": "Santa Clara",
+      "away_team": "Estrela",
+      "home_id": "12215",
+      "away_id": "21610",
+      "score": 4.5,
+      "ref_exp": 12.5,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.33,
+        "away_l3_corners": 3.0,
+        "home_l3_chaos": 9.33,
+        "away_l3_chaos": 3.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 8.67,
+        "away_l3_conceded": 5.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "21 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Vitória ",
+            "cr": 10,
+            "con": 7
+          },
+          {
+            "date": "12 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Estoril",
+            "cr": 10,
+            "con": 7
+          },
+          {
+            "date": "06 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "FC Porto",
+            "cr": 5,
+            "con": 12
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "21 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Maritimo",
+            "cr": 6,
+            "con": 1
+          },
+          {
+            "date": "14 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "FC Porto",
+            "cr": 2,
+            "con": 7
+          },
+          {
+            "date": "06 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Gil Vicente",
+            "cr": 1,
+            "con": 7
           }
         ]
       }
