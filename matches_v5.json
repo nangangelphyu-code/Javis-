@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:57:38Z",
+  "generated_at": "2026-12-24T04:59:34Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -1428,81 +1428,6 @@
       }
     },
     {
-      "id": "401878903",
-      "league": "Belgian Pro League",
-      "league_slug": "bel.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "KV Kortrijk",
-      "away_team": "Cercle Brugge KSV",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.67,
-        "away_l3_corners": 5.33,
-        "home_l3_chaos": 5.33,
-        "away_l3_chaos": 6.33,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 5.67,
-        "away_l3_conceded": 7.0,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "BEL",
-            "ha": "A",
-            "opp": "Sint-Truidense",
-            "cr": 5,
-            "con": 6
-          },
-          {
-            "date": "12 Dec",
-            "comp": "BEL",
-            "ha": "H",
-            "opp": "Lommel SK",
-            "cr": 7,
-            "con": 2
-          },
-          {
-            "date": "28 Nov",
-            "comp": "BEL",
-            "ha": "A",
-            "opp": "OH Leuven",
-            "cr": 2,
-            "con": 9
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "BEL",
-            "ha": "H",
-            "opp": "Zulte-Waregem",
-            "cr": 6,
-            "con": 2
-          },
-          {
-            "date": "13 Dec",
-            "comp": "BEL",
-            "ha": "A",
-            "opp": "Waasland-Beveren",
-            "cr": 4,
-            "con": 15
-          },
-          {
-            "date": "28 Nov",
-            "comp": "BEL",
-            "ha": "H",
-            "opp": "KV Mechelen",
-            "cr": 6,
-            "con": 4
-          }
-        ]
-      }
-    },
-    {
       "id": "401880049",
       "league": "England League One",
       "league_slug": "eng.3",
@@ -2398,6 +2323,81 @@
             "opp": "Stockport",
             "cr": 5,
             "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878903",
+      "league": "Belgian Pro League",
+      "league_slug": "bel.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "KV Kortrijk",
+      "away_team": "Cercle Brugge KSV",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 5.33,
+        "away_l3_chaos": 6.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 7.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "BEL",
+            "ha": "A",
+            "opp": "Sint-Truidense",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "12 Dec",
+            "comp": "BEL",
+            "ha": "H",
+            "opp": "Lommel SK",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "28 Nov",
+            "comp": "BEL",
+            "ha": "A",
+            "opp": "OH Leuven",
+            "cr": 2,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "BEL",
+            "ha": "H",
+            "opp": "Zulte-Waregem",
+            "cr": 6,
+            "con": 2
+          },
+          {
+            "date": "13 Dec",
+            "comp": "BEL",
+            "ha": "A",
+            "opp": "Waasland-Beveren",
+            "cr": 4,
+            "con": 15
+          },
+          {
+            "date": "28 Nov",
+            "comp": "BEL",
+            "ha": "H",
+            "opp": "KV Mechelen",
+            "cr": 6,
+            "con": 4
           }
         ]
       }
