@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:58:01Z",
+  "generated_at": "2026-12-26T05:47:14Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -3973,6 +3973,231 @@
             "opp": "Real Madrid",
             "cr": 9,
             "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401944096",
+      "league": "Liga MX",
+      "league_slug": "mex.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-09T01:00:00Z",
+      "home_team": "Atlante",
+      "away_team": "Querétaro",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.33,
+        "away_l3_corners": 6.0,
+        "home_l3_chaos": 7.0,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 4.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "21 Nov",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Tijuana",
+            "cr": 9,
+            "con": 5
+          },
+          {
+            "date": "07 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Santos",
+            "cr": 3,
+            "con": 6
+          },
+          {
+            "date": "01 Nov",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Guadalajara",
+            "cr": 4,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "23 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Necaxa",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "15 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Monterrey",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "09 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Puebla",
+            "cr": 9,
+            "con": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "401943976",
+      "league": "Liga MX",
+      "league_slug": "mex.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-09T03:00:00Z",
+      "home_team": "Atlas",
+      "away_team": "León",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.0,
+        "away_l3_corners": 4.33,
+        "home_l3_chaos": 12.0,
+        "away_l3_chaos": 9.34,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 8.67,
+        "away_l3_conceded": 5.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Toluca",
+            "cr": 10,
+            "con": 10
+          },
+          {
+            "date": "26 Nov",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Toluca",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "21 Nov",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Juárez",
+            "cr": 9,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Cruz Azul",
+            "cr": 3,
+            "con": 8
+          },
+          {
+            "date": "27 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Cruz Azul",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "22 Nov",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Santos",
+            "cr": 5,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401944065",
+      "league": "Liga MX",
+      "league_slug": "mex.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-09T03:00:00Z",
+      "home_team": "FC Juárez",
+      "away_team": "Cruz Azul",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 4.33,
+        "home_l3_chaos": 8.33,
+        "away_l3_chaos": 10.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 9.0,
+        "away_l3_conceded": 5.0,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "21 Nov",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Atlas",
+            "cr": 9,
+            "con": 9
+          },
+          {
+            "date": "07 Nov",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Atl. San Luis",
+            "cr": 3,
+            "con": 8
+          },
+          {
+            "date": "31 Oct",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Queretaro",
+            "cr": 2,
+            "con": 10
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "14 Dec",
+            "comp": "LMX",
+            "ha": "A",
+            "opp": "Guadalajara",
+            "cr": 4,
+            "con": 11
+          },
+          {
+            "date": "11 Dec",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Guadalajara",
+            "cr": 8,
+            "con": 2
+          },
+          {
+            "date": "06 Dec",
+            "comp": "LMX",
+            "ha": "H",
+            "opp": "Toluca",
+            "cr": 1,
+            "con": 2
           }
         ]
       }
