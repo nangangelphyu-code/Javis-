@@ -1,157 +1,7 @@
 {
-  "generated_at": "2026-12-26T05:47:14Z",
+  "generated_at": "2026-12-26T11:07:18Z",
   "engine_version": "5.0-v42sync",
   "matches": [
-    {
-      "id": "401892116",
-      "league": "A-League",
-      "league_slug": "aus.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T08:40:00Z",
-      "home_team": "Western Sydney Wanderers FC",
-      "away_team": "Newcastle Jets",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 5.33,
-        "away_l3_corners": 7.0,
-        "home_l3_chaos": 8.66,
-        "away_l3_chaos": 7.33,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.0,
-        "away_l3_conceded": 7.67,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "ALE",
-            "ha": "A",
-            "opp": "Brisbane",
-            "cr": 2,
-            "con": 5
-          },
-          {
-            "date": "13 Dec",
-            "comp": "ALE",
-            "ha": "H",
-            "opp": "Wellington",
-            "cr": 5,
-            "con": 2
-          },
-          {
-            "date": "05 Dec",
-            "comp": "ALE",
-            "ha": "H",
-            "opp": "Perth Glory",
-            "cr": 9,
-            "con": 5
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "ALE",
-            "ha": "A",
-            "opp": "Adelaide Utd",
-            "cr": 9,
-            "con": 10
-          },
-          {
-            "date": "12 Dec",
-            "comp": "ALE",
-            "ha": "A",
-            "opp": "Melbourne V",
-            "cr": 7,
-            "con": 7
-          },
-          {
-            "date": "01 Dec",
-            "comp": "AFC CHAMPIONS LEAGUE ELITE",
-            "ha": "A",
-            "opp": "Vissel Kobe",
-            "cr": 5,
-            "con": 6
-          }
-        ]
-      }
-    },
-    {
-      "id": "401878737",
-      "league": "Premier League",
-      "league_slug": "eng.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T12:30:00Z",
-      "home_team": "Aston Villa",
-      "away_team": "Leeds United",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.33,
-        "away_l3_corners": 3.67,
-        "home_l3_chaos": 11.33,
-        "away_l3_chaos": 6.67,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 5.67,
-        "away_l3_conceded": 4.0,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "22 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Chelsea",
-            "cr": 0,
-            "con": 8
-          },
-          {
-            "date": "13 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Coventry",
-            "cr": 6,
-            "con": 4
-          },
-          {
-            "date": "09 Dec",
-            "comp": "UCL",
-            "ha": "H",
-            "opp": "PSG",
-            "cr": 7,
-            "con": 5
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Fulham",
-            "cr": 5,
-            "con": 1
-          },
-          {
-            "date": "12 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Liverpool",
-            "cr": 3,
-            "con": 9
-          },
-          {
-            "date": "05 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Ipswich",
-            "cr": 3,
-            "con": 2
-          }
-        ]
-      }
-    },
     {
       "id": "401880075",
       "league": "Championship",
@@ -378,1051 +228,76 @@
       }
     },
     {
-      "id": "401879197",
+      "id": "401878737",
       "league": "Premier League",
       "league_slug": "eng.1",
       "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Everton",
-      "away_team": "Sunderland",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.67,
-        "away_l3_corners": 5.0,
-        "home_l3_chaos": 8.33,
-        "away_l3_chaos": 7.34,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 2.33,
-        "away_l3_conceded": 4.0,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Nottm Forest",
-            "cr": 3,
-            "con": 4
-          },
-          {
-            "date": "18 Dec",
-            "comp": "EFL",
-            "ha": "A",
-            "opp": "Fleetwood Town",
-            "cr": 5,
-            "con": 2
-          },
-          {
-            "date": "13 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Brighton",
-            "cr": 6,
-            "con": 1
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "C Palace",
-            "cr": 7,
-            "con": 2
-          },
-          {
-            "date": "17 Dec",
-            "comp": "EFL",
-            "ha": "A",
-            "opp": "C Palace",
-            "cr": 5,
-            "con": 8
-          },
-          {
-            "date": "13 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Nottm Forest",
-            "cr": 3,
-            "con": 2
-          }
-        ]
-      }
-    },
-    {
-      "id": "401878734",
-      "league": "Premier League",
-      "league_slug": "eng.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Fulham",
-      "away_team": "Brighton & Hove Albion",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.67,
-        "away_l3_corners": 6.33,
-        "home_l3_chaos": 10.0,
-        "away_l3_chaos": 12.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 6.0,
-        "away_l3_conceded": 4.33,
-        "home_spike": true,
-        "away_spike": true,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Leeds",
-            "cr": 1,
-            "con": 5
-          },
-          {
-            "date": "12 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Brentford",
-            "cr": 8,
-            "con": 2
-          },
-          {
-            "date": "06 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Everton",
-            "cr": 5,
-            "con": 11
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Ipswich",
-            "cr": 12,
-            "con": 1
-          },
-          {
-            "date": "18 Dec",
-            "comp": "UECL",
-            "ha": "A",
-            "opp": "Panathinaikos",
-            "cr": 6,
-            "con": 6
-          },
-          {
-            "date": "13 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Everton",
-            "cr": 1,
-            "con": 6
-          }
-        ]
-      }
-    },
-    {
-      "id": "401879196",
-      "league": "Premier League",
-      "league_slug": "eng.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Ipswich Town",
-      "away_team": "Brentford",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 2.67,
-        "away_l3_corners": 4.0,
-        "home_l3_chaos": 3.33,
-        "away_l3_chaos": 8.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 6.33,
-        "away_l3_conceded": 6.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Brighton",
-            "cr": 1,
-            "con": 12
-          },
-          {
-            "date": "12 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Newcastle",
-            "cr": 5,
-            "con": 4
-          },
-          {
-            "date": "05 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Leeds",
-            "cr": 2,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Newcastle",
-            "cr": 3,
-            "con": 8
-          },
-          {
-            "date": "12 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Fulham",
-            "cr": 2,
-            "con": 8
-          },
-          {
-            "date": "06 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Man City",
-            "cr": 7,
-            "con": 4
-          }
-        ]
-      }
-    },
-    {
-      "id": "401878731",
-      "league": "Premier League",
-      "league_slug": "eng.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Tottenham Hotspur",
-      "away_team": "AFC Bournemouth",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 6.67,
-        "away_l3_corners": 8.67,
-        "home_l3_chaos": 11.0,
-        "away_l3_chaos": 11.33,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 5.0,
-        "away_l3_conceded": 3.67,
-        "home_spike": true,
-        "away_spike": true,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Liverpool",
-            "cr": 5,
-            "con": 7
-          },
-          {
-            "date": "15 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Hull",
-            "cr": 12,
-            "con": 5
-          },
-          {
-            "date": "06 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Arsenal",
-            "cr": 3,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Coventry",
-            "cr": 14,
-            "con": 3
-          },
-          {
-            "date": "17 Dec",
-            "comp": "EFL",
-            "ha": "A",
-            "opp": "Liverpool",
-            "cr": 6,
-            "con": 3
-          },
-          {
-            "date": "13 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Arsenal",
-            "cr": 6,
-            "con": 5
-          }
-        ]
-      }
-    },
-    {
-      "id": "401880076",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Blackburn Rovers",
-      "away_team": "Birmingham City",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 5.0,
-        "away_l3_corners": 4.67,
-        "home_l3_chaos": 9.0,
-        "away_l3_chaos": 6.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.33,
-        "away_l3_conceded": 3.33,
-        "home_spike": false,
-        "away_spike": true,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Southampton",
-            "cr": 5,
-            "con": 7
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Derby",
-            "cr": 4,
-            "con": 5
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Norwich City",
-            "cr": 6,
-            "con": 1
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "West Ham",
-            "cr": 12,
-            "con": 2
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Portsmouth",
-            "cr": 2,
-            "con": 5
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Watford",
-            "cr": 0,
-            "con": 3
-          }
-        ]
-      }
-    },
-    {
-      "id": "401880074",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Cardiff City",
-      "away_team": "Millwall",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 10.0,
-        "away_l3_corners": 8.0,
-        "home_l3_chaos": 17.0,
-        "away_l3_chaos": 7.66,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.33,
-        "away_l3_conceded": 5.67,
-        "home_spike": true,
-        "away_spike": true,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Bristol City",
-            "cr": 6,
-            "con": 3
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Southampton",
-            "cr": 15,
-            "con": 4
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "West Brom",
-            "cr": 9,
-            "con": 6
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Charlton",
-            "cr": 15,
-            "con": 2
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Wolves",
-            "cr": 4,
-            "con": 6
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Sheffield Utd",
-            "cr": 5,
-            "con": 9
-          }
-        ]
-      }
-    },
-    {
-      "id": "401880073",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Charlton Athletic",
-      "away_team": "Southampton",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 3.0,
-        "away_l3_corners": 6.33,
-        "home_l3_chaos": 4.33,
-        "away_l3_chaos": 12.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 9.67,
-        "away_l3_conceded": 7.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Millwall",
-            "cr": 2,
-            "con": 15
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Swansea",
-            "cr": 4,
-            "con": 7
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Wrexham",
-            "cr": 3,
-            "con": 7
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Blackburn",
-            "cr": 7,
-            "con": 5
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Cardiff",
-            "cr": 4,
-            "con": 15
-          },
-          {
-            "date": "10 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Burnley",
-            "cr": 8,
-            "con": 3
-          }
-        ]
-      }
-    },
-    {
-      "id": "401880072",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Lincoln City",
-      "away_team": "West Bromwich Albion",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.0,
-        "away_l3_corners": 8.33,
-        "home_l3_chaos": 6.34,
-        "away_l3_chaos": 12.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 5.67,
-        "away_l3_conceded": 4.0,
-        "home_spike": false,
-        "away_spike": true,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Derby",
-            "cr": 7,
-            "con": 6
-          },
-          {
-            "date": "13 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Norwich City",
-            "cr": 3,
-            "con": 2
-          },
-          {
-            "date": "10 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Stoke",
-            "cr": 2,
-            "con": 9
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Sheffield Utd",
-            "cr": 7,
-            "con": 1
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Stoke",
-            "cr": 12,
-            "con": 2
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Cardiff",
-            "cr": 6,
-            "con": 9
-          }
-        ]
-      }
-    },
-    {
-      "id": "401880071",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Portsmouth",
-      "away_team": "Watford",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.67,
-        "away_l3_corners": 4.67,
-        "home_l3_chaos": 6.0,
-        "away_l3_chaos": 11.33,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 5.33,
-        "away_l3_conceded": 4.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Boro",
-            "cr": 4,
-            "con": 6
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Birmingham",
-            "cr": 5,
-            "con": 2
-          },
-          {
-            "date": "10 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Preston",
-            "cr": 5,
-            "con": 8
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Bolton",
-            "cr": 6,
-            "con": 10
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "QPR",
-            "cr": 5,
-            "con": 4
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Birmingham",
-            "cr": 3,
-            "con": 0
-          }
-        ]
-      }
-    },
-    {
-      "id": "401880070",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Preston North End",
-      "away_team": "Derby County",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 7.67,
-        "away_l3_corners": 6.33,
-        "home_l3_chaos": 6.67,
-        "away_l3_chaos": 9.34,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 5.0,
-        "away_l3_conceded": 4.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Swansea",
-            "cr": 5,
-            "con": 6
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Boro",
-            "cr": 10,
-            "con": 4
-          },
-          {
-            "date": "10 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Portsmouth",
-            "cr": 8,
-            "con": 5
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Lincoln City",
-            "cr": 6,
-            "con": 7
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Blackburn",
-            "cr": 5,
-            "con": 4
-          },
-          {
-            "date": "10 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Bristol City",
-            "cr": 8,
-            "con": 3
-          }
-        ]
-      }
-    },
-    {
-      "id": "401880069",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Queens Park Rangers",
-      "away_team": "Bristol City",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 5.0,
-        "away_l3_corners": 3.0,
-        "home_l3_chaos": 7.67,
-        "away_l3_chaos": 7.67,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.33,
-        "away_l3_conceded": 6.33,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Wrexham",
-            "cr": 4,
-            "con": 3
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Watford",
-            "cr": 4,
-            "con": 5
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Wolves",
-            "cr": 7,
-            "con": 5
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Cardiff",
-            "cr": 3,
-            "con": 6
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "West Ham",
-            "cr": 3,
-            "con": 5
-          },
-          {
-            "date": "10 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Derby",
-            "cr": 3,
-            "con": 8
-          }
-        ]
-      }
-    },
-    {
-      "id": "401879680",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Stoke City",
-      "away_team": "Wrexham",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.67,
-        "away_l3_corners": 5.0,
-        "home_l3_chaos": 8.0,
-        "away_l3_chaos": 6.67,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 6.33,
-        "away_l3_conceded": 3.0,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Burnley",
-            "cr": 3,
-            "con": 5
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "West Brom",
-            "cr": 2,
-            "con": 12
-          },
-          {
-            "date": "10 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Lincoln City",
-            "cr": 9,
-            "con": 2
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "QPR",
-            "cr": 3,
-            "con": 4
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Bolton",
-            "cr": 5,
-            "con": 2
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Charlton",
-            "cr": 7,
-            "con": 3
-          }
-        ]
-      }
-    },
-    {
-      "id": "401879679",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "West Ham United",
-      "away_team": "Norwich City",
+      "kickoff_utc": "2026-12-26T12:30:00Z",
+      "home_team": "Aston Villa",
+      "away_team": "Leeds United",
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 4.33,
-        "away_l3_corners": 2.0,
-        "home_l3_chaos": 8.67,
-        "away_l3_chaos": 7.67,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 11.33,
+        "away_l3_chaos": 6.67,
         "chaos_mode": "exact",
         "home_l3_conceded": 5.67,
-        "away_l3_conceded": 6.33,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Birmingham",
-            "cr": 2,
-            "con": 12
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Bristol City",
-            "cr": 5,
-            "con": 3
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Boro",
-            "cr": 6,
-            "con": 2
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Wolves",
-            "cr": 3,
-            "con": 10
-          },
-          {
-            "date": "13 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Lincoln City",
-            "cr": 2,
-            "con": 3
-          },
-          {
-            "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Blackburn",
-            "cr": 1,
-            "con": 6
-          }
-        ]
-      }
-    },
-    {
-      "id": "401879678",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "Wolverhampton Wanderers",
-      "away_team": "Swansea City",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 7.0,
-        "away_l3_corners": 9.0,
-        "home_l3_chaos": 11.0,
-        "away_l3_chaos": 9.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.67,
         "away_l3_conceded": 4.0,
-        "home_spike": false,
-        "away_spike": true,
+        "home_spike": true,
+        "away_spike": false,
         "spike_flag": true,
         "home_audit": [
           {
-            "date": "19 Dec",
-            "comp": "CHP",
+            "date": "22 Dec",
+            "comp": "EPL",
             "ha": "A",
-            "opp": "Norwich City",
-            "cr": 10,
-            "con": 3
+            "opp": "Chelsea",
+            "cr": 0,
+            "con": 8
           },
           {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Millwall",
+            "date": "13 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Coventry",
             "cr": 6,
             "con": 4
           },
           {
             "date": "09 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "QPR",
-            "cr": 5,
-            "con": 7
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "PSG",
+            "cr": 7,
+            "con": 5
           }
         ],
         "away_audit": [
           {
             "date": "19 Dec",
-            "comp": "CHP",
+            "comp": "EPL",
             "ha": "H",
-            "opp": "Preston",
-            "cr": 6,
-            "con": 5
+            "opp": "Fulham",
+            "cr": 5,
+            "con": 1
           },
           {
             "date": "12 Dec",
-            "comp": "CHP",
+            "comp": "EPL",
             "ha": "A",
-            "opp": "Charlton",
-            "cr": 7,
-            "con": 4
+            "opp": "Liverpool",
+            "cr": 3,
+            "con": 9
           },
           {
-            "date": "09 Dec",
-            "comp": "CHP",
+            "date": "05 Dec",
+            "comp": "EPL",
             "ha": "H",
-            "opp": "Bolton",
-            "cr": 14,
-            "con": 3
+            "opp": "Ipswich",
+            "cr": 3,
+            "con": 2
           }
         ]
       }
@@ -2328,81 +1203,6 @@
       }
     },
     {
-      "id": "401878903",
-      "league": "Belgian Pro League",
-      "league_slug": "bel.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-26T15:00:00Z",
-      "home_team": "KV Kortrijk",
-      "away_team": "Cercle Brugge KSV",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.67,
-        "away_l3_corners": 5.33,
-        "home_l3_chaos": 5.33,
-        "away_l3_chaos": 6.33,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 5.67,
-        "away_l3_conceded": 7.0,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "BEL",
-            "ha": "A",
-            "opp": "Sint-Truidense",
-            "cr": 5,
-            "con": 6
-          },
-          {
-            "date": "12 Dec",
-            "comp": "BEL",
-            "ha": "H",
-            "opp": "Lommel SK",
-            "cr": 7,
-            "con": 2
-          },
-          {
-            "date": "28 Nov",
-            "comp": "BEL",
-            "ha": "A",
-            "opp": "OH Leuven",
-            "cr": 2,
-            "con": 9
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "BEL",
-            "ha": "H",
-            "opp": "Zulte-Waregem",
-            "cr": 6,
-            "con": 2
-          },
-          {
-            "date": "13 Dec",
-            "comp": "BEL",
-            "ha": "A",
-            "opp": "Waasland-Beveren",
-            "cr": 4,
-            "con": 15
-          },
-          {
-            "date": "28 Nov",
-            "comp": "BEL",
-            "ha": "H",
-            "opp": "KV Mechelen",
-            "cr": 6,
-            "con": 4
-          }
-        ]
-      }
-    },
-    {
       "id": "401878302",
       "league": "Scottish Premiership",
       "league_slug": "sco.1",
@@ -2698,6 +1498,1131 @@
             "opp": "Dundee Utd",
             "cr": 9,
             "con": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880076",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Blackburn Rovers",
+      "away_team": "Birmingham City",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.33,
+        "away_l3_conceded": 3.33,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Southampton",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Derby",
+            "cr": 4,
+            "con": 5
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Norwich City",
+            "cr": 6,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "West Ham",
+            "cr": 12,
+            "con": 2
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Portsmouth",
+            "cr": 2,
+            "con": 5
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Watford",
+            "cr": 0,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880074",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Cardiff City",
+      "away_team": "Millwall",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 10.0,
+        "away_l3_corners": 8.0,
+        "home_l3_chaos": 17.0,
+        "away_l3_chaos": 7.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.33,
+        "away_l3_conceded": 5.67,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Bristol City",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Southampton",
+            "cr": 15,
+            "con": 4
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "West Brom",
+            "cr": 9,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Charlton",
+            "cr": 15,
+            "con": 2
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Wolves",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Sheffield Utd",
+            "cr": 5,
+            "con": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880073",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Charlton Athletic",
+      "away_team": "Southampton",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.0,
+        "away_l3_corners": 6.33,
+        "home_l3_chaos": 4.33,
+        "away_l3_chaos": 12.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 9.67,
+        "away_l3_conceded": 7.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Millwall",
+            "cr": 2,
+            "con": 15
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Swansea",
+            "cr": 4,
+            "con": 7
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Wrexham",
+            "cr": 3,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Blackburn",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Cardiff",
+            "cr": 4,
+            "con": 15
+          },
+          {
+            "date": "10 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Burnley",
+            "cr": 8,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880072",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Lincoln City",
+      "away_team": "West Bromwich Albion",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.0,
+        "away_l3_corners": 8.33,
+        "home_l3_chaos": 6.34,
+        "away_l3_chaos": 12.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 4.0,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Derby",
+            "cr": 7,
+            "con": 6
+          },
+          {
+            "date": "13 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Norwich City",
+            "cr": 3,
+            "con": 2
+          },
+          {
+            "date": "10 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Stoke",
+            "cr": 2,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Sheffield Utd",
+            "cr": 7,
+            "con": 1
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Stoke",
+            "cr": 12,
+            "con": 2
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Cardiff",
+            "cr": 6,
+            "con": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880071",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Portsmouth",
+      "away_team": "Watford",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 6.0,
+        "away_l3_chaos": 11.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.33,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Boro",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Birmingham",
+            "cr": 5,
+            "con": 2
+          },
+          {
+            "date": "10 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Preston",
+            "cr": 5,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Bolton",
+            "cr": 6,
+            "con": 10
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "QPR",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Birmingham",
+            "cr": 3,
+            "con": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880070",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Preston North End",
+      "away_team": "Derby County",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 7.67,
+        "away_l3_corners": 6.33,
+        "home_l3_chaos": 6.67,
+        "away_l3_chaos": 9.34,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.0,
+        "away_l3_conceded": 4.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Swansea",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Boro",
+            "cr": 10,
+            "con": 4
+          },
+          {
+            "date": "10 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Portsmouth",
+            "cr": 8,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Lincoln City",
+            "cr": 6,
+            "con": 7
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Blackburn",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "10 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Bristol City",
+            "cr": 8,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880069",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Queens Park Rangers",
+      "away_team": "Bristol City",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 3.0,
+        "home_l3_chaos": 7.67,
+        "away_l3_chaos": 7.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.33,
+        "away_l3_conceded": 6.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Wrexham",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Watford",
+            "cr": 4,
+            "con": 5
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Wolves",
+            "cr": 7,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Cardiff",
+            "cr": 3,
+            "con": 6
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "West Ham",
+            "cr": 3,
+            "con": 5
+          },
+          {
+            "date": "10 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Derby",
+            "cr": 3,
+            "con": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879680",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Stoke City",
+      "away_team": "Wrexham",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 8.0,
+        "away_l3_chaos": 6.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.33,
+        "away_l3_conceded": 3.0,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Burnley",
+            "cr": 3,
+            "con": 5
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "West Brom",
+            "cr": 2,
+            "con": 12
+          },
+          {
+            "date": "10 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Lincoln City",
+            "cr": 9,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "QPR",
+            "cr": 3,
+            "con": 4
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Bolton",
+            "cr": 5,
+            "con": 2
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Charlton",
+            "cr": 7,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879679",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "West Ham United",
+      "away_team": "Norwich City",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.33,
+        "away_l3_corners": 2.0,
+        "home_l3_chaos": 8.67,
+        "away_l3_chaos": 7.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 6.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Birmingham",
+            "cr": 2,
+            "con": 12
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Bristol City",
+            "cr": 5,
+            "con": 3
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Boro",
+            "cr": 6,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Wolves",
+            "cr": 3,
+            "con": 10
+          },
+          {
+            "date": "13 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Lincoln City",
+            "cr": 2,
+            "con": 3
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Blackburn",
+            "cr": 1,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879678",
+      "league": "Championship",
+      "league_slug": "eng.2",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Wolverhampton Wanderers",
+      "away_team": "Swansea City",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 7.0,
+        "away_l3_corners": 9.0,
+        "home_l3_chaos": 11.0,
+        "away_l3_chaos": 9.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.67,
+        "away_l3_conceded": 4.0,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Norwich City",
+            "cr": 10,
+            "con": 3
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Millwall",
+            "cr": 6,
+            "con": 4
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "QPR",
+            "cr": 5,
+            "con": 7
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Preston",
+            "cr": 6,
+            "con": 5
+          },
+          {
+            "date": "12 Dec",
+            "comp": "CHP",
+            "ha": "A",
+            "opp": "Charlton",
+            "cr": 7,
+            "con": 4
+          },
+          {
+            "date": "09 Dec",
+            "comp": "CHP",
+            "ha": "H",
+            "opp": "Bolton",
+            "cr": 14,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878903",
+      "league": "Belgian Pro League",
+      "league_slug": "bel.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "KV Kortrijk",
+      "away_team": "Cercle Brugge KSV",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 5.33,
+        "away_l3_chaos": 6.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 7.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "BEL",
+            "ha": "A",
+            "opp": "Sint-Truidense",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "12 Dec",
+            "comp": "BEL",
+            "ha": "H",
+            "opp": "Lommel SK",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "28 Nov",
+            "comp": "BEL",
+            "ha": "A",
+            "opp": "OH Leuven",
+            "cr": 2,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "BEL",
+            "ha": "H",
+            "opp": "Zulte-Waregem",
+            "cr": 6,
+            "con": 2
+          },
+          {
+            "date": "13 Dec",
+            "comp": "BEL",
+            "ha": "A",
+            "opp": "Waasland-Beveren",
+            "cr": 4,
+            "con": 15
+          },
+          {
+            "date": "28 Nov",
+            "comp": "BEL",
+            "ha": "H",
+            "opp": "KV Mechelen",
+            "cr": 6,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879197",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Everton",
+      "away_team": "Sunderland",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 5.0,
+        "home_l3_chaos": 8.33,
+        "away_l3_chaos": 7.34,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.33,
+        "away_l3_conceded": 4.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Nottm Forest",
+            "cr": 3,
+            "con": 4
+          },
+          {
+            "date": "18 Dec",
+            "comp": "EFL",
+            "ha": "A",
+            "opp": "Fleetwood Town",
+            "cr": 5,
+            "con": 2
+          },
+          {
+            "date": "13 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Brighton",
+            "cr": 6,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "C Palace",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "17 Dec",
+            "comp": "EFL",
+            "ha": "A",
+            "opp": "C Palace",
+            "cr": 5,
+            "con": 8
+          },
+          {
+            "date": "13 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Nottm Forest",
+            "cr": 3,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878734",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Fulham",
+      "away_team": "Brighton & Hove Albion",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 6.33,
+        "home_l3_chaos": 10.0,
+        "away_l3_chaos": 12.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.0,
+        "away_l3_conceded": 4.33,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Leeds",
+            "cr": 1,
+            "con": 5
+          },
+          {
+            "date": "12 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Brentford",
+            "cr": 8,
+            "con": 2
+          },
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Everton",
+            "cr": 5,
+            "con": 11
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Ipswich",
+            "cr": 12,
+            "con": 1
+          },
+          {
+            "date": "18 Dec",
+            "comp": "UECL",
+            "ha": "A",
+            "opp": "Panathinaikos",
+            "cr": 6,
+            "con": 6
+          },
+          {
+            "date": "13 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Everton",
+            "cr": 1,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879196",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Ipswich Town",
+      "away_team": "Brentford",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 2.67,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 3.33,
+        "away_l3_chaos": 8.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.33,
+        "away_l3_conceded": 6.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Brighton",
+            "cr": 1,
+            "con": 12
+          },
+          {
+            "date": "12 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Newcastle",
+            "cr": 5,
+            "con": 4
+          },
+          {
+            "date": "05 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Leeds",
+            "cr": 2,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Newcastle",
+            "cr": 3,
+            "con": 8
+          },
+          {
+            "date": "12 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Fulham",
+            "cr": 2,
+            "con": 8
+          },
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Man City",
+            "cr": 7,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401878731",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-26T15:00:00Z",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "AFC Bournemouth",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.67,
+        "away_l3_corners": 8.67,
+        "home_l3_chaos": 11.0,
+        "away_l3_chaos": 11.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.0,
+        "away_l3_conceded": 3.67,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Liverpool",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "15 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Hull",
+            "cr": 12,
+            "con": 5
+          },
+          {
+            "date": "06 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Arsenal",
+            "cr": 3,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Coventry",
+            "cr": 14,
+            "con": 3
+          },
+          {
+            "date": "17 Dec",
+            "comp": "EFL",
+            "ha": "A",
+            "opp": "Liverpool",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "13 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Arsenal",
+            "cr": 6,
+            "con": 5
           }
         ]
       }
