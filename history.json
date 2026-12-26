@@ -1,28 +1,28 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "26 Dec 2026, 11:43 AM",
+  "updatedAtMMT": "26 Dec 2026, 07:11 PM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 887,
-    "pendingCount": 56,
+    "totalGraded": 888,
+    "pendingCount": 55,
     "picksSummary": {
-      "hits": 221,
+      "hits": 222,
       "misses": 156,
-      "total": 377,
-      "hitRate": 58.6
+      "total": 378,
+      "hitRate": 58.7
     },
     "allSummary": {
-      "hits": 484,
+      "hits": 485,
       "misses": 403,
-      "total": 887,
+      "total": 888,
       "hitRate": 54.6
     },
     "byTier": {
       "GOLDEN": {
-        "hits": 48,
+        "hits": 49,
         "misses": 27,
-        "total": 75,
-        "hitRate": 64.0
+        "total": 76,
+        "hitRate": 64.5
       },
       "VALUE": {
         "hits": 173,
@@ -44,10 +44,10 @@
       }
     },
     "exactMode": {
-      "hits": 221,
+      "hits": 222,
       "misses": 156,
-      "total": 377,
-      "hitRate": 58.6
+      "total": 378,
+      "hitRate": 58.7
     },
     "fallbackMode": {
       "hits": 0,
@@ -113,6 +113,14 @@
         "hitRate": 66.7
       },
       {
+        "code": "ALE",
+        "name": "A-League",
+        "hits": 4,
+        "misses": 2,
+        "total": 6,
+        "hitRate": 66.7
+      },
+      {
         "code": "LL2",
         "name": "La Liga 2",
         "hits": 4,
@@ -135,14 +143,6 @@
         "misses": 16,
         "total": 41,
         "hitRate": 61.0
-      },
-      {
-        "code": "ALE",
-        "name": "A-League",
-        "hits": 3,
-        "misses": 2,
-        "total": 5,
-        "hitRate": 60.0
       },
       {
         "code": "SCO",
@@ -1764,12 +1764,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 8,
+      "actualAwayCorners": 4,
+      "actualTotal": 12,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "26 Dec, 07:11 PM"
     },
     {
       "id": "401885358",
