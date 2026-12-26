@@ -3,7 +3,8 @@ name: Javis v5 Corner Engine
 on:
   schedule:
     # Runs every 2 hours at minute 15 (zero collision with v4.2 workflow)
-    - cron: '15 */2 * * *'
+    - cron: '- cron: "17 */2 * * *"
+
   workflow_dispatch:
 
 permissions:
