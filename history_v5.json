@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:48:18Z",
+  "generated_at": "2026-12-27T16:58:08Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -1312,6 +1312,91 @@
       }
     },
     {
+      "id": "401882284",
+      "formula_ver": "v4.2",
+      "league": "La Liga 2",
+      "league_slug": "esp.2",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "home_team": "Real Valladolid",
+      "away_team": "Burgos",
+      "home_id": "95",
+      "away_id": "12597",
+      "score": 3.5,
+      "ref_exp": 9.7,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 4.33,
+        "home_l3_chaos": 6.0,
+        "away_l3_chaos": 10.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.67,
+        "away_l3_conceded": 3.67,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Almería",
+            "cr": 1,
+            "con": 10
+          },
+          {
+            "date": "14 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Tenerife",
+            "cr": 3,
+            "con": 2
+          },
+          {
+            "date": "07 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Girona",
+            "cr": 10,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Girona",
+            "cr": 1,
+            "con": 3
+          },
+          {
+            "date": "14 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Mallorca",
+            "cr": 5,
+            "con": 5
+          },
+          {
+            "date": "07 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Cádiz",
+            "cr": 7,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
       "id": "401875076",
       "formula_ver": "v4.2",
       "league": "Serie A",
@@ -1902,6 +1987,91 @@
             "opp": "Valencia",
             "cr": 3,
             "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401883077",
+      "formula_ver": "v4.2",
+      "league": "La Liga 2",
+      "league_slug": "esp.2",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T13:00:00Z",
+      "home_team": "Eibar",
+      "away_team": "Real Sociedad II",
+      "home_id": "3752",
+      "away_id": "20983",
+      "score": 5.0,
+      "ref_exp": 9.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 8.34,
+        "away_l3_chaos": 8.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.33,
+        "away_l3_conceded": 5.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Ceuta",
+            "cr": 7,
+            "con": 7
+          },
+          {
+            "date": "13 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Gijón",
+            "cr": 6,
+            "con": 5
+          },
+          {
+            "date": "10 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Castellón",
+            "cr": 2,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Córdoba",
+            "cr": 1,
+            "con": 7
+          },
+          {
+            "date": "13 Dec",
+            "comp": "LL2",
+            "ha": "A",
+            "opp": "Real Oviedo",
+            "cr": 5,
+            "con": 6
+          },
+          {
+            "date": "05 Dec",
+            "comp": "LL2",
+            "ha": "H",
+            "opp": "Leganés",
+            "cr": 5,
+            "con": 4
           }
         ]
       }
@@ -4724,10 +4894,10 @@
       "away_id": "363",
       "score": 6.0,
       "ref_exp": 12.0,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 5,
+      "actual_away_corners": 1,
+      "actual_corners": 6,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -4809,10 +4979,10 @@
       "away_id": "120",
       "score": 3.5,
       "ref_exp": 10.0,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 5,
+      "actual_away_corners": 5,
+      "actual_corners": 10,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -4894,10 +5064,10 @@
       "away_id": "2574",
       "score": 4.0,
       "ref_exp": 8.9,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 7,
+      "actual_away_corners": 8,
+      "actual_corners": 15,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -4979,10 +5149,10 @@
       "away_id": "3346",
       "score": 3.5,
       "ref_exp": 8.7,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 10,
+      "actual_away_corners": 5,
+      "actual_corners": 15,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5064,10 +5234,10 @@
       "away_id": "3952",
       "score": 4.0,
       "ref_exp": 10.7,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 7,
+      "actual_away_corners": 4,
+      "actual_corners": 11,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5149,10 +5319,10 @@
       "away_id": "3988",
       "score": 3.5,
       "ref_exp": 9.2,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 1,
+      "actual_away_corners": 4,
+      "actual_corners": 5,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5234,10 +5404,10 @@
       "away_id": "4059",
       "score": 3.0,
       "ref_exp": 8.3,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 4,
+      "actual_away_corners": 5,
+      "actual_corners": 9,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5319,10 +5489,10 @@
       "away_id": "936",
       "score": 5.5,
       "ref_exp": 10.2,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 5,
+      "actual_away_corners": 4,
+      "actual_corners": 9,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5404,10 +5574,10 @@
       "away_id": "258",
       "score": 5.0,
       "ref_exp": 10.5,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 5,
+      "actual_away_corners": 6,
+      "actual_corners": 11,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5489,10 +5659,10 @@
       "away_id": "2923",
       "score": 3.0,
       "ref_exp": 8.7,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 3,
+      "actual_away_corners": 1,
+      "actual_corners": 4,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
@@ -5574,10 +5744,10 @@
       "away_id": "5325",
       "score": 6.5,
       "ref_exp": 12.7,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 10,
+      "actual_away_corners": 6,
+      "actual_corners": 16,
+      "status": "WIN",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
