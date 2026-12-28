@@ -1,232 +1,7 @@
 {
-  "generated_at": "2026-12-28T09:46:49Z",
+  "generated_at": "2026-12-28T20:49:33Z",
   "engine_version": "5.0-v42sync",
   "matches": [
-    {
-      "id": "401885354",
-      "league": "Primeira Liga",
-      "league_slug": "por.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-28T18:00:00Z",
-      "home_team": "Maritimo",
-      "away_team": "Braga",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 5.33,
-        "away_l3_corners": 7.0,
-        "home_l3_chaos": 9.34,
-        "away_l3_chaos": 14.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.67,
-        "away_l3_conceded": 5.67,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "21 Dec",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Estrela",
-            "cr": 1,
-            "con": 6
-          },
-          {
-            "date": "13 Dec",
-            "comp": "POR",
-            "ha": "H",
-            "opp": "Rio Ave",
-            "cr": 10,
-            "con": 2
-          },
-          {
-            "date": "05 Dec",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Sporting",
-            "cr": 5,
-            "con": 6
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "23 Dec",
-            "comp": "POR",
-            "ha": "H",
-            "opp": "Académico",
-            "cr": 10,
-            "con": 5
-          },
-          {
-            "date": "18 Dec",
-            "comp": "UECL",
-            "ha": "H",
-            "opp": "Egnatia",
-            "cr": 7,
-            "con": 4
-          },
-          {
-            "date": "15 Dec",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Benfica",
-            "cr": 4,
-            "con": 8
-          }
-        ]
-      }
-    },
-    {
-      "id": "401885355",
-      "league": "Primeira Liga",
-      "league_slug": "por.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-28T18:45:00Z",
-      "home_team": "Gil Vicente",
-      "away_team": "Arouca",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 4.67,
-        "away_l3_corners": 5.0,
-        "home_l3_chaos": 8.66,
-        "away_l3_chaos": 8.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.0,
-        "away_l3_conceded": 7.0,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Alverca",
-            "cr": 6,
-            "con": 5
-          },
-          {
-            "date": "13 Dec",
-            "comp": "POR",
-            "ha": "H",
-            "opp": "Sporting",
-            "cr": 1,
-            "con": 6
-          },
-          {
-            "date": "06 Dec",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Estrela",
-            "cr": 7,
-            "con": 1
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "POR",
-            "ha": "H",
-            "opp": "Casa Pia",
-            "cr": 9,
-            "con": 3
-          },
-          {
-            "date": "12 Dec",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Académico",
-            "cr": 3,
-            "con": 11
-          },
-          {
-            "date": "06 Dec",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Braga",
-            "cr": 3,
-            "con": 7
-          }
-        ]
-      }
-    },
-    {
-      "id": "401885352",
-      "league": "Primeira Liga",
-      "league_slug": "por.1",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-28T20:45:00Z",
-      "home_team": "FC Porto",
-      "away_team": "C.D. Nacional",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 7.33,
-        "away_l3_corners": 4.33,
-        "home_l3_chaos": 11.66,
-        "away_l3_chaos": 5.34,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 3.33,
-        "away_l3_conceded": 4.0,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "22 Dec",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "FC Famalicao",
-            "cr": 12,
-            "con": 0
-          },
-          {
-            "date": "14 Dec",
-            "comp": "POR",
-            "ha": "H",
-            "opp": "Estrela",
-            "cr": 7,
-            "con": 2
-          },
-          {
-            "date": "10 Dec",
-            "comp": "UCL",
-            "ha": "A",
-            "opp": "Liverpool",
-            "cr": 3,
-            "con": 8
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "POR",
-            "ha": "H",
-            "opp": "Moreirense",
-            "cr": 6,
-            "con": 2
-          },
-          {
-            "date": "13 Dec",
-            "comp": "POR",
-            "ha": "A",
-            "opp": "Casa Pia",
-            "cr": 5,
-            "con": 6
-          },
-          {
-            "date": "05 Dec",
-            "comp": "POR",
-            "ha": "H",
-            "opp": "Benfica",
-            "cr": 2,
-            "con": 4
-          }
-        ]
-      }
-    },
     {
       "id": "401879666",
       "league": "Championship",
@@ -3603,6 +3378,81 @@
       }
     },
     {
+      "id": "401882754",
+      "league": "La Liga",
+      "league_slug": "esp.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team": "Espanyol",
+      "away_team": "Barcelona",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.33,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 10.66,
+        "away_l3_chaos": 11.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.67,
+        "away_l3_conceded": 4.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "LAL",
+            "ha": "A",
+            "opp": "Valencia",
+            "cr": 7,
+            "con": 7
+          },
+          {
+            "date": "15 Dec",
+            "comp": "LAL",
+            "ha": "H",
+            "opp": "Celta Vigo",
+            "cr": 11,
+            "con": 7
+          },
+          {
+            "date": "05 Dec",
+            "comp": "LAL",
+            "ha": "A",
+            "opp": "Alavés",
+            "cr": 7,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "LAL",
+            "ha": "H",
+            "opp": "Real Sociedad",
+            "cr": 6,
+            "con": 4
+          },
+          {
+            "date": "16 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Real Zaragoza",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "13 Dec",
+            "comp": "LAL",
+            "ha": "A",
+            "opp": "Málaga",
+            "cr": 5,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
       "id": "401876363",
       "league": "Ligue 1",
       "league_slug": "fra.1",
@@ -3898,81 +3748,6 @@
             "opp": "Dinamo Zagreb",
             "cr": 5,
             "con": 4
-          }
-        ]
-      }
-    },
-    {
-      "id": "401882754",
-      "league": "La Liga",
-      "league_slug": "esp.1",
-      "comp_type": "club",
-      "kickoff_utc": "2027-01-02T20:00:00Z",
-      "home_team": "Espanyol",
-      "away_team": "Barcelona",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 8.33,
-        "away_l3_corners": 5.33,
-        "home_l3_chaos": 10.66,
-        "away_l3_chaos": 11.33,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 7.67,
-        "away_l3_conceded": 4.33,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Valencia",
-            "cr": 7,
-            "con": 7
-          },
-          {
-            "date": "15 Dec",
-            "comp": "LAL",
-            "ha": "H",
-            "opp": "Celta Vigo",
-            "cr": 11,
-            "con": 7
-          },
-          {
-            "date": "05 Dec",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Alavés",
-            "cr": 7,
-            "con": 9
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "LAL",
-            "ha": "H",
-            "opp": "Real Sociedad",
-            "cr": 6,
-            "con": 4
-          },
-          {
-            "date": "16 Dec",
-            "comp": "CDR",
-            "ha": "A",
-            "opp": "Real Zaragoza",
-            "cr": 5,
-            "con": 7
-          },
-          {
-            "date": "13 Dec",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Málaga",
-            "cr": 5,
-            "con": 2
           }
         ]
       }
