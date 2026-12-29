@@ -1,15 +1,15 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "28 Dec 2026, 10:26 PM",
+  "updatedAtMMT": "29 Dec 2026, 07:04 AM",
   "summary": {
     "standardLine": 9.5,
     "totalGraded": 941,
-    "pendingCount": 61,
+    "pendingCount": 58,
     "picksSummary": {
       "hits": 237,
-      "misses": 174,
-      "total": 411,
-      "hitRate": 57.7
+      "misses": 175,
+      "total": 412,
+      "hitRate": 57.5
     },
     "allSummary": {
       "hits": 514,
@@ -20,9 +20,9 @@
     "byTier": {
       "GOLDEN": {
         "hits": 56,
-        "misses": 34,
-        "total": 90,
-        "hitRate": 62.2
+        "misses": 35,
+        "total": 91,
+        "hitRate": 61.5
       },
       "VALUE": {
         "hits": 181,
@@ -31,23 +31,23 @@
         "hitRate": 56.4
       },
       "RISKY": {
-        "hits": 188,
+        "hits": 189,
         "misses": 162,
-        "total": 350,
-        "hitRate": 53.7
+        "total": 351,
+        "hitRate": 53.8
       },
       "NO_BET": {
-        "hits": 89,
-        "misses": 91,
-        "total": 180,
+        "hits": 88,
+        "misses": 90,
+        "total": 178,
         "hitRate": 49.4
       }
     },
     "exactMode": {
       "hits": 237,
-      "misses": 174,
-      "total": 411,
-      "hitRate": 57.7
+      "misses": 175,
+      "total": 412,
+      "hitRate": 57.5
     },
     "fallbackMode": {
       "hits": 0,
@@ -105,14 +105,6 @@
         "hitRate": 66.7
       },
       {
-        "code": "SRB",
-        "name": "Serie B",
-        "hits": 17,
-        "misses": 9,
-        "total": 26,
-        "hitRate": 65.4
-      },
-      {
         "code": "LAL",
         "name": "La Liga",
         "hits": 15,
@@ -121,12 +113,12 @@
         "hitRate": 65.2
       },
       {
-        "code": "POR",
-        "name": "Primeira Liga",
-        "hits": 7,
-        "misses": 4,
-        "total": 11,
-        "hitRate": 63.6
+        "code": "SRB",
+        "name": "Serie B",
+        "hits": 16,
+        "misses": 9,
+        "total": 25,
+        "hitRate": 64.0
       },
       {
         "code": "SCO",
@@ -135,6 +127,14 @@
         "misses": 9,
         "total": 24,
         "hitRate": 62.5
+      },
+      {
+        "code": "POR",
+        "name": "Primeira Liga",
+        "hits": 8,
+        "misses": 5,
+        "total": 13,
+        "hitRate": 61.5
       },
       {
         "code": "ALE",
@@ -1845,12 +1845,13 @@
       "targetLine": 9.5,
       "dominanceSide": "HOME",
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 8,
+      "actualAwayCorners": 2,
+      "actualTotal": 10,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "29 Dec, 07:04 AM"
     },
     {
       "id": "401885355",
@@ -1872,12 +1873,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 8,
+      "actualAwayCorners": 4,
+      "actualTotal": 12,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "29 Dec, 07:04 AM"
     },
     {
       "id": "401885354",
@@ -1899,12 +1901,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 4,
+      "actualAwayCorners": 3,
+      "actualTotal": 7,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "29 Dec, 07:04 AM"
     },
     {
       "id": "401892113",
