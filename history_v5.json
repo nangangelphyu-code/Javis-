@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:13:12Z",
+  "generated_at": "2026-12-29T12:32:53Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -2672,6 +2672,91 @@
       }
     },
     {
+      "id": "401885350",
+      "formula_ver": "v4.2",
+      "league": "Primeira Liga",
+      "league_slug": "por.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-29T20:45:00Z",
+      "home_team": "Benfica",
+      "away_team": "Sporting CP",
+      "home_id": "1929",
+      "away_id": "2250",
+      "score": 5.0,
+      "ref_exp": 9.7,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 7.0,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 14.34,
+        "away_l3_chaos": 12.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.0,
+        "away_l3_conceded": 4.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "22 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Rio Ave",
+            "cr": 4,
+            "con": 4
+          },
+          {
+            "date": "18 Dec",
+            "comp": "TACA DE PORTUGAL",
+            "ha": "H",
+            "opp": "Tondela",
+            "cr": 9,
+            "con": 1
+          },
+          {
+            "date": "15 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Braga",
+            "cr": 8,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "23 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Estoril",
+            "cr": 6,
+            "con": 5
+          },
+          {
+            "date": "13 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Gil Vicente",
+            "cr": 6,
+            "con": 1
+          },
+          {
+            "date": "09 Dec",
+            "comp": "UCL",
+            "ha": "A",
+            "opp": "AS Roma",
+            "cr": 4,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
       "id": "401879670",
       "formula_ver": "v4.2",
       "league": "Championship",
@@ -4877,6 +4962,91 @@
             "opp": "Panathinaikos",
             "cr": 6,
             "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401885357",
+      "formula_ver": "v4.2",
+      "league": "Primeira Liga",
+      "league_slug": "por.1",
+      "comp_type": "club",
+      "kickoff_utc": "2026-12-29T18:45:00Z",
+      "home_team": "Casa Pia",
+      "away_team": "FC Famalicao",
+      "home_id": "21581",
+      "away_id": "12698",
+      "score": 2.5,
+      "ref_exp": 9.3,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.33,
+        "away_l3_corners": 3.33,
+        "home_l3_chaos": 6.34,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.67,
+        "away_l3_conceded": 6.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Arouca",
+            "cr": 3,
+            "con": 9
+          },
+          {
+            "date": "13 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Nacional",
+            "cr": 6,
+            "con": 5
+          },
+          {
+            "date": "06 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Rio Ave",
+            "cr": 4,
+            "con": 0
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "22 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "FC Porto",
+            "cr": 0,
+            "con": 12
+          },
+          {
+            "date": "13 Dec",
+            "comp": "POR",
+            "ha": "A",
+            "opp": "Moreirense",
+            "cr": 6,
+            "con": 5
+          },
+          {
+            "date": "07 Dec",
+            "comp": "POR",
+            "ha": "H",
+            "opp": "Académico",
+            "cr": 4,
+            "con": 2
           }
         ]
       }
