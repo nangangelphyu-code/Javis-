@@ -1,20 +1,20 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "29 Dec 2026, 03:46 PM",
+  "updatedAtMMT": "30 Dec 2026, 12:17 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 941,
+    "totalGraded": 939,
     "pendingCount": 60,
     "picksSummary": {
       "hits": 237,
-      "misses": 175,
-      "total": 412,
-      "hitRate": 57.5
+      "misses": 174,
+      "total": 411,
+      "hitRate": 57.7
     },
     "allSummary": {
-      "hits": 514,
-      "misses": 427,
-      "total": 941,
+      "hits": 513,
+      "misses": 426,
+      "total": 939,
       "hitRate": 54.6
     },
     "byTier": {
@@ -26,15 +26,15 @@
       },
       "VALUE": {
         "hits": 181,
-        "misses": 140,
-        "total": 321,
-        "hitRate": 56.4
+        "misses": 139,
+        "total": 320,
+        "hitRate": 56.6
       },
       "RISKY": {
-        "hits": 189,
+        "hits": 188,
         "misses": 162,
-        "total": 351,
-        "hitRate": 53.8
+        "total": 350,
+        "hitRate": 53.7
       },
       "NO_BET": {
         "hits": 88,
@@ -45,9 +45,9 @@
     },
     "exactMode": {
       "hits": 237,
-      "misses": 175,
-      "total": 412,
-      "hitRate": 57.5
+      "misses": 174,
+      "total": 411,
+      "hitRate": 57.7
     },
     "fallbackMode": {
       "hits": 0,
@@ -105,6 +105,14 @@
         "hitRate": 66.7
       },
       {
+        "code": "SCO",
+        "name": "Scottish Premiership",
+        "hits": 15,
+        "misses": 8,
+        "total": 23,
+        "hitRate": 65.2
+      },
+      {
         "code": "LAL",
         "name": "La Liga",
         "hits": 15,
@@ -119,14 +127,6 @@
         "misses": 9,
         "total": 25,
         "hitRate": 64.0
-      },
-      {
-        "code": "SCO",
-        "name": "Scottish Premiership",
-        "hits": 15,
-        "misses": 9,
-        "total": 24,
-        "hitRate": 62.5
       },
       {
         "code": "POR",
