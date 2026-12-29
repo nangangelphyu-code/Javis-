@@ -1,82 +1,7 @@
 {
-  "generated_at": "2026-12-29T12:32:53Z",
+  "generated_at": "2026-12-29T18:40:28Z",
   "engine_version": "5.0-v42sync",
   "matches": [
-    {
-      "id": "401879666",
-      "league": "Championship",
-      "league_slug": "eng.2",
-      "comp_type": "club",
-      "kickoff_utc": "2026-12-29T18:00:00Z",
-      "home_team": "Wrexham",
-      "away_team": "Blackburn Rovers",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 3.0,
-        "away_l3_corners": 5.67,
-        "home_l3_chaos": 5.67,
-        "away_l3_chaos": 11.33,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 4.33,
-        "away_l3_conceded": 5.33,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "26 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Stoke",
-            "cr": 1,
-            "con": 7
-          },
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "QPR",
-            "cr": 3,
-            "con": 4
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Bolton",
-            "cr": 5,
-            "con": 2
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "26 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Birmingham",
-            "cr": 8,
-            "con": 4
-          },
-          {
-            "date": "19 Dec",
-            "comp": "CHP",
-            "ha": "A",
-            "opp": "Southampton",
-            "cr": 5,
-            "con": 7
-          },
-          {
-            "date": "12 Dec",
-            "comp": "CHP",
-            "ha": "H",
-            "opp": "Derby",
-            "cr": 4,
-            "con": 5
-          }
-        ]
-      }
-    },
     {
       "id": "401885357",
       "league": "Primeira Liga",
@@ -3528,81 +3453,6 @@
       }
     },
     {
-      "id": "401882754",
-      "league": "La Liga",
-      "league_slug": "esp.1",
-      "comp_type": "club",
-      "kickoff_utc": "2027-01-02T20:00:00Z",
-      "home_team": "Espanyol",
-      "away_team": "Barcelona",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 8.33,
-        "away_l3_corners": 5.33,
-        "home_l3_chaos": 10.66,
-        "away_l3_chaos": 11.33,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 7.67,
-        "away_l3_conceded": 4.33,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Valencia",
-            "cr": 7,
-            "con": 7
-          },
-          {
-            "date": "15 Dec",
-            "comp": "LAL",
-            "ha": "H",
-            "opp": "Celta Vigo",
-            "cr": 11,
-            "con": 7
-          },
-          {
-            "date": "05 Dec",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Alavés",
-            "cr": 7,
-            "con": 9
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "LAL",
-            "ha": "H",
-            "opp": "Real Sociedad",
-            "cr": 6,
-            "con": 4
-          },
-          {
-            "date": "16 Dec",
-            "comp": "CDR",
-            "ha": "A",
-            "opp": "Real Zaragoza",
-            "cr": 5,
-            "con": 7
-          },
-          {
-            "date": "13 Dec",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Málaga",
-            "cr": 5,
-            "con": 2
-          }
-        ]
-      }
-    },
-    {
       "id": "401876363",
       "league": "Ligue 1",
       "league_slug": "fra.1",
@@ -3898,6 +3748,81 @@
             "opp": "Dinamo Zagreb",
             "cr": 5,
             "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401882754",
+      "league": "La Liga",
+      "league_slug": "esp.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home_team": "Espanyol",
+      "away_team": "Barcelona",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.33,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 10.66,
+        "away_l3_chaos": 11.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.67,
+        "away_l3_conceded": 4.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "LAL",
+            "ha": "A",
+            "opp": "Valencia",
+            "cr": 7,
+            "con": 7
+          },
+          {
+            "date": "15 Dec",
+            "comp": "LAL",
+            "ha": "H",
+            "opp": "Celta Vigo",
+            "cr": 11,
+            "con": 7
+          },
+          {
+            "date": "05 Dec",
+            "comp": "LAL",
+            "ha": "A",
+            "opp": "Alavés",
+            "cr": 7,
+            "con": 9
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "LAL",
+            "ha": "H",
+            "opp": "Real Sociedad",
+            "cr": 6,
+            "con": 4
+          },
+          {
+            "date": "16 Dec",
+            "comp": "CDR",
+            "ha": "A",
+            "opp": "Real Zaragoza",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "13 Dec",
+            "comp": "LAL",
+            "ha": "A",
+            "opp": "Málaga",
+            "cr": 5,
+            "con": 2
           }
         ]
       }
