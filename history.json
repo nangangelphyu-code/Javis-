@@ -1,28 +1,28 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "30 Dec 2026, 08:23 PM",
+  "updatedAtMMT": "31 Dec 2026, 03:07 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 929,
+    "totalGraded": 921,
     "pendingCount": 78,
     "picksSummary": {
-      "hits": 237,
+      "hits": 236,
       "misses": 174,
-      "total": 411,
-      "hitRate": 57.7
+      "total": 410,
+      "hitRate": 57.6
     },
     "allSummary": {
-      "hits": 507,
-      "misses": 422,
-      "total": 929,
+      "hits": 503,
+      "misses": 418,
+      "total": 921,
       "hitRate": 54.6
     },
     "byTier": {
       "GOLDEN": {
-        "hits": 55,
+        "hits": 54,
         "misses": 35,
-        "total": 90,
-        "hitRate": 61.1
+        "total": 89,
+        "hitRate": 60.7
       },
       "VALUE": {
         "hits": 182,
@@ -31,23 +31,23 @@
         "hitRate": 56.7
       },
       "RISKY": {
-        "hits": 182,
-        "misses": 155,
-        "total": 337,
-        "hitRate": 54.0
+        "hits": 180,
+        "misses": 153,
+        "total": 333,
+        "hitRate": 54.1
       },
       "NO_BET": {
-        "hits": 88,
-        "misses": 93,
-        "total": 181,
-        "hitRate": 48.6
+        "hits": 87,
+        "misses": 91,
+        "total": 178,
+        "hitRate": 48.9
       }
     },
     "exactMode": {
-      "hits": 237,
+      "hits": 236,
       "misses": 174,
-      "total": 411,
-      "hitRate": 57.7
+      "total": 410,
+      "hitRate": 57.6
     },
     "fallbackMode": {
       "hits": 0,
@@ -169,14 +169,6 @@
         "hitRate": 57.1
       },
       {
-        "code": "LMX",
-        "name": "Liga MX",
-        "hits": 4,
-        "misses": 3,
-        "total": 7,
-        "hitRate": 57.1
-      },
-      {
         "code": "BL2",
         "name": "2. Bundesliga",
         "hits": 15,
@@ -206,6 +198,14 @@
         "hits": 6,
         "misses": 6,
         "total": 12,
+        "hitRate": 50.0
+      },
+      {
+        "code": "LMX",
+        "name": "Liga MX",
+        "hits": 3,
+        "misses": 3,
+        "total": 6,
         "hitRate": 50.0
       },
       {
