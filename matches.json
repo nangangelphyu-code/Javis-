@@ -1,13 +1,13 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2026-12-31T12:00:05.128420+00:00",
-  "updatedAtMMT": "31 Dec 2026, 06:30 PM",
+  "updatedAtUTC": "2026-12-31T19:45:49.799865+00:00",
+  "updatedAtMMT": "01 Jan 2027, 02:15 AM",
   "leagueCount": 28,
-  "matchCount": 88,
+  "matchCount": 90,
   "goldenCount": 13,
   "valueCount": 28,
-  "filteredLowDataCount": 6,
+  "filteredLowDataCount": 4,
   "matches": [
     {
       "id": "401892109",
@@ -5049,6 +5049,165 @@
       }
     },
     {
+      "id": "401883075",
+      "leagueSlug": "esp.2",
+      "leagueCode": "LL2",
+      "leagueName": "La Liga 2",
+      "leagueGroup": "global",
+      "homeId": "9812",
+      "awayId": "11487",
+      "home": "Girona",
+      "away": "CD Sabadell",
+      "kickoffUTC": "2027-01-02T15:15Z",
+      "kickoffMMT": "02 Jan, 09:45 PM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 3.0,
+        "l3_conceded": 2.33,
+        "l3_sot": 3.0,
+        "l3_total_shots": 6.67,
+        "l3_blocked": 1.33,
+        "recent_corners": [
+          3,
+          3,
+          3
+        ],
+        "recent_conceded": [
+          1,
+          0,
+          6
+        ],
+        "recent_matches": [
+          {
+            "id": "401883084",
+            "date": "20 Dec",
+            "leagueCode": "LL2",
+            "venue": "A",
+            "opponent": "Burgos",
+            "cornersWon": 3,
+            "cornersConceded": 1
+          },
+          {
+            "id": "401938085",
+            "date": "17 Dec",
+            "leagueCode": "CDR",
+            "venue": "H",
+            "opponent": "Alavés",
+            "cornersWon": 3,
+            "cornersConceded": 0
+          },
+          {
+            "id": "401883090",
+            "date": "13 Dec",
+            "leagueCode": "LL2",
+            "venue": "A",
+            "opponent": "Granada",
+            "cornersWon": 3,
+            "cornersConceded": 6
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 7.0,
+        "l3_conceded": 3.67,
+        "l3_sot": 3.0,
+        "l3_total_shots": 14.33,
+        "l3_blocked": 5.33,
+        "recent_corners": [
+          5,
+          6,
+          10
+        ],
+        "recent_conceded": [
+          3,
+          5,
+          3
+        ],
+        "recent_matches": [
+          {
+            "id": "401883082",
+            "date": "19 Dec",
+            "leagueCode": "LL2",
+            "venue": "H",
+            "opponent": "Las Palmas",
+            "cornersWon": 5,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401883093",
+            "date": "12 Dec",
+            "leagueCode": "LL2",
+            "venue": "A",
+            "opponent": "Cádiz",
+            "cornersWon": 6,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401882291",
+            "date": "05 Dec",
+            "leagueCode": "LL2",
+            "venue": "H",
+            "opponent": "Eibar",
+            "cornersWon": 10,
+            "cornersConceded": 3
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 2.0,
+        "maxScore": 7.0,
+        "tier": "NO_BET",
+        "verdict": "NO BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 2.0,
+          "max": 3.0,
+          "home": 3.0,
+          "away": 7.0,
+          "total": 10.0
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 4.33,
+          "away": 8.33,
+          "total": 12.66
+        },
+        "l3": {
+          "pts": -1.0,
+          "max": 2.0,
+          "home": 2.33,
+          "away": 3.67,
+          "homePts": -0.5,
+          "awayPts": -0.5
+        },
+        "refExpHome": 3.3,
+        "refExpAway": 4.7,
+        "refTotal": 8.0,
+        "dominance": {
+          "side": "AWAY",
+          "team": "CD Sabadell",
+          "teamAvg": 7.0,
+          "oppConceded": 2.33,
+          "gap": 4.0,
+          "expTeam": 4.7,
+          "note": "CD Sabadell တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 7.0 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 2.33 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+        },
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 2.0/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 10.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "SOT+Blocked စုစုပေါင်း 12.66 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "Girona (2.33) နှင့် CD Sabadell (3.67) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (-1)"
+        ]
+      }
+    },
+    {
       "id": "401876367",
       "leagueSlug": "fra.1",
       "leagueCode": "LG1",
@@ -5661,161 +5820,153 @@
       }
     },
     {
-      "id": "401882754",
-      "leagueSlug": "esp.1",
-      "leagueCode": "LAL",
-      "leagueName": "La Liga",
+      "id": "401874986",
+      "leagueSlug": "ita.1",
+      "leagueCode": "SER",
+      "leagueName": "Serie A",
       "leagueGroup": "top5",
-      "homeId": "88",
-      "awayId": "83",
-      "home": "Espanyol",
-      "away": "Barcelona",
-      "kickoffUTC": "2027-01-02T20:00Z",
-      "kickoffMMT": "03 Jan, 02:30 AM",
+      "homeId": "4007",
+      "awayId": "103",
+      "home": "Monza",
+      "away": "AC Milan",
+      "kickoffUTC": "2027-01-02T19:45Z",
+      "kickoffMMT": "03 Jan, 02:15 AM",
       "homeStats": {
         "sample_size": 3,
-        "l3_corners": 8.33,
-        "l3_conceded": 7.67,
-        "l3_sot": 5.33,
-        "l3_total_shots": 16.33,
-        "l3_blocked": 5.33,
+        "l3_corners": 2.0,
+        "l3_conceded": 3.33,
+        "l3_sot": 3.33,
+        "l3_total_shots": 11.0,
+        "l3_blocked": 3.0,
         "recent_corners": [
-          7,
-          11,
-          7
+          3,
+          2,
+          1
         ],
         "recent_conceded": [
-          7,
-          7,
-          9
+          2,
+          3,
+          5
         ],
         "recent_matches": [
           {
-            "id": "401882757",
-            "date": "19 Dec",
-            "leagueCode": "LAL",
+            "id": "401875118",
+            "date": "20 Dec",
+            "leagueCode": "SER",
             "venue": "A",
-            "opponent": "Valencia",
-            "cornersWon": 7,
-            "cornersConceded": 7
+            "opponent": "Venezia",
+            "cornersWon": 3,
+            "cornersConceded": 2
           },
           {
-            "id": "401882772",
+            "id": "401874783",
             "date": "15 Dec",
-            "leagueCode": "LAL",
-            "venue": "H",
-            "opponent": "Celta Vigo",
-            "cornersWon": 11,
-            "cornersConceded": 7
+            "leagueCode": "SER",
+            "venue": "A",
+            "opponent": "Juventus",
+            "cornersWon": 2,
+            "cornersConceded": 3
           },
           {
-            "id": "401882786",
+            "id": "401874975",
             "date": "05 Dec",
-            "leagueCode": "LAL",
-            "venue": "A",
-            "opponent": "Alavés",
-            "cornersWon": 7,
-            "cornersConceded": 9
+            "leagueCode": "SER",
+            "venue": "H",
+            "opponent": "Como",
+            "cornersWon": 1,
+            "cornersConceded": 5
           }
         ],
         "has_spike": false
       },
       "awayStats": {
         "sample_size": 3,
-        "l3_corners": 5.33,
-        "l3_conceded": 4.33,
-        "l3_sot": 8.33,
-        "l3_total_shots": 16.67,
-        "l3_blocked": 3.0,
+        "l3_corners": 4.67,
+        "l3_conceded": 4.0,
+        "l3_sot": 6.33,
+        "l3_total_shots": 14.67,
+        "l3_blocked": 3.67,
         "recent_corners": [
-          6,
+          7,
           5,
-          5
+          2
         ],
         "recent_conceded": [
-          4,
-          7,
-          2
+          5,
+          3,
+          4
         ],
         "recent_matches": [
           {
-            "id": "401882762",
-            "date": "20 Dec",
-            "leagueCode": "LAL",
+            "id": "401875044",
+            "date": "19 Dec",
+            "leagueCode": "SER",
             "venue": "H",
-            "opponent": "Real Sociedad",
-            "cornersWon": 6,
+            "opponent": "Como",
+            "cornersWon": 7,
+            "cornersConceded": 5
+          },
+          {
+            "id": "401875028",
+            "date": "14 Dec",
+            "leagueCode": "SER",
+            "venue": "A",
+            "opponent": "Napoli",
+            "cornersWon": 5,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401915493",
+            "date": "11 Dec",
+            "leagueCode": "UEL",
+            "venue": "H",
+            "opponent": "Sunderland",
+            "cornersWon": 2,
             "cornersConceded": 4
-          },
-          {
-            "id": "401938080",
-            "date": "16 Dec",
-            "leagueCode": "CDR",
-            "venue": "A",
-            "opponent": "Real Zaragoza",
-            "cornersWon": 5,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401882770",
-            "date": "13 Dec",
-            "leagueCode": "LAL",
-            "venue": "A",
-            "opponent": "Málaga",
-            "cornersWon": 5,
-            "cornersConceded": 2
           }
         ],
         "has_spike": false
       },
       "cn": {
-        "score": 6.5,
+        "score": 2.0,
         "maxScore": 7.0,
-        "tier": "GOLDEN",
-        "verdict": "GOLDEN BET",
+        "tier": "NO_BET",
+        "verdict": "NO BET",
         "targetLine": 9.5,
         "l1": {
-          "pts": 3.0,
+          "pts": 0.0,
           "max": 3.0,
-          "home": 8.33,
-          "away": 5.33,
-          "total": 13.66
+          "home": 2.0,
+          "away": 4.67,
+          "total": 6.67
         },
         "l2": {
           "pts": 2.0,
           "max": 2.0,
           "mode": "exact",
-          "home": 10.66,
-          "away": 11.33,
-          "total": 21.99
+          "home": 6.33,
+          "away": 10.0,
+          "total": 16.33
         },
         "l3": {
-          "pts": 1.5,
+          "pts": 0.0,
           "max": 2.0,
-          "home": 7.67,
-          "away": 4.33,
-          "homePts": 1.0,
+          "home": 3.33,
+          "away": 4.0,
+          "homePts": -0.5,
           "awayPts": 0.5
         },
-        "refExpHome": 6.3,
-        "refExpAway": 6.5,
-        "refTotal": 12.8,
-        "dominance": {
-          "side": "HOME",
-          "team": "Espanyol",
-          "teamAvg": 8.33,
-          "oppConceded": 4.33,
-          "gap": 3.0,
-          "expTeam": 6.3,
-          "note": "Espanyol တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 8.33 လုံးအထိ အားသာနေပြီး ပြိုင်ဘက်ကလည်း ပျမ်းမျှ 4.33 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Home Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
+        "refExpHome": 3.0,
+        "refExpAway": 4.0,
+        "refTotal": 7.0,
+        "dominance": null,
         "hasSpike": false,
         "spikeNote": null,
-        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.5/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
+        "summaryText": "စုစုပေါင်း 2.0/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
         "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 13.66 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 21.99 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.67 / 4.33, +1.5)"
+          "L3 ထောင့်ကန်ဘောပေါင်း 6.67 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
+          "SOT+Blocked စုစုပေါင်း 16.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "Monza (3.33) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
         ]
       }
     },
@@ -6424,6 +6575,165 @@
       }
     },
     {
+      "id": "401882754",
+      "leagueSlug": "esp.1",
+      "leagueCode": "LAL",
+      "leagueName": "La Liga",
+      "leagueGroup": "top5",
+      "homeId": "88",
+      "awayId": "83",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "kickoffUTC": "2027-01-02T20:00Z",
+      "kickoffMMT": "03 Jan, 02:30 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 8.33,
+        "l3_conceded": 7.67,
+        "l3_sot": 5.33,
+        "l3_total_shots": 16.33,
+        "l3_blocked": 5.33,
+        "recent_corners": [
+          7,
+          11,
+          7
+        ],
+        "recent_conceded": [
+          7,
+          7,
+          9
+        ],
+        "recent_matches": [
+          {
+            "id": "401882757",
+            "date": "19 Dec",
+            "leagueCode": "LAL",
+            "venue": "A",
+            "opponent": "Valencia",
+            "cornersWon": 7,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401882772",
+            "date": "15 Dec",
+            "leagueCode": "LAL",
+            "venue": "H",
+            "opponent": "Celta Vigo",
+            "cornersWon": 11,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401882786",
+            "date": "05 Dec",
+            "leagueCode": "LAL",
+            "venue": "A",
+            "opponent": "Alavés",
+            "cornersWon": 7,
+            "cornersConceded": 9
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 5.33,
+        "l3_conceded": 4.33,
+        "l3_sot": 8.33,
+        "l3_total_shots": 16.67,
+        "l3_blocked": 3.0,
+        "recent_corners": [
+          6,
+          5,
+          5
+        ],
+        "recent_conceded": [
+          4,
+          7,
+          2
+        ],
+        "recent_matches": [
+          {
+            "id": "401882762",
+            "date": "20 Dec",
+            "leagueCode": "LAL",
+            "venue": "H",
+            "opponent": "Real Sociedad",
+            "cornersWon": 6,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401938080",
+            "date": "16 Dec",
+            "leagueCode": "CDR",
+            "venue": "A",
+            "opponent": "Real Zaragoza",
+            "cornersWon": 5,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401882770",
+            "date": "13 Dec",
+            "leagueCode": "LAL",
+            "venue": "A",
+            "opponent": "Málaga",
+            "cornersWon": 5,
+            "cornersConceded": 2
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 6.5,
+        "maxScore": 7.0,
+        "tier": "GOLDEN",
+        "verdict": "GOLDEN BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 3.0,
+          "max": 3.0,
+          "home": 8.33,
+          "away": 5.33,
+          "total": 13.66
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 10.66,
+          "away": 11.33,
+          "total": 21.99
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 7.67,
+          "away": 4.33,
+          "homePts": 1.0,
+          "awayPts": 0.5
+        },
+        "refExpHome": 6.3,
+        "refExpAway": 6.5,
+        "refTotal": 12.8,
+        "dominance": {
+          "side": "HOME",
+          "team": "Espanyol",
+          "teamAvg": 8.33,
+          "oppConceded": 4.33,
+          "gap": 3.0,
+          "expTeam": 6.3,
+          "note": "Espanyol တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 8.33 လုံးအထိ အားသာနေပြီး ပြိုင်ဘက်ကလည်း ပျမ်းမျှ 4.33 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Home Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+        },
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.5/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 13.66 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 21.99 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.67 / 4.33, +1.5)"
+        ]
+      }
+    },
+    {
       "id": "401883074",
       "leagueSlug": "esp.2",
       "leagueCode": "LL2",
@@ -6885,6 +7195,165 @@
       }
     },
     {
+      "id": "401884691",
+      "leagueSlug": "ger.1",
+      "leagueCode": "BUN",
+      "leagueName": "Bundesliga",
+      "leagueGroup": "top5",
+      "homeId": "124",
+      "awayId": "2950",
+      "home": "Borussia Dortmund",
+      "away": "Mainz",
+      "kickoffUTC": "2027-01-08T19:30Z",
+      "kickoffMMT": "09 Jan, 02:00 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 5.67,
+        "l3_conceded": 7.0,
+        "l3_sot": 4.0,
+        "l3_total_shots": 9.0,
+        "l3_blocked": 1.67,
+        "recent_corners": [
+          3,
+          10,
+          4
+        ],
+        "recent_conceded": [
+          7,
+          8,
+          6
+        ],
+        "recent_matches": [
+          {
+            "id": "401884699",
+            "date": "20 Dec",
+            "leagueCode": "BUN",
+            "venue": "A",
+            "opponent": "RB Leipzig",
+            "cornersWon": 3,
+            "cornersConceded": 7
+          },
+          {
+            "id": "401884709",
+            "date": "12 Dec",
+            "leagueCode": "BUN",
+            "venue": "H",
+            "opponent": "Augsburg",
+            "cornersWon": 10,
+            "cornersConceded": 8
+          },
+          {
+            "id": "401915368",
+            "date": "10 Dec",
+            "leagueCode": "UCL",
+            "venue": "H",
+            "opponent": "Inter Milan",
+            "cornersWon": 4,
+            "cornersConceded": 6
+          }
+        ],
+        "has_spike": true
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 7.33,
+        "l3_conceded": 4.67,
+        "l3_sot": 6.33,
+        "l3_total_shots": 15.67,
+        "l3_blocked": 3.67,
+        "recent_corners": [
+          10,
+          6,
+          6
+        ],
+        "recent_conceded": [
+          4,
+          3,
+          7
+        ],
+        "recent_matches": [
+          {
+            "id": "401884695",
+            "date": "19 Dec",
+            "leagueCode": "BUN",
+            "venue": "H",
+            "opponent": "Cologne",
+            "cornersWon": 10,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401884706",
+            "date": "13 Dec",
+            "leagueCode": "BUN",
+            "venue": "H",
+            "opponent": "Freiburg",
+            "cornersWon": 6,
+            "cornersConceded": 3
+          },
+          {
+            "id": "401884717",
+            "date": "05 Dec",
+            "leagueCode": "BUN",
+            "venue": "A",
+            "opponent": "RB Leipzig",
+            "cornersWon": 6,
+            "cornersConceded": 7
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 6.5,
+        "maxScore": 7.0,
+        "tier": "GOLDEN",
+        "verdict": "GOLDEN BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 3.0,
+          "max": 3.0,
+          "home": 5.67,
+          "away": 7.33,
+          "total": 13.0
+        },
+        "l2": {
+          "pts": 2.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 5.67,
+          "away": 10.0,
+          "total": 15.67
+        },
+        "l3": {
+          "pts": 1.5,
+          "max": 2.0,
+          "home": 7.0,
+          "away": 4.67,
+          "homePts": 1.0,
+          "awayPts": 0.5
+        },
+        "refExpHome": 5.2,
+        "refExpAway": 7.2,
+        "refTotal": 12.4,
+        "dominance": {
+          "side": "AWAY",
+          "team": "Mainz",
+          "teamAvg": 7.33,
+          "oppConceded": 7.0,
+          "gap": 1.7,
+          "expTeam": 7.2,
+          "note": "Mainz တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 7.33 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 7.0 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+        },
+        "hasSpike": true,
+        "spikeNote": "Borussia Dortmund ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
+        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.5/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 13.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 15.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.0 / 4.67, +1.5)"
+        ]
+      }
+    },
+    {
       "id": "401939119",
       "leagueSlug": "eng.fa",
       "leagueCode": "FAC",
@@ -7334,165 +7803,6 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 13.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
           "SOT+Blocked စုစုပေါင်း 17.34 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "Wolverhampton Wanderers (3.67) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
-    {
-      "id": "401884691",
-      "leagueSlug": "ger.1",
-      "leagueCode": "BUN",
-      "leagueName": "Bundesliga",
-      "leagueGroup": "top5",
-      "homeId": "124",
-      "awayId": "2950",
-      "home": "Borussia Dortmund",
-      "away": "Mainz",
-      "kickoffUTC": "2027-01-08T19:30Z",
-      "kickoffMMT": "09 Jan, 02:00 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.67,
-        "l3_conceded": 7.0,
-        "l3_sot": 4.0,
-        "l3_total_shots": 9.0,
-        "l3_blocked": 1.67,
-        "recent_corners": [
-          3,
-          10,
-          4
-        ],
-        "recent_conceded": [
-          7,
-          8,
-          6
-        ],
-        "recent_matches": [
-          {
-            "id": "401884699",
-            "date": "20 Dec",
-            "leagueCode": "BUN",
-            "venue": "A",
-            "opponent": "RB Leipzig",
-            "cornersWon": 3,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401884709",
-            "date": "12 Dec",
-            "leagueCode": "BUN",
-            "venue": "H",
-            "opponent": "Augsburg",
-            "cornersWon": 10,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401915368",
-            "date": "10 Dec",
-            "leagueCode": "UCL",
-            "venue": "H",
-            "opponent": "Inter Milan",
-            "cornersWon": 4,
-            "cornersConceded": 6
-          }
-        ],
-        "has_spike": true
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 7.33,
-        "l3_conceded": 4.67,
-        "l3_sot": 6.33,
-        "l3_total_shots": 15.67,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          10,
-          6,
-          6
-        ],
-        "recent_conceded": [
-          4,
-          3,
-          7
-        ],
-        "recent_matches": [
-          {
-            "id": "401884695",
-            "date": "19 Dec",
-            "leagueCode": "BUN",
-            "venue": "H",
-            "opponent": "Cologne",
-            "cornersWon": 10,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401884706",
-            "date": "13 Dec",
-            "leagueCode": "BUN",
-            "venue": "H",
-            "opponent": "Freiburg",
-            "cornersWon": 6,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401884717",
-            "date": "05 Dec",
-            "leagueCode": "BUN",
-            "venue": "A",
-            "opponent": "RB Leipzig",
-            "cornersWon": 6,
-            "cornersConceded": 7
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 6.5,
-        "maxScore": 7.0,
-        "tier": "GOLDEN",
-        "verdict": "GOLDEN BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 5.67,
-          "away": 7.33,
-          "total": 13.0
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 5.67,
-          "away": 10.0,
-          "total": 15.67
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 7.0,
-          "away": 4.67,
-          "homePts": 1.0,
-          "awayPts": 0.5
-        },
-        "refExpHome": 5.2,
-        "refExpAway": 7.2,
-        "refTotal": 12.4,
-        "dominance": {
-          "side": "AWAY",
-          "team": "Mainz",
-          "teamAvg": 7.33,
-          "oppConceded": 7.0,
-          "gap": 1.7,
-          "expTeam": 7.2,
-          "note": "Mainz တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 7.33 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 7.0 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": true,
-        "spikeNote": "Borussia Dortmund ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.5/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 13.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 15.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.0 / 4.67, +1.5)"
         ]
       }
     },

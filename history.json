@@ -1,53 +1,53 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "31 Dec 2026, 06:30 PM",
+  "updatedAtMMT": "01 Jan 2027, 02:15 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 935,
+    "totalGraded": 909,
     "pendingCount": 90,
     "picksSummary": {
-      "hits": 241,
-      "misses": 177,
-      "total": 418,
-      "hitRate": 57.7
+      "hits": 238,
+      "misses": 174,
+      "total": 412,
+      "hitRate": 57.8
     },
     "allSummary": {
-      "hits": 512,
-      "misses": 423,
-      "total": 935,
+      "hits": 498,
+      "misses": 411,
+      "total": 909,
       "hitRate": 54.8
     },
     "byTier": {
       "GOLDEN": {
         "hits": 55,
-        "misses": 35,
-        "total": 90,
-        "hitRate": 61.1
+        "misses": 34,
+        "total": 89,
+        "hitRate": 61.8
       },
       "VALUE": {
-        "hits": 186,
-        "misses": 142,
-        "total": 328,
+        "hits": 183,
+        "misses": 140,
+        "total": 323,
         "hitRate": 56.7
       },
       "RISKY": {
-        "hits": 184,
-        "misses": 155,
-        "total": 339,
-        "hitRate": 54.3
+        "hits": 177,
+        "misses": 151,
+        "total": 328,
+        "hitRate": 54.0
       },
       "NO_BET": {
-        "hits": 87,
-        "misses": 91,
-        "total": 178,
-        "hitRate": 48.9
+        "hits": 83,
+        "misses": 86,
+        "total": 169,
+        "hitRate": 49.1
       }
     },
     "exactMode": {
-      "hits": 241,
-      "misses": 177,
-      "total": 418,
-      "hitRate": 57.7
+      "hits": 238,
+      "misses": 174,
+      "total": 412,
+      "hitRate": 57.8
     },
     "fallbackMode": {
       "hits": 0,
@@ -56,6 +56,14 @@
       "hitRate": 0.0
     },
     "byLeague": [
+      {
+        "code": "UEL",
+        "name": "Europa League",
+        "hits": 4,
+        "misses": 1,
+        "total": 5,
+        "hitRate": 80.0
+      },
       {
         "code": "FAC",
         "name": "FA Cup",
@@ -161,14 +169,6 @@
         "hitRate": 57.1
       },
       {
-        "code": "UEL",
-        "name": "Europa League",
-        "hits": 4,
-        "misses": 3,
-        "total": 7,
-        "hitRate": 57.1
-      },
-      {
         "code": "BL2",
         "name": "2. Bundesliga",
         "hits": 15,
@@ -191,14 +191,6 @@
         "misses": 13,
         "total": 28,
         "hitRate": 53.6
-      },
-      {
-        "code": "UECL",
-        "name": "Conference League",
-        "hits": 6,
-        "misses": 6,
-        "total": 12,
-        "hitRate": 50.0
       },
       {
         "code": "LMX",
@@ -247,6 +239,14 @@
         "misses": 7,
         "total": 12,
         "hitRate": 41.7
+      },
+      {
+        "code": "UECL",
+        "name": "Conference League",
+        "hits": 3,
+        "misses": 5,
+        "total": 8,
+        "hitRate": 37.5
       },
       {
         "code": "EFL",
