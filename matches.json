@@ -1,165 +1,14 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2027-01-01T17:59:22.859060+00:00",
-  "updatedAtMMT": "02 Jan 2027, 12:29 AM",
+  "updatedAtUTC": "2027-01-01T23:28:29.337871+00:00",
+  "updatedAtMMT": "02 Jan 2027, 05:58 AM",
   "leagueCount": 28,
-  "matchCount": 62,
+  "matchCount": 61,
   "goldenCount": 8,
-  "valueCount": 18,
+  "valueCount": 19,
   "filteredLowDataCount": 26,
   "matches": [
-    {
-      "id": "401879182",
-      "leagueSlug": "eng.1",
-      "leagueCode": "EPL",
-      "leagueName": "Premier League",
-      "leagueGroup": "top5",
-      "homeId": "357",
-      "awayId": "368",
-      "home": "Leeds United",
-      "away": "Everton",
-      "kickoffUTC": "2027-01-01T20:00Z",
-      "kickoffMMT": "02 Jan, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.67,
-        "l3_conceded": 2.67,
-        "l3_sot": 5.67,
-        "l3_total_shots": 13.0,
-        "l3_blocked": 3.0,
-        "recent_corners": [
-          7,
-          5,
-          5
-        ],
-        "recent_conceded": [
-          2,
-          5,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401879190",
-            "date": "30 Dec",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Hull",
-            "cornersWon": 7,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401878737",
-            "date": "26 Dec",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Aston Villa",
-            "cornersWon": 5,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401879201",
-            "date": "19 Dec",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Fulham",
-            "cornersWon": 5,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.0,
-        "l3_conceded": 4.0,
-        "l3_sot": 2.67,
-        "l3_total_shots": 12.33,
-        "l3_blocked": 3.0,
-        "recent_corners": [
-          4,
-          11,
-          3
-        ],
-        "recent_conceded": [
-          4,
-          4,
-          4
-        ],
-        "recent_matches": [
-          {
-            "id": "401879192",
-            "date": "30 Dec",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Man City",
-            "cornersWon": 4,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401879197",
-            "date": "26 Dec",
-            "leagueCode": "EPL",
-            "venue": "H",
-            "opponent": "Sunderland",
-            "cornersWon": 11,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401879198",
-            "date": "20 Dec",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Nottm Forest",
-            "cornersWon": 3,
-            "cornersConceded": 4
-          }
-        ],
-        "has_spike": true
-      },
-      "cn": {
-        "score": 3.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 5.67,
-          "away": 6.0,
-          "total": 11.67
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 8.67,
-          "away": 5.67,
-          "total": 14.34
-        },
-        "l3": {
-          "pts": 0.0,
-          "max": 2.0,
-          "home": 2.67,
-          "away": 4.0,
-          "homePts": -0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 4.8,
-        "refExpAway": 4.3,
-        "refTotal": 9.1,
-        "dominance": null,
-        "hasSpike": true,
-        "spikeNote": "Everton ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 3.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 11.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 14.34 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "Leeds United (2.67) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
-        ]
-      }
-    },
     {
       "id": "401892107",
       "leagueSlug": "aus.1",
@@ -4347,22 +4196,31 @@
       },
       "awayStats": {
         "sample_size": 3,
-        "l3_corners": 6.0,
-        "l3_conceded": 4.0,
-        "l3_sot": 2.67,
-        "l3_total_shots": 12.33,
+        "l3_corners": 5.33,
+        "l3_conceded": 5.67,
+        "l3_sot": 2.33,
+        "l3_total_shots": 12.67,
         "l3_blocked": 3.0,
         "recent_corners": [
+          1,
           4,
-          11,
-          3
+          11
         ],
         "recent_conceded": [
-          4,
+          9,
           4,
           4
         ],
         "recent_matches": [
+          {
+            "id": "401879182",
+            "date": "02 Jan",
+            "leagueCode": "EPL",
+            "venue": "A",
+            "opponent": "Leeds",
+            "cornersWon": 1,
+            "cornersConceded": 9
+          },
           {
             "id": "401879192",
             "date": "30 Dec",
@@ -4380,59 +4238,58 @@
             "opponent": "Sunderland",
             "cornersWon": 11,
             "cornersConceded": 4
-          },
-          {
-            "id": "401879198",
-            "date": "20 Dec",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Nottm Forest",
-            "cornersWon": 3,
-            "cornersConceded": 4
           }
         ],
         "has_spike": true
       },
       "cn": {
-        "score": 4.0,
+        "score": 4.5,
         "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
         "targetLine": 9.5,
         "l1": {
           "pts": 3.0,
           "max": 3.0,
           "home": 7.0,
-          "away": 6.0,
-          "total": 13.0
+          "away": 5.33,
+          "total": 12.33
         },
         "l2": {
           "pts": 1.0,
           "max": 2.0,
           "mode": "exact",
           "home": 7.67,
-          "away": 5.67,
-          "total": 13.34
+          "away": 5.33,
+          "total": 13.0
         },
         "l3": {
-          "pts": 0.0,
+          "pts": 0.5,
           "max": 2.0,
           "home": 3.67,
-          "away": 4.0,
+          "away": 5.67,
           "homePts": -0.5,
-          "awayPts": 0.5
+          "awayPts": 1.0
         },
-        "refExpHome": 5.5,
-        "refExpAway": 4.8,
-        "refTotal": 10.3,
-        "dominance": null,
+        "refExpHome": 6.3,
+        "refExpAway": 4.5,
+        "refTotal": 10.8,
+        "dominance": {
+          "side": "HOME",
+          "team": "Wolverhampton Wanderers",
+          "teamAvg": 7.0,
+          "oppConceded": 5.67,
+          "gap": 1.7,
+          "expTeam": 6.3,
+          "note": "Wolverhampton Wanderers တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 7.0 လုံးအထိ အားသာနေပြီး ပြိုင်ဘက်ကလည်း ပျမ်းမျှ 5.67 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Home Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+        },
         "hasSpike": true,
         "spikeNote": "Everton ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
+        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
         "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 13.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 13.34 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "Wolverhampton Wanderers (3.67) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
+          "L3 ထောင့်ကန်ဘောပေါင်း 12.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
+          "SOT+Blocked စုစုပေါင်း 13.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (3.67 / 5.67, +0.5)"
         ]
       }
     },
@@ -5229,22 +5086,31 @@
       "kickoffMMT": "13 Jan, 02:30 AM",
       "homeStats": {
         "sample_size": 3,
-        "l3_corners": 6.0,
-        "l3_conceded": 4.0,
-        "l3_sot": 2.67,
-        "l3_total_shots": 12.33,
+        "l3_corners": 5.33,
+        "l3_conceded": 5.67,
+        "l3_sot": 2.33,
+        "l3_total_shots": 12.67,
         "l3_blocked": 3.0,
         "recent_corners": [
+          1,
           4,
-          11,
-          3
+          11
         ],
         "recent_conceded": [
-          4,
+          9,
           4,
           4
         ],
         "recent_matches": [
+          {
+            "id": "401879182",
+            "date": "02 Jan",
+            "leagueCode": "EPL",
+            "venue": "A",
+            "opponent": "Leeds",
+            "cornersWon": 1,
+            "cornersConceded": 9
+          },
           {
             "id": "401879192",
             "date": "30 Dec",
@@ -5261,15 +5127,6 @@
             "venue": "H",
             "opponent": "Sunderland",
             "cornersWon": 11,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401879198",
-            "date": "20 Dec",
-            "leagueCode": "EPL",
-            "venue": "A",
-            "opponent": "Nottm Forest",
-            "cornersWon": 3,
             "cornersConceded": 4
           }
         ],
@@ -5324,45 +5181,45 @@
         "has_spike": false
       },
       "cn": {
-        "score": 5.0,
+        "score": 4.5,
         "maxScore": 7.0,
         "tier": "VALUE",
         "verdict": "VALUE BET",
         "targetLine": 9.5,
         "l1": {
-          "pts": 2.0,
+          "pts": 1.0,
           "max": 3.0,
-          "home": 6.0,
+          "home": 5.33,
           "away": 4.33,
-          "total": 10.33
+          "total": 9.66
         },
         "l2": {
           "pts": 2.0,
           "max": 2.0,
           "mode": "exact",
-          "home": 5.67,
+          "home": 5.33,
           "away": 10.0,
-          "total": 15.67
+          "total": 15.33
         },
         "l3": {
-          "pts": 1.0,
+          "pts": 1.5,
           "max": 2.0,
-          "home": 4.0,
+          "home": 5.67,
           "away": 4.67,
-          "homePts": 0.5,
+          "homePts": 1.0,
           "awayPts": 0.5
         },
-        "refExpHome": 5.3,
-        "refExpAway": 4.2,
-        "refTotal": 9.5,
+        "refExpHome": 5.0,
+        "refExpAway": 5.0,
+        "refTotal": 10.0,
         "dominance": null,
         "hasSpike": true,
         "spikeNote": "Everton ၏ နောက်ဆုံး ၃ ပွဲမှတ်တမ်းတွင် တစ်ပွဲတည်း ထောင့်ကန်ဘော အလွန်များ/နည်း ကွာဟမှု (Outlier Spike) ရှိနေ၍ ပျမ်းမျှဂဏန်းကို သတိထားစစ်ဆေးပါ။",
-        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "summaryText": "စုစုပေါင်း 4.5/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
         "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 10.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 15.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (4.0 / 4.67, +1)"
+          "L3 ထောင့်ကန်ဘောပေါင်း 9.66 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
+          "SOT+Blocked စုစုပေါင်း 15.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.67 / 4.67, +1.5)"
         ]
       }
     },

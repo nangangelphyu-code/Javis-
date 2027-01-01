@@ -1,10 +1,10 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "02 Jan 2027, 12:29 AM",
+  "updatedAtMMT": "02 Jan 2027, 05:58 AM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 929,
-    "pendingCount": 70,
+    "totalGraded": 931,
+    "pendingCount": 68,
     "picksSummary": {
       "hits": 246,
       "misses": 179,
@@ -12,10 +12,10 @@
       "hitRate": 57.9
     },
     "allSummary": {
-      "hits": 511,
+      "hits": 513,
       "misses": 418,
-      "total": 929,
-      "hitRate": 55.0
+      "total": 931,
+      "hitRate": 55.1
     },
     "byTier": {
       "GOLDEN": {
@@ -31,16 +31,16 @@
         "hitRate": 57.3
       },
       "RISKY": {
-        "hits": 181,
+        "hits": 182,
         "misses": 153,
-        "total": 334,
-        "hitRate": 54.2
+        "total": 335,
+        "hitRate": 54.3
       },
       "NO_BET": {
-        "hits": 84,
+        "hits": 85,
         "misses": 86,
-        "total": 170,
-        "hitRate": 49.4
+        "total": 171,
+        "hitRate": 49.7
       }
     },
     "exactMode": {
@@ -2115,12 +2115,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": true,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 9,
+      "actualAwayCorners": 1,
+      "actualTotal": 10,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "02 Jan, 05:58 AM"
     },
     {
       "id": "401879663",
@@ -2142,12 +2143,13 @@
       "targetLine": 9.5,
       "dominanceSide": null,
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 8,
+      "actualAwayCorners": 3,
+      "actualTotal": 11,
+      "grade": "HIT",
+      "isExtraTime": false,
+      "gradedAtMMT": "02 Jan, 05:58 AM"
     },
     {
       "id": "401879665",
