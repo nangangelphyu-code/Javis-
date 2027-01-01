@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:34:47Z",
+  "generated_at": "2027-01-01T06:50:54Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -797,6 +797,1026 @@
             "opp": "Chapecoense",
             "cr": 7,
             "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949766",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Argentinos Juniors",
+      "away_team": "Gimnasia (Mendoza)",
+      "home_id": "3",
+      "away_id": "11972",
+      "score": 3.0,
+      "ref_exp": 8.9,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 3.33,
+        "home_l3_chaos": 6.67,
+        "away_l3_chaos": 8.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.0,
+        "away_l3_conceded": 3.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "22 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Independiente",
+            "cr": 7,
+            "con": 5
+          },
+          {
+            "date": "08 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Huracán ",
+            "cr": 7,
+            "con": 4
+          },
+          {
+            "date": "03 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Atl Tucumán",
+            "cr": 3,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "23 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Rosario Central",
+            "cr": 1,
+            "con": 4
+          },
+          {
+            "date": "08 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Ind. Rivadavia",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "02 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Lanús ",
+            "cr": 6,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949782",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Central Córdoba (Santiago del Estero)",
+      "away_team": "Defensa y Justicia",
+      "home_id": "11989",
+      "away_id": "8950",
+      "score": 3.0,
+      "ref_exp": 11.1,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.0,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 5.0,
+        "away_l3_chaos": 7.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 8.0,
+        "away_l3_conceded": 6.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "09 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Lanús ",
+            "cr": 3,
+            "con": 8
+          },
+          {
+            "date": "03 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Platense",
+            "cr": 5,
+            "con": 14
+          },
+          {
+            "date": "26 Oct",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Vélez ",
+            "cr": 4,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "22 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Barracas",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "08 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Boca ",
+            "cr": 2,
+            "con": 10
+          },
+          {
+            "date": "03 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Independiente",
+            "cr": 5,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949750",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Deportivo Riestra",
+      "away_team": "Rosario Central",
+      "home_id": "17702",
+      "away_id": "17",
+      "score": 4.0,
+      "ref_exp": 11.1,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 6.67,
+        "away_l3_chaos": 4.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 8.0,
+        "away_l3_conceded": 6.0,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "07 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Independiente",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "01 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Talleres ",
+            "cr": 8,
+            "con": 4
+          },
+          {
+            "date": "27 Oct",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Instituto",
+            "cr": 1,
+            "con": 13
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "13 Dec",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "River Plate",
+            "cr": 2,
+            "con": 7
+          },
+          {
+            "date": "07 Dec",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Boca ",
+            "cr": 1,
+            "con": 7
+          },
+          {
+            "date": "30 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Barracas",
+            "cr": 8,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949756",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Huracán",
+      "away_team": "Banfield",
+      "home_id": "10",
+      "away_id": "235",
+      "score": 4.5,
+      "ref_exp": 9.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.33,
+        "away_l3_corners": 5.33,
+        "home_l3_chaos": 10.33,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.67,
+        "away_l3_conceded": 5.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "23 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Instituto",
+            "cr": 3,
+            "con": 2
+          },
+          {
+            "date": "08 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Argentinos ",
+            "cr": 4,
+            "con": 7
+          },
+          {
+            "date": "31 Oct",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Tigre",
+            "cr": 9,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "07 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Atl Tucumán",
+            "cr": 6,
+            "con": 4
+          },
+          {
+            "date": "03 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Ind. Rivadavia",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "25 Oct",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Lanús ",
+            "cr": 6,
+            "con": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949768",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Independiente Rivadavia",
+      "away_team": "Platense",
+      "home_id": "9744",
+      "away_id": "7764",
+      "score": 3.5,
+      "ref_exp": 10.6,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.33,
+        "away_l3_corners": 8.67,
+        "home_l3_chaos": 4.67,
+        "away_l3_chaos": 10.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.0,
+        "away_l3_conceded": 3.33,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "26 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Boca ",
+            "cr": 1,
+            "con": 11
+          },
+          {
+            "date": "08 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Gimnasia (M)",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "03 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Banfield",
+            "cr": 6,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "07 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "San Lorenzo ",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "03 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "C. Córdoba (SE)",
+            "cr": 14,
+            "con": 5
+          },
+          {
+            "date": "24 Oct",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Gimnasia (M)",
+            "cr": 9,
+            "con": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949753",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Lanús",
+      "away_team": "San Lorenzo",
+      "home_id": "12",
+      "away_id": "18",
+      "score": 3.5,
+      "ref_exp": 9.7,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.33,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 7.33,
+        "away_l3_chaos": 6.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.67,
+        "away_l3_conceded": 5.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "23 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "River Plate",
+            "cr": 4,
+            "con": 5
+          },
+          {
+            "date": "09 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "C. Córdoba (SE)",
+            "cr": 8,
+            "con": 3
+          },
+          {
+            "date": "02 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Gimnasia (M)",
+            "cr": 4,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "07 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Platense",
+            "cr": 3,
+            "con": 3
+          },
+          {
+            "date": "01 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Vélez ",
+            "cr": 2,
+            "con": 9
+          },
+          {
+            "date": "25 Oct",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Newell's",
+            "cr": 6,
+            "con": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949774",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Newell's Old Boys",
+      "away_team": "Barracas Central",
+      "home_id": "14",
+      "away_id": "10060",
+      "score": 2.5,
+      "ref_exp": 8.7,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.33,
+        "away_l3_corners": 2.67,
+        "home_l3_chaos": 7.34,
+        "away_l3_chaos": 7.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.67,
+        "away_l3_conceded": 6.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "24 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Gimnasia LP",
+            "cr": 8,
+            "con": 4
+          },
+          {
+            "date": "08 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Instituto",
+            "cr": 3,
+            "con": 1
+          },
+          {
+            "date": "02 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Unión (SF)",
+            "cr": 5,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Rosario Central",
+            "cr": 4,
+            "con": 8
+          },
+          {
+            "date": "22 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Def. y Jus.",
+            "cr": 3,
+            "con": 4
+          },
+          {
+            "date": "07 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Racing ",
+            "cr": 1,
+            "con": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949769",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "River Plate",
+      "away_team": "Gimnasia La Plata",
+      "home_id": "16",
+      "away_id": "9",
+      "score": 3.5,
+      "ref_exp": 8.9,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 3.67,
+        "home_l3_chaos": 10.67,
+        "away_l3_chaos": 7.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 1.67,
+        "away_l3_conceded": 7.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "13 Dec",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Rosario Central",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "07 Dec",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Independiente",
+            "cr": 4,
+            "con": 2
+          },
+          {
+            "date": "29 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Instituto",
+            "cr": 4,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Boca ",
+            "cr": 5,
+            "con": 7
+          },
+          {
+            "date": "24 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Newell's",
+            "cr": 4,
+            "con": 8
+          },
+          {
+            "date": "06 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Belgrano ",
+            "cr": 2,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949787",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Sarmiento (Junín)",
+      "away_team": "Atlético Tucumán",
+      "home_id": "10158",
+      "away_id": "9785",
+      "score": 3.0,
+      "ref_exp": 11.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.33,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 4.67,
+        "away_l3_chaos": 5.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.67,
+        "away_l3_conceded": 6.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "07 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Tigre",
+            "cr": 4,
+            "con": 4
+          },
+          {
+            "date": "31 Oct",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Rosario Central",
+            "cr": 2,
+            "con": 13
+          },
+          {
+            "date": "24 Oct",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Gimnasia LP",
+            "cr": 7,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "07 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Banfield",
+            "cr": 4,
+            "con": 6
+          },
+          {
+            "date": "03 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Argentinos ",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "24 Oct",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Tigre",
+            "cr": 4,
+            "con": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949755",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Talleres (Córdoba)",
+      "away_team": "Instituto (Córdoba)",
+      "home_id": "19",
+      "away_id": "2975",
+      "score": 1.5,
+      "ref_exp": 7.3,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 1.33,
+        "home_l3_chaos": 7.33,
+        "away_l3_chaos": 4.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.33,
+        "away_l3_conceded": 3.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "08 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Estudiantes",
+            "cr": 2,
+            "con": 5
+          },
+          {
+            "date": "01 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Riestra",
+            "cr": 4,
+            "con": 8
+          },
+          {
+            "date": "25 Oct",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Def. y Jus.",
+            "cr": 8,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "River Plate",
+            "cr": 1,
+            "con": 4
+          },
+          {
+            "date": "23 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Huracán ",
+            "cr": 2,
+            "con": 3
+          },
+          {
+            "date": "08 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Newell's",
+            "cr": 1,
+            "con": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949771",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Tigre",
+      "away_team": "Vélez Sarsfield",
+      "home_id": "7767",
+      "away_id": "21",
+      "score": 6.0,
+      "ref_exp": 12.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.33,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 7.33,
+        "away_l3_chaos": 9.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.67,
+        "away_l3_conceded": 8.33,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "07 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Sarmiento (J)",
+            "cr": 4,
+            "con": 4
+          },
+          {
+            "date": "31 Oct",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Huracán ",
+            "cr": 2,
+            "con": 9
+          },
+          {
+            "date": "24 Oct",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Atl Tucumán",
+            "cr": 10,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "29 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Independiente",
+            "cr": 7,
+            "con": 12
+          },
+          {
+            "date": "21 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Belgrano ",
+            "cr": 6,
+            "con": 8
+          },
+          {
+            "date": "07 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Unión (SF)",
+            "cr": 1,
+            "con": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "401949752",
+      "formula_ver": "v4.2",
+      "league": "Argentina Liga",
+      "league_slug": "arg.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-24T20:00:00Z",
+      "home_team": "Unión (Santa Fe)",
+      "away_team": "Belgrano (Córdoba)",
+      "home_id": "20",
+      "away_id": "4",
+      "score": 5.5,
+      "ref_exp": 11.3,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 4.67,
+        "away_l3_corners": 6.67,
+        "home_l3_chaos": 8.0,
+        "away_l3_chaos": 10.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 7.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "07 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Vélez ",
+            "cr": 5,
+            "con": 1
+          },
+          {
+            "date": "02 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Newell's",
+            "cr": 3,
+            "con": 5
+          },
+          {
+            "date": "27 Oct",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Estudiantes",
+            "cr": 6,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "21 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Vélez ",
+            "cr": 8,
+            "con": 6
+          },
+          {
+            "date": "06 Nov",
+            "comp": "ARG",
+            "ha": "A",
+            "opp": "Gimnasia LP",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "02 Nov",
+            "comp": "ARG",
+            "ha": "H",
+            "opp": "Barracas",
+            "cr": 5,
+            "con": 14
           }
         ]
       }
@@ -5902,6 +6922,91 @@
       }
     },
     {
+      "id": "401892107",
+      "formula_ver": "v4.2",
+      "league": "A-League",
+      "league_slug": "aus.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T04:00:00Z",
+      "home_team": "Wellington Phoenix",
+      "away_team": "Newcastle Jets",
+      "home_id": "8352",
+      "away_id": "5323",
+      "score": 5.0,
+      "ref_exp": 12.6,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.33,
+        "away_l3_corners": 6.67,
+        "home_l3_chaos": 6.67,
+        "away_l3_chaos": 7.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.0,
+        "away_l3_conceded": 8.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "29 Dec",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Melbourne V",
+            "cr": 1,
+            "con": 12
+          },
+          {
+            "date": "19 Dec",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "Auckland",
+            "cr": 7,
+            "con": 4
+          },
+          {
+            "date": "13 Dec",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Western Sydney",
+            "cr": 2,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "26 Dec",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Western Sydney",
+            "cr": 4,
+            "con": 8
+          },
+          {
+            "date": "20 Dec",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Adelaide Utd",
+            "cr": 9,
+            "con": 10
+          },
+          {
+            "date": "12 Dec",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Melbourne V",
+            "cr": 7,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
       "id": "401879182",
       "formula_ver": "v4.2",
       "league": "Premier League",
@@ -7772,6 +8877,91 @@
       }
     },
     {
+      "id": "401892108",
+      "formula_ver": "v4.2",
+      "league": "A-League",
+      "league_slug": "aus.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-01T08:00:00Z",
+      "home_team": "Western Sydney Wanderers FC",
+      "away_team": "Macarthur FC",
+      "home_id": "13696",
+      "away_id": "19340",
+      "score": 4.5,
+      "ref_exp": 10.2,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 11.67,
+        "away_l3_chaos": 9.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.67,
+        "away_l3_conceded": 6.0,
+        "home_spike": false,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "26 Dec",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "Newcastle Jets",
+            "cr": 8,
+            "con": 4
+          },
+          {
+            "date": "19 Dec",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Brisbane",
+            "cr": 2,
+            "con": 5
+          },
+          {
+            "date": "13 Dec",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "Wellington",
+            "cr": 5,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "28 Dec",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Sydney FC",
+            "cr": 2,
+            "con": 7
+          },
+          {
+            "date": "21 Dec",
+            "comp": "ALE",
+            "ha": "H",
+            "opp": "CC Mariners",
+            "cr": 11,
+            "con": 4
+          },
+          {
+            "date": "11 Dec",
+            "comp": "ALE",
+            "ha": "A",
+            "opp": "Adelaide Utd",
+            "cr": 4,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
       "id": "401892109",
       "formula_ver": "v4.2",
       "league": "A-League",
@@ -7784,10 +8974,10 @@
       "away_id": "5321",
       "score": 6.5,
       "ref_exp": 12.2,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 4,
+      "actual_away_corners": 2,
+      "actual_corners": 6,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
