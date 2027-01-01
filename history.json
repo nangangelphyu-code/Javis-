@@ -1,28 +1,28 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
-  "updatedAtMMT": "01 Jan 2027, 07:47 AM",
+  "updatedAtMMT": "01 Jan 2027, 03:59 PM",
   "summary": {
     "standardLine": 9.5,
-    "totalGraded": 909,
+    "totalGraded": 910,
     "pendingCount": 90,
     "picksSummary": {
       "hits": 238,
-      "misses": 174,
-      "total": 412,
-      "hitRate": 57.8
+      "misses": 175,
+      "total": 413,
+      "hitRate": 57.6
     },
     "allSummary": {
       "hits": 498,
-      "misses": 411,
-      "total": 909,
-      "hitRate": 54.8
+      "misses": 412,
+      "total": 910,
+      "hitRate": 54.7
     },
     "byTier": {
       "GOLDEN": {
         "hits": 55,
-        "misses": 34,
-        "total": 89,
-        "hitRate": 61.8
+        "misses": 35,
+        "total": 90,
+        "hitRate": 61.1
       },
       "VALUE": {
         "hits": 183,
@@ -45,9 +45,9 @@
     },
     "exactMode": {
       "hits": 238,
-      "misses": 174,
-      "total": 412,
-      "hitRate": 57.8
+      "misses": 175,
+      "total": 413,
+      "hitRate": 57.6
     },
     "fallbackMode": {
       "hits": 0,
@@ -153,14 +153,6 @@
         "hitRate": 57.1
       },
       {
-        "code": "ALE",
-        "name": "A-League",
-        "hits": 4,
-        "misses": 3,
-        "total": 7,
-        "hitRate": 57.1
-      },
-      {
         "code": "TUR",
         "name": "Turkish Super Lig",
         "hits": 4,
@@ -191,6 +183,14 @@
         "misses": 13,
         "total": 28,
         "hitRate": 53.6
+      },
+      {
+        "code": "ALE",
+        "name": "A-League",
+        "hits": 4,
+        "misses": 4,
+        "total": 8,
+        "hitRate": 50.0
       },
       {
         "code": "LMX",
@@ -2069,6 +2069,33 @@
       "isExtraTime": false
     },
     {
+      "id": "401892107",
+      "engineVersion": "4.1-cn-ultra-3L",
+      "leagueSlug": "aus.1",
+      "leagueCode": "ALE",
+      "leagueName": "A-League",
+      "homeId": "8352",
+      "awayId": "5323",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "kickoffUTC": "2027-01-02T04:00Z",
+      "kickoffMMT": "02 Jan, 10:30 AM",
+      "score": 5.0,
+      "tier": "VALUE",
+      "verdict": "VALUE BET",
+      "l2Mode": "exact",
+      "refTotal": 12.6,
+      "targetLine": 9.5,
+      "dominanceSide": "AWAY",
+      "hasSpike": false,
+      "status": "PENDING",
+      "actualHomeCorners": null,
+      "actualAwayCorners": null,
+      "actualTotal": null,
+      "grade": null,
+      "isExtraTime": false
+    },
+    {
       "id": "401879182",
       "engineVersion": "4.1-cn-ultra-3L",
       "leagueSlug": "eng.1",
@@ -2682,12 +2709,13 @@
       "targetLine": 9.5,
       "dominanceSide": "AWAY",
       "hasSpike": false,
-      "status": "PENDING",
-      "actualHomeCorners": null,
-      "actualAwayCorners": null,
-      "actualTotal": null,
-      "grade": null,
-      "isExtraTime": false
+      "status": "GRADED",
+      "actualHomeCorners": 4,
+      "actualAwayCorners": 2,
+      "actualTotal": 6,
+      "grade": "MISS",
+      "isExtraTime": false,
+      "gradedAtMMT": "01 Jan, 03:59 PM"
     },
     {
       "id": "401879194",
@@ -28245,46 +28273,6 @@
       "refTotal": 9.4,
       "dominanceSide": null,
       "hasSpike": true,
-      "isExtraTime": false,
-      "gradedAtMMT": "27 Nov, 05:22 AM"
-    },
-    {
-      "id": "401915805",
-      "leagueSlug": "uefa.europa.conf",
-      "leagueCode": "UECL",
-      "leagueName": "Conference League",
-      "leagueGroup": "cups",
-      "homeId": "489",
-      "awayId": "936",
-      "home": "Hajduk Split",
-      "away": "Sint-Truidense",
-      "kickoffUTC": "2026-11-26T20:00Z",
-      "kickoffMMT": "27 Nov, 02:30 AM",
-      "modelMode": "lite",
-      "stability": "Moderate",
-      "expHome": 4.34,
-      "expAway": 3.57,
-      "totalLambda": 7.91,
-      "targetLine": 9.5,
-      "overProb": 53.4,
-      "fairOdds": 1.87,
-      "minValueOdds": 2.02,
-      "isPrimeSignal": false,
-      "status": "GRADED",
-      "actualHomeCorners": 6,
-      "actualAwayCorners": 2,
-      "actualTotal": 8,
-      "grade": "MISS",
-      "absError": null,
-      "biasError": null,
-      "engineVersion": "4.1-cn-ultra-3L",
-      "score": 4.0,
-      "tier": "RISKY",
-      "verdict": "RISKY",
-      "l2Mode": "exact",
-      "refTotal": 8.8,
-      "dominanceSide": null,
-      "hasSpike": false,
       "isExtraTime": false,
       "gradedAtMMT": "27 Nov, 05:22 AM"
     }

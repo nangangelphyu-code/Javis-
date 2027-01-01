@@ -1,173 +1,14 @@
 {
   "engineVersion": "4.1-cn-ultra-3L",
   "standardLine": 9.5,
-  "updatedAtUTC": "2027-01-01T01:17:08.361563+00:00",
-  "updatedAtMMT": "01 Jan 2027, 07:47 AM",
+  "updatedAtUTC": "2027-01-01T09:29:35.146774+00:00",
+  "updatedAtMMT": "01 Jan 2027, 03:59 PM",
   "leagueCount": 28,
-  "matchCount": 90,
-  "goldenCount": 13,
+  "matchCount": 83,
+  "goldenCount": 12,
   "valueCount": 28,
-  "filteredLowDataCount": 4,
+  "filteredLowDataCount": 26,
   "matches": [
-    {
-      "id": "401892109",
-      "leagueSlug": "aus.1",
-      "leagueCode": "ALE",
-      "leagueName": "A-League",
-      "leagueGroup": "high5",
-      "homeId": "22344",
-      "awayId": "5321",
-      "home": "Auckland FC",
-      "away": "Adelaide United FC",
-      "kickoffUTC": "2027-01-01T04:00Z",
-      "kickoffMMT": "01 Jan, 10:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 3.67,
-        "l3_conceded": 5.0,
-        "l3_sot": 4.0,
-        "l3_total_shots": 11.33,
-        "l3_blocked": 2.67,
-        "recent_corners": [
-          2,
-          4,
-          5
-        ],
-        "recent_conceded": [
-          5,
-          7,
-          3
-        ],
-        "recent_matches": [
-          {
-            "id": "401892115",
-            "date": "27 Dec",
-            "leagueCode": "ALE",
-            "venue": "A",
-            "opponent": "Melbourne C",
-            "cornersWon": 2,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401892121",
-            "date": "19 Dec",
-            "leagueCode": "ALE",
-            "venue": "A",
-            "opponent": "Wellington",
-            "cornersWon": 4,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401892126",
-            "date": "12 Dec",
-            "leagueCode": "ALE",
-            "venue": "H",
-            "opponent": "Sydney FC",
-            "cornersWon": 5,
-            "cornersConceded": 3
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 10.0,
-        "l3_conceded": 5.67,
-        "l3_sot": 8.33,
-        "l3_total_shots": 18.33,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          10,
-          10,
-          10
-        ],
-        "recent_conceded": [
-          6,
-          9,
-          2
-        ],
-        "recent_matches": [
-          {
-            "id": "401892114",
-            "date": "27 Dec",
-            "leagueCode": "ALE",
-            "venue": "H",
-            "opponent": "CC Mariners",
-            "cornersWon": 10,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401892118",
-            "date": "20 Dec",
-            "leagueCode": "ALE",
-            "venue": "H",
-            "opponent": "Newcastle Jets",
-            "cornersWon": 10,
-            "cornersConceded": 9
-          },
-          {
-            "id": "401892157",
-            "date": "15 Dec",
-            "leagueCode": "ALE",
-            "venue": "H",
-            "opponent": "Brisbane",
-            "cornersWon": 10,
-            "cornersConceded": 2
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 6.5,
-        "maxScore": 7.0,
-        "tier": "GOLDEN",
-        "verdict": "GOLDEN BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 3.0,
-          "max": 3.0,
-          "home": 3.67,
-          "away": 10.0,
-          "total": 13.67
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.67,
-          "away": 12.0,
-          "total": 18.67
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 5.0,
-          "away": 5.67,
-          "homePts": 0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 4.7,
-        "refExpAway": 7.5,
-        "refTotal": 12.2,
-        "dominance": {
-          "side": "AWAY",
-          "team": "Adelaide United FC",
-          "teamAvg": 10.0,
-          "oppConceded": 5.0,
-          "gap": 6.3,
-          "expTeam": 7.5,
-          "note": "Adelaide United FC တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 10.0 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 5.0 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "အလွှာ ၃ ခုလုံး အားကောင်းပြီး 6.5/7.0 ရရှိထားသဖြင့် Over 9.5 အတွက် အခိုင်မာဆုံး Golden Pick ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 13.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+3)",
-          "SOT+Blocked စုစုပေါင်း 18.67 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (5.0 / 5.67, +1.5)"
-        ]
-      }
-    },
     {
       "id": "401879660",
       "leagueSlug": "eng.2",
@@ -3527,6 +3368,165 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 11.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
           "SOT+Blocked စုစုပေါင်း 14.34 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
           "Leeds United (2.67) ခံစစ်ကျစ်လျစ်၍ အမှတ်နှုတ်ခံရသည် (0)"
+        ]
+      }
+    },
+    {
+      "id": "401892107",
+      "leagueSlug": "aus.1",
+      "leagueCode": "ALE",
+      "leagueName": "A-League",
+      "leagueGroup": "high5",
+      "homeId": "8352",
+      "awayId": "5323",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "kickoffUTC": "2027-01-02T04:00Z",
+      "kickoffMMT": "02 Jan, 10:30 AM",
+      "homeStats": {
+        "sample_size": 3,
+        "l3_corners": 3.33,
+        "l3_conceded": 7.0,
+        "l3_sot": 4.0,
+        "l3_total_shots": 12.33,
+        "l3_blocked": 2.67,
+        "recent_corners": [
+          1,
+          7,
+          2
+        ],
+        "recent_conceded": [
+          12,
+          4,
+          5
+        ],
+        "recent_matches": [
+          {
+            "id": "401892112",
+            "date": "29 Dec",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Melbourne V",
+            "cornersWon": 1,
+            "cornersConceded": 12
+          },
+          {
+            "id": "401892121",
+            "date": "19 Dec",
+            "leagueCode": "ALE",
+            "venue": "H",
+            "opponent": "Auckland",
+            "cornersWon": 7,
+            "cornersConceded": 4
+          },
+          {
+            "id": "401892123",
+            "date": "13 Dec",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Western Sydney",
+            "cornersWon": 2,
+            "cornersConceded": 5
+          }
+        ],
+        "has_spike": false
+      },
+      "awayStats": {
+        "sample_size": 3,
+        "l3_corners": 6.67,
+        "l3_conceded": 8.33,
+        "l3_sot": 5.0,
+        "l3_total_shots": 11.67,
+        "l3_blocked": 2.33,
+        "recent_corners": [
+          4,
+          9,
+          7
+        ],
+        "recent_conceded": [
+          8,
+          10,
+          7
+        ],
+        "recent_matches": [
+          {
+            "id": "401892116",
+            "date": "26 Dec",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Western Sydney",
+            "cornersWon": 4,
+            "cornersConceded": 8
+          },
+          {
+            "id": "401892118",
+            "date": "20 Dec",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Adelaide Utd",
+            "cornersWon": 9,
+            "cornersConceded": 10
+          },
+          {
+            "id": "401892124",
+            "date": "12 Dec",
+            "leagueCode": "ALE",
+            "venue": "A",
+            "opponent": "Melbourne V",
+            "cornersWon": 7,
+            "cornersConceded": 7
+          }
+        ],
+        "has_spike": false
+      },
+      "cn": {
+        "score": 5.0,
+        "maxScore": 7.0,
+        "tier": "VALUE",
+        "verdict": "VALUE BET",
+        "targetLine": 9.5,
+        "l1": {
+          "pts": 2.0,
+          "max": 3.0,
+          "home": 3.33,
+          "away": 6.67,
+          "total": 10.0
+        },
+        "l2": {
+          "pts": 1.0,
+          "max": 2.0,
+          "mode": "exact",
+          "home": 6.67,
+          "away": 7.33,
+          "total": 14.0
+        },
+        "l3": {
+          "pts": 2.0,
+          "max": 2.0,
+          "home": 7.0,
+          "away": 8.33,
+          "homePts": 1.0,
+          "awayPts": 1.0
+        },
+        "refExpHome": 5.8,
+        "refExpAway": 6.8,
+        "refTotal": 12.6,
+        "dominance": {
+          "side": "AWAY",
+          "team": "Newcastle Jets",
+          "teamAvg": 6.67,
+          "oppConceded": 7.0,
+          "gap": 3.3,
+          "expTeam": 6.8,
+          "note": "Newcastle Jets တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 6.67 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 7.0 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
+        },
+        "hasSpike": false,
+        "spikeNote": null,
+        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
+        "reasons": [
+          "L3 ထောင့်ကန်ဘောပေါင်း 10.0 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
+          "SOT+Blocked စုစုပေါင်း 14.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
+          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (7.0 / 8.33, +2)"
         ]
       }
     },
@@ -12731,1071 +12731,6 @@
           "L3 ထောင့်ကန်ဘောပေါင်း 11.67 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
           "SOT+Blocked စုစုပေါင်း 24.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
           "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (2.33 / 5.67, +0.5)"
-        ]
-      }
-    },
-    {
-      "id": "401946977",
-      "leagueSlug": "bra.1",
-      "leagueCode": "BRA",
-      "leagueName": "Brazil Serie A",
-      "leagueGroup": "global",
-      "homeId": "3458",
-      "awayId": "2674",
-      "home": "Athletico-PR",
-      "away": "Santos",
-      "kickoffUTC": "2027-01-27T20:00Z",
-      "kickoffMMT": "28 Jan, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 3.0,
-        "l3_conceded": 3.33,
-        "l3_sot": 6.0,
-        "l3_total_shots": 14.0,
-        "l3_blocked": 2.33,
-        "recent_corners": [
-          1,
-          4,
-          4
-        ],
-        "recent_conceded": [
-          3,
-          3,
-          4
-        ],
-        "recent_matches": [
-          {
-            "id": "401841338",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "São Paulo",
-            "cornersWon": 1,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401841330",
-            "date": "30 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Mirassol",
-            "cornersWon": 4,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401841318",
-            "date": "23 Nov",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Remo",
-            "cornersWon": 4,
-            "cornersConceded": 4
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.33,
-        "l3_conceded": 5.33,
-        "l3_sot": 7.67,
-        "l3_total_shots": 16.67,
-        "l3_blocked": 5.0,
-        "recent_corners": [
-          4,
-          6,
-          9
-        ],
-        "recent_conceded": [
-          9,
-          5,
-          2
-        ],
-        "recent_matches": [
-          {
-            "id": "401841346",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Botafogo",
-            "cornersWon": 4,
-            "cornersConceded": 9
-          },
-          {
-            "id": "401841332",
-            "date": "30 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Vitória",
-            "cornersWon": 6,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401841320",
-            "date": "24 Nov",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Grêmio",
-            "cornersWon": 9,
-            "cornersConceded": 2
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 3.5,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 3.0,
-          "away": 6.33,
-          "total": 9.33
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 8.33,
-          "away": 12.67,
-          "total": 21.0
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 3.33,
-          "away": 5.33,
-          "homePts": -0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 4.2,
-        "refExpAway": 4.8,
-        "refTotal": 9.0,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 3.5/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.33 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 21.0 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (3.33 / 5.33, +0.5)"
-        ]
-      }
-    },
-    {
-      "id": "401946984",
-      "leagueSlug": "bra.1",
-      "leagueCode": "BRA",
-      "leagueName": "Brazil Serie A",
-      "leagueGroup": "global",
-      "homeId": "3445",
-      "awayId": "9169",
-      "home": "Fluminense",
-      "away": "Mirassol",
-      "kickoffUTC": "2027-01-27T20:00Z",
-      "kickoffMMT": "28 Jan, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.67,
-        "l3_conceded": 4.67,
-        "l3_sot": 7.33,
-        "l3_total_shots": 19.67,
-        "l3_blocked": 5.0,
-        "recent_corners": [
-          2,
-          4,
-          8
-        ],
-        "recent_conceded": [
-          8,
-          5,
-          1
-        ],
-        "recent_matches": [
-          {
-            "id": "401841344",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Bragantino",
-            "cornersWon": 2,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401841337",
-            "date": "28 Nov",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Cruzeiro",
-            "cornersWon": 4,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401841324",
-            "date": "23 Nov",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Mirassol",
-            "cornersWon": 8,
-            "cornersConceded": 1
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 1.33,
-        "l3_conceded": 5.67,
-        "l3_sot": 1.67,
-        "l3_total_shots": 7.67,
-        "l3_blocked": 1.0,
-        "recent_corners": [
-          0,
-          3,
-          1
-        ],
-        "recent_conceded": [
-          5,
-          4,
-          8
-        ],
-        "recent_matches": [
-          {
-            "id": "401841347",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Grêmio",
-            "cornersWon": 0,
-            "cornersConceded": 5
-          },
-          {
-            "id": "401841330",
-            "date": "30 Nov",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Athletico-PR",
-            "cornersWon": 3,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401841324",
-            "date": "23 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Fluminense",
-            "cornersWon": 1,
-            "cornersConceded": 8
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 2.5,
-        "maxScore": 7.0,
-        "tier": "NO_BET",
-        "verdict": "NO BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 0.0,
-          "max": 3.0,
-          "home": 4.67,
-          "away": 1.33,
-          "total": 6.0
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 12.33,
-          "away": 2.67,
-          "total": 15.0
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 4.67,
-          "away": 5.67,
-          "homePts": 0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 5.2,
-        "refExpAway": 3.0,
-        "refTotal": 8.2,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 2.5/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 6.0 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
-          "SOT+Blocked စုစုပေါင်း 15.0 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.67 / 5.67, +1.5)"
-        ]
-      }
-    },
-    {
-      "id": "401946978",
-      "leagueSlug": "bra.1",
-      "leagueCode": "BRA",
-      "leagueName": "Brazil Serie A",
-      "leagueGroup": "global",
-      "homeId": "6273",
-      "awayId": "6079",
-      "home": "Grêmio",
-      "away": "Red Bull Bragantino",
-      "kickoffUTC": "2027-01-27T20:00Z",
-      "kickoffMMT": "28 Jan, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 3.0,
-        "l3_conceded": 4.33,
-        "l3_sot": 3.67,
-        "l3_total_shots": 7.67,
-        "l3_blocked": 1.0,
-        "recent_corners": [
-          5,
-          2,
-          2
-        ],
-        "recent_conceded": [
-          0,
-          4,
-          9
-        ],
-        "recent_matches": [
-          {
-            "id": "401841347",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Mirassol",
-            "cornersWon": 5,
-            "cornersConceded": 0
-          },
-          {
-            "id": "401841334",
-            "date": "30 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Corinthians",
-            "cornersWon": 2,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401841320",
-            "date": "24 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Santos",
-            "cornersWon": 2,
-            "cornersConceded": 9
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 7.33,
-        "l3_conceded": 4.33,
-        "l3_sot": 6.33,
-        "l3_total_shots": 17.0,
-        "l3_blocked": 3.67,
-        "recent_corners": [
-          8,
-          9,
-          5
-        ],
-        "recent_conceded": [
-          2,
-          7,
-          4
-        ],
-        "recent_matches": [
-          {
-            "id": "401841344",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Fluminense",
-            "cornersWon": 8,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401841331",
-            "date": "30 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Internacional",
-            "cornersWon": 9,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401841321",
-            "date": "23 Nov",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Vasco",
-            "cornersWon": 5,
-            "cornersConceded": 4
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 4.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 2.0,
-          "max": 3.0,
-          "home": 3.0,
-          "away": 7.33,
-          "total": 10.33
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 4.67,
-          "away": 10.0,
-          "total": 14.67
-        },
-        "l3": {
-          "pts": 1.0,
-          "max": 2.0,
-          "home": 4.33,
-          "away": 4.33,
-          "homePts": 0.5,
-          "awayPts": 0.5
-        },
-        "refExpHome": 3.7,
-        "refExpAway": 5.8,
-        "refTotal": 9.5,
-        "dominance": {
-          "side": "AWAY",
-          "team": "Red Bull Bragantino",
-          "teamAvg": 7.33,
-          "oppConceded": 4.33,
-          "gap": 4.3,
-          "expTeam": 5.8,
-          "note": "Red Bull Bragantino တစ်သင်းတည်း ထောင့်ကန်ဘော ပျမ်းမျှ 7.33 လုံးအထိ အားသာနေပြီး အိမ်ရှင်ကလည်း ပျမ်းမျှ 4.33 လုံး ပြန်ပေးနေရသည်။ Total Over 9.5 အပြင် Away Team Corner Over သို့မဟုတ် Corner Handicap ကိုပါ စဉ်းစားနိုင်သည်။"
-        },
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 10.33 လုံးဖြင့် အရှိန်ကောင်းနေသည် (+2)",
-          "SOT+Blocked စုစုပေါင်း 14.67 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (4.33 / 4.33, +1)"
-        ]
-      }
-    },
-    {
-      "id": "401946981",
-      "leagueSlug": "bra.1",
-      "leagueCode": "BRA",
-      "leagueName": "Brazil Serie A",
-      "leagueGroup": "global",
-      "homeId": "2026",
-      "awayId": "9967",
-      "home": "São Paulo",
-      "away": "Bahia",
-      "kickoffUTC": "2027-01-27T20:00Z",
-      "kickoffMMT": "28 Jan, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 3.33,
-        "l3_conceded": 3.33,
-        "l3_sot": 4.33,
-        "l3_total_shots": 10.0,
-        "l3_blocked": 2.67,
-        "recent_corners": [
-          3,
-          4,
-          3
-        ],
-        "recent_conceded": [
-          1,
-          3,
-          6
-        ],
-        "recent_matches": [
-          {
-            "id": "401841338",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Athletico-PR",
-            "cornersWon": 3,
-            "cornersConceded": 1
-          },
-          {
-            "id": "401841329",
-            "date": "27 Nov",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Remo",
-            "cornersWon": 4,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401841326",
-            "date": "24 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Botafogo",
-            "cornersWon": 3,
-            "cornersConceded": 6
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 6.0,
-        "l3_conceded": 6.67,
-        "l3_sot": 3.33,
-        "l3_total_shots": 12.67,
-        "l3_blocked": 3.0,
-        "recent_corners": [
-          7,
-          3,
-          8
-        ],
-        "recent_conceded": [
-          4,
-          7,
-          9
-        ],
-        "recent_matches": [
-          {
-            "id": "401841339",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Atlético-MG",
-            "cornersWon": 7,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401841336",
-            "date": "29 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Botafogo",
-            "cornersWon": 3,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401841327",
-            "date": "22 Nov",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Coritiba",
-            "cornersWon": 8,
-            "cornersConceded": 9
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 2.5,
-        "maxScore": 7.0,
-        "tier": "NO_BET",
-        "verdict": "NO BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 3.33,
-          "away": 6.0,
-          "total": 9.33
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 7.0,
-          "away": 6.33,
-          "total": 13.33
-        },
-        "l3": {
-          "pts": 0.5,
-          "max": 2.0,
-          "home": 3.33,
-          "away": 6.67,
-          "homePts": -0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 5.0,
-        "refExpAway": 4.7,
-        "refTotal": 9.7,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 2.5/7.0 သာ ရှိသဖြင့် ထောင့်ကန်ဘောနည်းနိုင်သောကြောင့် ရှောင်သင့်သောပွဲ (No Bet) ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.33 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 13.33 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "ခံစစ်ပြန်ပေးရမှု သင့်တင့်သည် (3.33 / 6.67, +0.5)"
-        ]
-      }
-    },
-    {
-      "id": "401946983",
-      "leagueSlug": "bra.1",
-      "leagueCode": "BRA",
-      "leagueName": "Brazil Serie A",
-      "leagueGroup": "global",
-      "homeId": "3454",
-      "awayId": "874",
-      "home": "Vasco da Gama",
-      "away": "Corinthians",
-      "kickoffUTC": "2027-01-27T20:00Z",
-      "kickoffMMT": "28 Jan, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 6.0,
-        "l3_sot": 3.33,
-        "l3_total_shots": 12.0,
-        "l3_blocked": 3.33,
-        "recent_corners": [
-          7,
-          4,
-          4
-        ],
-        "recent_conceded": [
-          3,
-          10,
-          5
-        ],
-        "recent_matches": [
-          {
-            "id": "401841342",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Vitória",
-            "cornersWon": 7,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401841328",
-            "date": "30 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Atlético-MG",
-            "cornersWon": 4,
-            "cornersConceded": 10
-          },
-          {
-            "id": "401841321",
-            "date": "23 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Bragantino",
-            "cornersWon": 4,
-            "cornersConceded": 5
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 2.67,
-        "l3_conceded": 6.33,
-        "l3_sot": 4.67,
-        "l3_total_shots": 14.0,
-        "l3_blocked": 4.0,
-        "recent_corners": [
-          4,
-          4,
-          0
-        ],
-        "recent_conceded": [
-          3,
-          2,
-          14
-        ],
-        "recent_matches": [
-          {
-            "id": "401841345",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Remo",
-            "cornersWon": 4,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401841334",
-            "date": "30 Nov",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Grêmio",
-            "cornersWon": 4,
-            "cornersConceded": 2
-          },
-          {
-            "id": "401841319",
-            "date": "26 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Atlético-MG",
-            "cornersWon": 0,
-            "cornersConceded": 14
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 4.0,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 0.0,
-          "max": 3.0,
-          "home": 5.0,
-          "away": 2.67,
-          "total": 7.67
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 6.66,
-          "away": 8.67,
-          "total": 15.33
-        },
-        "l3": {
-          "pts": 2.0,
-          "max": 2.0,
-          "home": 6.0,
-          "away": 6.33,
-          "homePts": 1.0,
-          "awayPts": 1.0
-        },
-        "refExpHome": 5.7,
-        "refExpAway": 4.3,
-        "refTotal": 10.0,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 4.0/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 7.67 လုံးသာရှိ၍ အရှိန်နည်းနေသည် (0)",
-          "SOT+Blocked စုစုပေါင်း 15.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (6.0 / 6.33, +2)"
-        ]
-      }
-    },
-    {
-      "id": "401946976",
-      "leagueSlug": "bra.1",
-      "leagueCode": "BRA",
-      "leagueName": "Brazil Serie A",
-      "leagueGroup": "global",
-      "homeId": "3457",
-      "awayId": "2022",
-      "home": "Vitória",
-      "away": "Cruzeiro",
-      "kickoffUTC": "2027-01-27T20:00Z",
-      "kickoffMMT": "28 Jan, 02:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 4.33,
-        "l3_conceded": 8.0,
-        "l3_sot": 6.33,
-        "l3_total_shots": 12.67,
-        "l3_blocked": 2.0,
-        "recent_corners": [
-          3,
-          5,
-          5
-        ],
-        "recent_conceded": [
-          7,
-          6,
-          11
-        ],
-        "recent_matches": [
-          {
-            "id": "401841342",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Vasco",
-            "cornersWon": 3,
-            "cornersConceded": 7
-          },
-          {
-            "id": "401841332",
-            "date": "30 Nov",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Santos",
-            "cornersWon": 5,
-            "cornersConceded": 6
-          },
-          {
-            "id": "401841323",
-            "date": "24 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Internacional",
-            "cornersWon": 5,
-            "cornersConceded": 11
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 5.33,
-        "l3_conceded": 6.0,
-        "l3_sot": 5.67,
-        "l3_total_shots": 15.33,
-        "l3_blocked": 4.33,
-        "recent_corners": [
-          4,
-          5,
-          7
-        ],
-        "recent_conceded": [
-          10,
-          4,
-          4
-        ],
-        "recent_matches": [
-          {
-            "id": "401841340",
-            "date": "03 Dec",
-            "leagueCode": "BRA",
-            "venue": "H",
-            "opponent": "Internacional",
-            "cornersWon": 4,
-            "cornersConceded": 10
-          },
-          {
-            "id": "401841337",
-            "date": "28 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Fluminense",
-            "cornersWon": 5,
-            "cornersConceded": 4
-          },
-          {
-            "id": "401841325",
-            "date": "22 Nov",
-            "leagueCode": "BRA",
-            "venue": "A",
-            "opponent": "Chapecoense",
-            "cornersWon": 7,
-            "cornersConceded": 4
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 5.0,
-        "maxScore": 7.0,
-        "tier": "VALUE",
-        "verdict": "VALUE BET",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 4.33,
-          "away": 5.33,
-          "total": 9.66
-        },
-        "l2": {
-          "pts": 2.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 8.33,
-          "away": 10.0,
-          "total": 18.33
-        },
-        "l3": {
-          "pts": 2.0,
-          "max": 2.0,
-          "home": 8.0,
-          "away": 6.0,
-          "homePts": 1.0,
-          "awayPts": 1.0
-        },
-        "refExpHome": 5.2,
-        "refExpAway": 6.7,
-        "refTotal": 11.9,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 5.0/7.0 ရရှိထားသော Value Pick ဖြစ်သည်။ Lineup နှင့် ပွဲအခြေအနေ ကိုက်ညီပါက ဝင်နိုင်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 9.66 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 18.33 ကြိမ်ဖြင့် ဂိုးပေါက်ဖိအားမြင့်သည် (+2)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (8.0 / 6.0, +2)"
-        ]
-      }
-    },
-    {
-      "id": "401932555",
-      "leagueSlug": "usa.1",
-      "leagueCode": "MLS",
-      "leagueName": "USA MLS",
-      "leagueGroup": "high5",
-      "homeId": "20232",
-      "awayId": "18267",
-      "home": "Inter Miami CF",
-      "away": "FC Cincinnati",
-      "kickoffUTC": "2027-02-20T01:00Z",
-      "kickoffMMT": "20 Feb, 07:30 AM",
-      "homeStats": {
-        "sample_size": 3,
-        "l3_corners": 5.0,
-        "l3_conceded": 4.33,
-        "l3_sot": 3.67,
-        "l3_total_shots": 10.67,
-        "l3_blocked": 2.0,
-        "recent_corners": [
-          6,
-          3,
-          6
-        ],
-        "recent_conceded": [
-          8,
-          3,
-          2
-        ],
-        "recent_matches": [
-          {
-            "id": "401933727",
-            "date": "28 Nov",
-            "leagueCode": "MLS",
-            "venue": "A",
-            "opponent": "Columbus",
-            "cornersWon": 6,
-            "cornersConceded": 8
-          },
-          {
-            "id": "401933739",
-            "date": "22 Nov",
-            "leagueCode": "MLS",
-            "venue": "H",
-            "opponent": "Columbus",
-            "cornersWon": 3,
-            "cornersConceded": 3
-          },
-          {
-            "id": "761938",
-            "date": "08 Nov",
-            "leagueCode": "MLS",
-            "venue": "H",
-            "opponent": "Charlotte",
-            "cornersWon": 6,
-            "cornersConceded": 2
-          }
-        ],
-        "has_spike": false
-      },
-      "awayStats": {
-        "sample_size": 3,
-        "l3_corners": 3.33,
-        "l3_conceded": 7.0,
-        "l3_sot": 2.33,
-        "l3_total_shots": 8.33,
-        "l3_blocked": 3.33,
-        "recent_corners": [
-          4,
-          4,
-          2
-        ],
-        "recent_conceded": [
-          3,
-          9,
-          9
-        ],
-        "recent_matches": [
-          {
-            "id": "401937455",
-            "date": "06 Dec",
-            "leagueCode": "MLS",
-            "venue": "A",
-            "opponent": "Charlotte",
-            "cornersWon": 4,
-            "cornersConceded": 3
-          },
-          {
-            "id": "401933722",
-            "date": "29 Nov",
-            "leagueCode": "MLS",
-            "venue": "H",
-            "opponent": "Nashville",
-            "cornersWon": 4,
-            "cornersConceded": 9
-          },
-          {
-            "id": "401933731",
-            "date": "23 Nov",
-            "leagueCode": "MLS",
-            "venue": "A",
-            "opponent": "Nashville",
-            "cornersWon": 2,
-            "cornersConceded": 9
-          }
-        ],
-        "has_spike": false
-      },
-      "cn": {
-        "score": 3.5,
-        "maxScore": 7.0,
-        "tier": "RISKY",
-        "verdict": "RISKY",
-        "targetLine": 9.5,
-        "l1": {
-          "pts": 1.0,
-          "max": 3.0,
-          "home": 5.0,
-          "away": 3.33,
-          "total": 8.33
-        },
-        "l2": {
-          "pts": 1.0,
-          "max": 2.0,
-          "mode": "exact",
-          "home": 5.67,
-          "away": 5.66,
-          "total": 11.33
-        },
-        "l3": {
-          "pts": 1.5,
-          "max": 2.0,
-          "home": 4.33,
-          "away": 7.0,
-          "homePts": 0.5,
-          "awayPts": 1.0
-        },
-        "refExpHome": 6.0,
-        "refExpAway": 3.8,
-        "refTotal": 9.8,
-        "dominance": null,
-        "hasSpike": false,
-        "spikeNote": null,
-        "summaryText": "စုစုပေါင်း 3.5/7.0 သာ ရရှိပြီး အချက်အလက်အချို့ အားနည်းနေသဖြင့် သတိထား/ကျော်သင့်သောပွဲ ဖြစ်သည်။",
-        "reasons": [
-          "L3 ထောင့်ကန်ဘောပေါင်း 8.33 လုံးဖြင့် သင့်တင့်အဆင့်ရှိသည် (+1)",
-          "SOT+Blocked စုစုပေါင်း 11.33 ကြိမ်ဖြင့် ဖိအားသင့်တင့်သည် (+1)",
-          "နှစ်ဖက်ခံစစ်လုံး ထောင့်ကန်ဘော ပြန်ပေးရမှုများသည် (4.33 / 7.0, +1.5)"
         ]
       }
     }
