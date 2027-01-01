@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:14:40Z",
+  "generated_at": "2027-01-01T23:34:50Z",
   "engine_version": "5.0-v42sync",
   "matches": [
     {
@@ -2039,12 +2039,12 @@
         "home_samples": 3,
         "away_samples": 3,
         "home_l3_corners": 7.0,
-        "away_l3_corners": 6.0,
+        "away_l3_corners": 5.33,
         "home_l3_chaos": 7.67,
-        "away_l3_chaos": 5.67,
+        "away_l3_chaos": 5.33,
         "chaos_mode": "exact",
         "home_l3_conceded": 3.67,
-        "away_l3_conceded": 4.0,
+        "away_l3_conceded": 5.67,
         "home_spike": false,
         "away_spike": true,
         "spike_flag": true,
@@ -2076,6 +2076,14 @@
         ],
         "away_audit": [
           {
+            "date": "02 Jan",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Leeds",
+            "cr": 1,
+            "con": 9
+          },
+          {
             "date": "30 Dec",
             "comp": "EPL",
             "ha": "H",
@@ -2089,14 +2097,6 @@
             "ha": "H",
             "opp": "Sunderland",
             "cr": 11,
-            "con": 4
-          },
-          {
-            "date": "20 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Nottm Forest",
-            "cr": 3,
             "con": 4
           }
         ]
@@ -2488,17 +2488,25 @@
       "snapshot": {
         "home_samples": 3,
         "away_samples": 3,
-        "home_l3_corners": 6.0,
+        "home_l3_corners": 5.33,
         "away_l3_corners": 4.33,
-        "home_l3_chaos": 5.67,
+        "home_l3_chaos": 5.33,
         "away_l3_chaos": 10.0,
         "chaos_mode": "exact",
-        "home_l3_conceded": 4.0,
+        "home_l3_conceded": 5.67,
         "away_l3_conceded": 4.67,
         "home_spike": true,
         "away_spike": false,
         "spike_flag": true,
         "home_audit": [
+          {
+            "date": "02 Jan",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Leeds",
+            "cr": 1,
+            "con": 9
+          },
           {
             "date": "30 Dec",
             "comp": "EPL",
@@ -2513,14 +2521,6 @@
             "ha": "H",
             "opp": "Sunderland",
             "cr": 11,
-            "con": 4
-          },
-          {
-            "date": "20 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Nottm Forest",
-            "cr": 3,
             "con": 4
           }
         ],
