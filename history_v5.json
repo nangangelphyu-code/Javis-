@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:06:30Z",
+  "generated_at": "2027-01-02T10:49:16Z",
   "engine_version": "5.0-v42sync",
   "max_records": 3000,
   "all_time_archived": {
@@ -6072,6 +6072,91 @@
       }
     },
     {
+      "id": "401878729",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "home_team": "AFC Bournemouth",
+      "away_team": "Aston Villa",
+      "home_id": "349",
+      "away_id": "362",
+      "score": 5.5,
+      "ref_exp": 11.4,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 8.33,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 13.0,
+        "away_l3_chaos": 9.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.67,
+        "away_l3_conceded": 6.0,
+        "home_spike": true,
+        "away_spike": true,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "C Palace",
+            "cr": 7,
+            "con": 3
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Spurs",
+            "cr": 4,
+            "con": 5
+          },
+          {
+            "date": "19 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Coventry",
+            "cr": 14,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Liverpool",
+            "cr": 9,
+            "con": 5
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Leeds",
+            "cr": 5,
+            "con": 5
+          },
+          {
+            "date": "22 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Chelsea",
+            "cr": 0,
+            "con": 8
+          }
+        ]
+      }
+    },
+    {
       "id": "401875076",
       "formula_ver": "v4.2",
       "league": "Serie A",
@@ -6667,6 +6752,686 @@
       }
     },
     {
+      "id": "401879185",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "home_team": "Arsenal",
+      "away_team": "Ipswich Town",
+      "home_id": "359",
+      "away_id": "373",
+      "score": 1.5,
+      "ref_exp": 8.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.0,
+        "away_l3_corners": 1.33,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 4.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.67,
+        "away_l3_conceded": 7.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Fulham",
+            "cr": 5,
+            "con": 1
+          },
+          {
+            "date": "28 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "C Palace",
+            "cr": 9,
+            "con": 1
+          },
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Man Utd",
+            "cr": 4,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Chelsea",
+            "cr": 1,
+            "con": 8
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Brentford",
+            "cr": 2,
+            "con": 3
+          },
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Brighton",
+            "cr": 1,
+            "con": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879184",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "home_team": "Brentford",
+      "away_team": "Crystal Palace",
+      "home_id": "337",
+      "away_id": "384",
+      "score": 2.5,
+      "ref_exp": 9.3,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 2.0,
+        "home_l3_chaos": 9.0,
+        "away_l3_chaos": 4.33,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 7.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Coventry",
+            "cr": 9,
+            "con": 2
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Ipswich",
+            "cr": 3,
+            "con": 2
+          },
+          {
+            "date": "19 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Newcastle",
+            "cr": 3,
+            "con": 8
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Bournemouth",
+            "cr": 3,
+            "con": 7
+          },
+          {
+            "date": "28 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Arsenal",
+            "cr": 1,
+            "con": 9
+          },
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Sunderland",
+            "cr": 2,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879181",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "home_team": "Liverpool",
+      "away_team": "Coventry City",
+      "home_id": "364",
+      "away_id": "388",
+      "score": 6.0,
+      "ref_exp": 11.6,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 6.67,
+        "away_l3_corners": 3.33,
+        "home_l3_chaos": 14.0,
+        "away_l3_chaos": 5.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 5.33,
+        "away_l3_conceded": 8.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Aston Villa",
+            "cr": 5,
+            "con": 9
+          },
+          {
+            "date": "27 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Hull",
+            "cr": 8,
+            "con": 2
+          },
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Spurs",
+            "cr": 7,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Brentford",
+            "cr": 2,
+            "con": 9
+          },
+          {
+            "date": "27 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Chelsea",
+            "cr": 5,
+            "con": 1
+          },
+          {
+            "date": "19 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Bournemouth",
+            "cr": 3,
+            "con": 14
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879179",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "home_team": "Nottingham Forest",
+      "away_team": "Fulham",
+      "home_id": "393",
+      "away_id": "370",
+      "score": 4.0,
+      "ref_exp": 10.3,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.0,
+        "away_l3_corners": 2.0,
+        "home_l3_chaos": 11.66,
+        "away_l3_chaos": 3.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 6.67,
+        "away_l3_conceded": 7.0,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Newcastle",
+            "cr": 9,
+            "con": 10
+          },
+          {
+            "date": "27 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Man Utd",
+            "cr": 2,
+            "con": 7
+          },
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Everton",
+            "cr": 4,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Arsenal",
+            "cr": 1,
+            "con": 5
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Brighton",
+            "cr": 4,
+            "con": 11
+          },
+          {
+            "date": "19 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Leeds",
+            "cr": 1,
+            "con": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "401879178",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "home_team": "Sunderland",
+      "away_team": "Hull City",
+      "home_id": "366",
+      "away_id": "306",
+      "score": 3.5,
+      "ref_exp": 9.7,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.33,
+        "away_l3_corners": 2.67,
+        "home_l3_chaos": 7.0,
+        "away_l3_chaos": 4.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.67,
+        "away_l3_conceded": 6.67,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Man Utd",
+            "cr": 5,
+            "con": 1
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Everton",
+            "cr": 4,
+            "con": 11
+          },
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "C Palace",
+            "cr": 7,
+            "con": 2
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Leeds",
+            "cr": 2,
+            "con": 7
+          },
+          {
+            "date": "27 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Liverpool",
+            "cr": 2,
+            "con": 8
+          },
+          {
+            "date": "19 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Man City",
+            "cr": 4,
+            "con": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880021",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "home_team": "Cambridge United",
+      "away_team": "Mansfield Town",
+      "home_id": "351",
+      "away_id": "304",
+      "score": 5.5,
+      "ref_exp": 10.7,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 7.0,
+        "home_l3_chaos": 6.67,
+        "away_l3_chaos": 11.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 3.33,
+        "away_l3_conceded": 5.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "30 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Doncaster",
+            "cr": 6,
+            "con": 2
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Notts County",
+            "cr": 8,
+            "con": 3
+          },
+          {
+            "date": "19 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Stevenage",
+            "cr": 3,
+            "con": 5
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Sheffield Wed",
+            "cr": 6,
+            "con": 4
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Barnsley",
+            "cr": 8,
+            "con": 4
+          },
+          {
+            "date": "23 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Leyton Orient",
+            "cr": 7,
+            "con": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880019",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "home_team": "Plymouth Argyle",
+      "away_team": "Luton Town",
+      "home_id": "307",
+      "away_id": "301",
+      "score": 4.5,
+      "ref_exp": 10.8,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 5.67,
+        "home_l3_chaos": 11.66,
+        "away_l3_chaos": 12.66,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.33,
+        "away_l3_conceded": 3.0,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "30 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "MK Dons",
+            "cr": 9,
+            "con": 5
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Oxford Utd",
+            "cr": 3,
+            "con": 13
+          },
+          {
+            "date": "19 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Mansfield",
+            "cr": 5,
+            "con": 4
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Wimbledon",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Bromley",
+            "cr": 5,
+            "con": 5
+          },
+          {
+            "date": "23 Dec",
+            "comp": "EFL TROPHY",
+            "ha": "H",
+            "opp": "C Palace U21",
+            "cr": 8,
+            "con": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "401880016",
+      "formula_ver": "v4.2",
+      "league": "England League One",
+      "league_slug": "eng.3",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "home_team": "Stockport County",
+      "away_team": "Burton Albion",
+      "home_id": "400",
+      "away_id": "2567",
+      "score": 1.0,
+      "ref_exp": 8.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 3.67,
+        "away_l3_corners": 4.0,
+        "home_l3_chaos": 5.67,
+        "away_l3_chaos": 3.67,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 4.0,
+        "away_l3_conceded": 4.33,
+        "home_spike": false,
+        "away_spike": false,
+        "spike_flag": false,
+        "home_audit": [
+          {
+            "date": "30 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Huddersfield",
+            "cr": 3,
+            "con": 5
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Bradford",
+            "cr": 4,
+            "con": 4
+          },
+          {
+            "date": "19 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "MK Dons",
+            "cr": 4,
+            "con": 3
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "30 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Barnsley",
+            "cr": 2,
+            "con": 2
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EFL1",
+            "ha": "H",
+            "opp": "Sheffield Wed",
+            "cr": 8,
+            "con": 4
+          },
+          {
+            "date": "19 Dec",
+            "comp": "EFL1",
+            "ha": "A",
+            "opp": "Blackpool",
+            "cr": 2,
+            "con": 7
+          }
+        ]
+      }
+    },
+    {
       "id": "401875014",
       "formula_ver": "v4.2",
       "league": "Serie A",
@@ -7092,6 +7857,91 @@
       }
     },
     {
+      "id": "401878728",
+      "formula_ver": "v4.2",
+      "league": "Premier League",
+      "league_slug": "eng.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-02T12:30:00Z",
+      "home_team": "Brighton & Hove Albion",
+      "away_team": "Manchester United",
+      "home_id": "331",
+      "away_id": "360",
+      "score": 4.0,
+      "ref_exp": 10.0,
+      "actual_home_corners": null,
+      "actual_away_corners": null,
+      "actual_corners": null,
+      "status": "PENDING",
+      "extra_time": false,
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 9.0,
+        "away_l3_corners": 4.67,
+        "home_l3_chaos": 13.33,
+        "away_l3_chaos": 9.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 2.67,
+        "away_l3_conceded": 3.67,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "30 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Spurs",
+            "cr": 4,
+            "con": 3
+          },
+          {
+            "date": "26 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Fulham",
+            "cr": 11,
+            "con": 4
+          },
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Ipswich",
+            "cr": 12,
+            "con": 1
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "31 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Sunderland",
+            "cr": 1,
+            "con": 5
+          },
+          {
+            "date": "27 Dec",
+            "comp": "EPL",
+            "ha": "H",
+            "opp": "Nottm Forest",
+            "cr": 7,
+            "con": 2
+          },
+          {
+            "date": "20 Dec",
+            "comp": "EPL",
+            "ha": "A",
+            "opp": "Arsenal",
+            "cr": 6,
+            "con": 4
+          }
+        ]
+      }
+    },
+    {
       "id": "401875057",
       "formula_ver": "v4.2",
       "league": "Serie A",
@@ -7274,10 +8124,10 @@
       "away_id": "5323",
       "score": 5.0,
       "ref_exp": 12.6,
-      "actual_home_corners": null,
-      "actual_away_corners": null,
-      "actual_corners": null,
-      "status": "PENDING",
+      "actual_home_corners": 4,
+      "actual_away_corners": 5,
+      "actual_corners": 9,
+      "status": "LOSE",
       "extra_time": false,
       "snapshot": {
         "home_samples": 3,
