@@ -1,382 +1,7 @@
 {
-  "generated_at": "2027-01-02T10:49:16Z",
+  "generated_at": "2027-01-02T13:40:13Z",
   "engine_version": "5.0-v42sync",
   "matches": [
-    {
-      "id": "401875057",
-      "league": "Serie A",
-      "league_slug": "ita.1",
-      "comp_type": "club",
-      "kickoff_utc": "2027-01-02T11:30:00Z",
-      "home_team": "Cagliari",
-      "away_team": "Genoa",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 5.0,
-        "away_l3_corners": 3.67,
-        "home_l3_chaos": 6.67,
-        "away_l3_chaos": 4.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 6.67,
-        "away_l3_conceded": 3.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "SER",
-            "ha": "A",
-            "opp": "Torino",
-            "cr": 6,
-            "con": 6
-          },
-          {
-            "date": "12 Dec",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "Venezia",
-            "cr": 6,
-            "con": 6
-          },
-          {
-            "date": "08 Dec",
-            "comp": "SER",
-            "ha": "A",
-            "opp": "Fiorentina",
-            "cr": 3,
-            "con": 8
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "Udinese",
-            "cr": 3,
-            "con": 4
-          },
-          {
-            "date": "15 Dec",
-            "comp": "SER",
-            "ha": "A",
-            "opp": "Atalanta",
-            "cr": 3,
-            "con": 5
-          },
-          {
-            "date": "06 Dec",
-            "comp": "SER",
-            "ha": "H",
-            "opp": "Torino",
-            "cr": 5,
-            "con": 2
-          }
-        ]
-      }
-    },
-    {
-      "id": "401878728",
-      "league": "Premier League",
-      "league_slug": "eng.1",
-      "comp_type": "club",
-      "kickoff_utc": "2027-01-02T12:30:00Z",
-      "home_team": "Brighton & Hove Albion",
-      "away_team": "Manchester United",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 9.0,
-        "away_l3_corners": 4.67,
-        "home_l3_chaos": 13.33,
-        "away_l3_chaos": 9.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 2.67,
-        "away_l3_conceded": 3.67,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "30 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Spurs",
-            "cr": 4,
-            "con": 3
-          },
-          {
-            "date": "26 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Fulham",
-            "cr": 11,
-            "con": 4
-          },
-          {
-            "date": "20 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Ipswich",
-            "cr": 12,
-            "con": 1
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "31 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Sunderland",
-            "cr": 1,
-            "con": 5
-          },
-          {
-            "date": "27 Dec",
-            "comp": "EPL",
-            "ha": "H",
-            "opp": "Nottm Forest",
-            "cr": 7,
-            "con": 2
-          },
-          {
-            "date": "20 Dec",
-            "comp": "EPL",
-            "ha": "A",
-            "opp": "Arsenal",
-            "cr": 6,
-            "con": 4
-          }
-        ]
-      }
-    },
-    {
-      "id": "401878290",
-      "league": "Scottish Premiership",
-      "league_slug": "sco.1",
-      "comp_type": "club",
-      "kickoff_utc": "2027-01-02T12:30:00Z",
-      "home_team": "Dundee",
-      "away_team": "Dundee United",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 2.33,
-        "away_l3_corners": 7.33,
-        "home_l3_chaos": 5.33,
-        "away_l3_chaos": 9.67,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 7.0,
-        "away_l3_conceded": 4.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "31 Dec",
-            "comp": "SCO",
-            "ha": "A",
-            "opp": "Rangers",
-            "cr": 1,
-            "con": 13
-          },
-          {
-            "date": "26 Dec",
-            "comp": "SCO",
-            "ha": "H",
-            "opp": "St Mirren",
-            "cr": 4,
-            "con": 5
-          },
-          {
-            "date": "19 Dec",
-            "comp": "SCO",
-            "ha": "A",
-            "opp": "Motherwell",
-            "cr": 2,
-            "con": 3
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "31 Dec",
-            "comp": "SCO",
-            "ha": "H",
-            "opp": "Celtic",
-            "cr": 5,
-            "con": 7
-          },
-          {
-            "date": "26 Dec",
-            "comp": "SCO",
-            "ha": "A",
-            "opp": "Falkirk",
-            "cr": 9,
-            "con": 4
-          },
-          {
-            "date": "19 Dec",
-            "comp": "SCO",
-            "ha": "H",
-            "opp": "Kilmarnock",
-            "cr": 8,
-            "con": 3
-          }
-        ]
-      }
-    },
-    {
-      "id": "401882750",
-      "league": "La Liga",
-      "league_slug": "esp.1",
-      "comp_type": "club",
-      "kickoff_utc": "2027-01-02T13:00:00Z",
-      "home_team": "Rayo Vallecano",
-      "away_team": "Atlético Madrid",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 6.67,
-        "away_l3_corners": 5.0,
-        "home_l3_chaos": 7.33,
-        "away_l3_chaos": 9.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 7.67,
-        "away_l3_conceded": 3.67,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "LAL",
-            "ha": "H",
-            "opp": "Málaga",
-            "cr": 12,
-            "con": 7
-          },
-          {
-            "date": "12 Dec",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Villarreal",
-            "cr": 5,
-            "con": 9
-          },
-          {
-            "date": "10 Dec",
-            "comp": "LAL",
-            "ha": "H",
-            "opp": "Athletic",
-            "cr": 3,
-            "con": 7
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "LAL",
-            "ha": "A",
-            "opp": "Celta Vigo",
-            "cr": 8,
-            "con": 6
-          },
-          {
-            "date": "17 Dec",
-            "comp": "CDR",
-            "ha": "A",
-            "opp": "Arosa",
-            "cr": 4,
-            "con": 3
-          },
-          {
-            "date": "13 Dec",
-            "comp": "LAL",
-            "ha": "H",
-            "opp": "Valencia",
-            "cr": 3,
-            "con": 2
-          }
-        ]
-      }
-    },
-    {
-      "id": "401883077",
-      "league": "La Liga 2",
-      "league_slug": "esp.2",
-      "comp_type": "club",
-      "kickoff_utc": "2027-01-02T13:00:00Z",
-      "home_team": "Eibar",
-      "away_team": "Real Sociedad II",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 5.0,
-        "away_l3_corners": 3.67,
-        "home_l3_chaos": 8.34,
-        "away_l3_chaos": 8.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 5.33,
-        "away_l3_conceded": 5.67,
-        "home_spike": false,
-        "away_spike": false,
-        "spike_flag": false,
-        "home_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "LL2",
-            "ha": "A",
-            "opp": "Ceuta",
-            "cr": 7,
-            "con": 7
-          },
-          {
-            "date": "13 Dec",
-            "comp": "LL2",
-            "ha": "H",
-            "opp": "Gijón",
-            "cr": 6,
-            "con": 5
-          },
-          {
-            "date": "10 Dec",
-            "comp": "LL2",
-            "ha": "A",
-            "opp": "Castellón",
-            "cr": 2,
-            "con": 4
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "LL2",
-            "ha": "H",
-            "opp": "Córdoba",
-            "cr": 1,
-            "con": 7
-          },
-          {
-            "date": "13 Dec",
-            "comp": "LL2",
-            "ha": "A",
-            "opp": "Real Oviedo",
-            "cr": 5,
-            "con": 6
-          },
-          {
-            "date": "05 Dec",
-            "comp": "LL2",
-            "ha": "H",
-            "opp": "Leganés",
-            "cr": 5,
-            "con": 4
-          }
-        ]
-      }
-    },
     {
       "id": "401875014",
       "league": "Serie A",
@@ -2553,81 +2178,6 @@
       }
     },
     {
-      "id": "401884691",
-      "league": "Bundesliga",
-      "league_slug": "ger.1",
-      "comp_type": "club",
-      "kickoff_utc": "2027-01-08T19:30:00Z",
-      "home_team": "Borussia Dortmund",
-      "away_team": "Mainz",
-      "snapshot": {
-        "home_samples": 3,
-        "away_samples": 3,
-        "home_l3_corners": 5.67,
-        "away_l3_corners": 7.33,
-        "home_l3_chaos": 5.67,
-        "away_l3_chaos": 10.0,
-        "chaos_mode": "exact",
-        "home_l3_conceded": 7.0,
-        "away_l3_conceded": 4.67,
-        "home_spike": true,
-        "away_spike": false,
-        "spike_flag": true,
-        "home_audit": [
-          {
-            "date": "20 Dec",
-            "comp": "BUN",
-            "ha": "A",
-            "opp": "RB Leipzig",
-            "cr": 3,
-            "con": 7
-          },
-          {
-            "date": "12 Dec",
-            "comp": "BUN",
-            "ha": "H",
-            "opp": "Augsburg",
-            "cr": 10,
-            "con": 8
-          },
-          {
-            "date": "10 Dec",
-            "comp": "UCL",
-            "ha": "H",
-            "opp": "Inter Milan",
-            "cr": 4,
-            "con": 6
-          }
-        ],
-        "away_audit": [
-          {
-            "date": "19 Dec",
-            "comp": "BUN",
-            "ha": "H",
-            "opp": "Cologne",
-            "cr": 10,
-            "con": 4
-          },
-          {
-            "date": "13 Dec",
-            "comp": "BUN",
-            "ha": "H",
-            "opp": "Freiburg",
-            "cr": 6,
-            "con": 3
-          },
-          {
-            "date": "05 Dec",
-            "comp": "BUN",
-            "ha": "A",
-            "opp": "RB Leipzig",
-            "cr": 6,
-            "con": 7
-          }
-        ]
-      }
-    },
-    {
       "id": "401939119",
       "league": "FA Cup",
       "league_slug": "eng.fa",
@@ -2848,6 +2398,81 @@
             "opp": "Sunderland",
             "cr": 11,
             "con": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "401884691",
+      "league": "Bundesliga",
+      "league_slug": "ger.1",
+      "comp_type": "club",
+      "kickoff_utc": "2027-01-08T19:30:00Z",
+      "home_team": "Borussia Dortmund",
+      "away_team": "Mainz",
+      "snapshot": {
+        "home_samples": 3,
+        "away_samples": 3,
+        "home_l3_corners": 5.67,
+        "away_l3_corners": 7.33,
+        "home_l3_chaos": 5.67,
+        "away_l3_chaos": 10.0,
+        "chaos_mode": "exact",
+        "home_l3_conceded": 7.0,
+        "away_l3_conceded": 4.67,
+        "home_spike": true,
+        "away_spike": false,
+        "spike_flag": true,
+        "home_audit": [
+          {
+            "date": "20 Dec",
+            "comp": "BUN",
+            "ha": "A",
+            "opp": "RB Leipzig",
+            "cr": 3,
+            "con": 7
+          },
+          {
+            "date": "12 Dec",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Augsburg",
+            "cr": 10,
+            "con": 8
+          },
+          {
+            "date": "10 Dec",
+            "comp": "UCL",
+            "ha": "H",
+            "opp": "Inter Milan",
+            "cr": 4,
+            "con": 6
+          }
+        ],
+        "away_audit": [
+          {
+            "date": "19 Dec",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Cologne",
+            "cr": 10,
+            "con": 4
+          },
+          {
+            "date": "13 Dec",
+            "comp": "BUN",
+            "ha": "H",
+            "opp": "Freiburg",
+            "cr": 6,
+            "con": 3
+          },
+          {
+            "date": "05 Dec",
+            "comp": "BUN",
+            "ha": "A",
+            "opp": "RB Leipzig",
+            "cr": 6,
+            "con": 7
           }
         ]
       }
